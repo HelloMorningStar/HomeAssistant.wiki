@@ -56,15 +56,15 @@ source bin/activate
 
 4.安装一个python包  
 
-sudo python3.5 -m pip install wheel  
+`sudo python3.5 -m pip install wheel`  
   
-The directory &apos;/home/android/.cache/pip/http&apos; or its parent directory is not owned by the current user and the cache has been disabled. Please check the permissions and owner of that directory. If executing pip with sudo, you may want sudo&apos;s -H flag.  
+> The directory &apos;/home/android/.cache/pip/http&apos; or its parent directory is not owned by the current user and the cache has been disabled. Please check the permissions and owner of that directory. If executing pip with sudo, you may want sudo&apos;s -H flag.  
 
-The directory &apos;/home/android/.cache/pip&apos; or its parent directory is not owned by the current user and caching wheels has been disabled. check the permissions and owner of that directory. If executing pip with sudo, you may want sudo&apos;s -H flag.  
+> The directory &apos;/home/android/.cache/pip&apos; or its parent directory is not owned by the current user and caching wheels has been disabled. check the permissions and owner of that directory. If executing pip with sudo, you may want sudo&apos;s -H flag.  
 
 如果出现以上提示用sudo -H  
 
-sudo -H python3.5 -m pip install wheel  
+`sudo -H python3.5 -m pip install wheel`  
 
 5.安装并启动homeassistant  
 
