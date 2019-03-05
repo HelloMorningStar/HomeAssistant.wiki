@@ -84,11 +84,9 @@ http://192.168.x.x:8123
 
 如果要退出虚拟环境，在Terminal输入deactivate  
 
-在configuration.yaml中加入[小米网关](https://www.home-assistant.io/components/xiaomi_aqara/)  
-
 配置文件/home/android/.homeassistant/configuration.yaml举例：[configuration.yaml](https://github.com/HelloMorningStar/HomeAssistant/blob/master/configuration.yaml)
 
 配置configuration.yaml各种配件时，去这里逛逛 [官网配件](https://www.home-assistant.io/components/)
 
-测试小米网关，可以正常使用
+测试configuration.yaml里的设备，都可以正常使用。
 
