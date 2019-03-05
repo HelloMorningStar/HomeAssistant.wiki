@@ -86,5 +86,50 @@ http://192.168.x.x:8123
 
 在configuration.yaml中加入
 [小米网关](https://www.home-assistant.io/components/xiaomi_aqara/)
+配置文件举例：
+`homeassistant:`
+  `# Name of the location where Home Assistant is running`
+  `name: Home`
+  `# Location required to calculate the time the sun rises and sets`
+  `latitude: 51.0456`
+  `longitude: 161.3997`
+  `# Impacts weather/sunrise data (altitude above sea level in meters)`
+  `elevation: 0`
+  `# metric for Metric, imperial for Imperial`
+  `unit_system: metric`
+  `# Pick yours from here: http://en.wikipedia.org/wiki/List_of_tz_database_time_zones`
+  `time_zone: Asia/xxxx`
+  `# Customization file`
+  `customize: !include customize.yaml`
+
+`# Configure a default setup of Home Assistant (frontend, api, etc)`
+`default_config:`
+
+`# Show the introduction message on startup.`
+`introduction:`
+
+`# Uncomment this if you are using SSL/TLS, running in Docker container, etc.`
+`# http:`
+`#   base_url: example.duckdns.org:8123`
+
+`# Sensors`
+`sensor:`
+  `# Weather prediction`
+  `- platform: yr`
+
+`# Text to speech`
+`tts:`
+  `- platform: google`
+
+`group: !include groups.yaml`
+`automation: !include automations.yaml`
+`script: !include scripts.yaml`
+
+`# xiaomi gateway`
+`xiaomi_aqara:`
+  `gateways:`
+    `- mac: 286c07xxxxxx`
+      `key: xxxxxxxkseadpebu`
 
 测试小米网关，可以正常使用
+
