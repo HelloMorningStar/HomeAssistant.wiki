@@ -9,11 +9,11 @@
 ### 运行环境：
 1，PC（Ubuntu18）  
 
-2, 米家智能设备若干...  
+2，米家智能设备若干...  
 
-3, iPad  
+3，iPad  
 
-4, iPhone
+4，iPhone
 
 ### 官网安装HomeAssistant
 https://www.home-assistant.io/docs/installation/virtualenv/
@@ -72,7 +72,7 @@ ubuntu18按照以上安装全是坑，以上官网对ubuntu安装说明跳来挑
 
 `hass --open-ui  `
 
-这里我还是要用`sudo hass --open-ui`，否则权限不够。
+这里我还是要用`sudo hass --open-ui`，否则权限不够。如果报错，再次重复这一步。
 
 等待10-20分钟，你自己的网站  
 http://192.168.x.x:8123  
