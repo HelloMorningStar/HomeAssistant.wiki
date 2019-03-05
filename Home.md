@@ -51,7 +51,7 @@ sudo python3.5 -m venv .
 
 source bin/activate  
  
-意第4条指令最后有个点  
+> sudo python3.5 -m venv .有个点不要遗漏  
 
 
 4.安装一个python包  
