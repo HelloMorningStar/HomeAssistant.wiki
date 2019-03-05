@@ -23,17 +23,17 @@ ubuntu18按照以上安装全是坑，以上官网对ubuntu安装说明跳来挑
 ### ubuntu18.04快速安装homeassistant
 1.安装python3.5  
 
-sudo add-apt-repository ppa:deadsnakes/ppa  
+`sudo add-apt-repository ppa:deadsnakes/ppa  `
 
-sudo apt-get update  
+`sudo apt-get update  `
 
-sudo apt-get install python3.5  
+`sudo apt-get install python3.5`  
 
 
 
 2.安装python3.5-venv  
 
-sudo apt-get install python3.5-venv  
+`sudo apt-get install python3.5-venv  `
 
 
 3.创建并启用虚拟环境  
@@ -41,17 +41,17 @@ sudo apt-get install python3.5-venv
 创建在/opt/hass下，或其它目录  
 
 
-cd /opt  
+`cd /opt  `
 
-sudo mkdir hass  
+`sudo mkdir hass  `
 
-cd /hass  
+`cd /hass  `
 
-sudo python3.5 -m venv . 
+`sudo python3.5 -m venv . `
 
-source bin/activate  
+`source bin/activate ` 
  
-> sudo python3.5 -m venv .有个点不要遗漏  
+> > > sudo python3.5 -m venv .    有个点不要遗漏  
 
 
 4.安装一个python包  
