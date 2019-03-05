@@ -86,7 +86,7 @@ http://192.168.x.x:8123
 
 在configuration.yaml中加入
 [小米网关](https://www.home-assistant.io/components/xiaomi_aqara/)
-配置文件举例：
+配置文件/home/android/.homeassistant/configuration.yaml举例：
 `homeassistant:`
   `# Name of the location where Home Assistant is running`
   `name: Home`
