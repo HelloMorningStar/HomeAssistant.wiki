@@ -9,11 +9,11 @@
 ### 运行环境：
 1，PC（Ubuntu18）  
 
-2,米家智能设备若干...  
+2, 米家智能设备若干...  
 
-3,iPad  
+3, iPad  
 
-4,iPhone
+4, iPhone
 
 ### 官网安装HomeAssistant
 https://www.home-assistant.io/docs/installation/virtualenv/
