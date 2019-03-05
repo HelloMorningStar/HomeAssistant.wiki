@@ -68,12 +68,13 @@ ubuntu18按照以上安装全是坑，以上官网对ubuntu安装说明跳来挑
 
 5.安装并启动homeassistant  
 
-sudo pip3 install homeassistant  
+`sudo pip3 install homeassistant  `
 
-hass --open-ui  
+`hass --open-ui  `
 
+等待10-20分钟，你自己的网站> http://192.168.x.x:8123可以打开的
 
-配置文件在 Config directory: /home/android/.homeassistant  
+配置文件在 Config directory: > /home/android/.homeassistant  
 
 如果要退出虚拟环境，在Terminal输入deactivate  
 
