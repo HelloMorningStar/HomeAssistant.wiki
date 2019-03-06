@@ -14,4 +14,5 @@
 参考： [homeassistant官网文档](https://www.home-assistant.io/docs/configuration/)  
 ### Migrating to a new system  
 
-If you want to migrate your configuration to a new system then you can copy the contents of your configuration folder from the current system to the new system. Be aware that some of the files you need start with ., which is hidden by default from both ls (in SSH), in Windows Explorer, and macOS Finder. You’ll need to ensure that you’re viewing all files before you copy them.
+If you want to migrate your configuration to a new system then you can copy the contents of your configuration folder from the current system to the new system. Be aware that some of the files you need start with ., which is hidden by default from both ls (in SSH), in Windows Explorer, and macOS Finder. You’ll need to ensure that you’re viewing all files before you copy them.  
+看来暂时没有找到把在网页修改的components名称迁移到新的服务器的方法，后续尽量从configuration.yaml配置名称。
