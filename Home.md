@@ -7,7 +7,7 @@
 决定抛弃homebridge，改用homeassistant...
 
 ### 运行环境：
-1，PC（Ubuntu18）  
+1，PC（Ubuntu18）  实测PC功耗只有50W左右，放弃了使用树梅派的想法
 
 2，米家智能设备若干...  
 
