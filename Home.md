@@ -100,7 +100,7 @@ http://192.168.x.x:8123
 目前ubuntu上安装的属于Hassbian
  
 6，接入homekit  
-问题1，是否一定要先安装Homebridge?  
+问题1，是否一定要先安装Homebridge?  答案是不需要，不过要解决以下类似的报错
 **Log Details (ERROR)**
 
 Error during setup of component homekit  
