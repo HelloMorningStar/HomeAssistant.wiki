@@ -19,15 +19,15 @@ If you want to migrate your configuration to a new system then you can copy the 
 
 5，干嘛要迁移呢？目前没有必要，作为服务一台一直开着好了:)  
 人老了,容易忘记，记下来吧：  
-`screen ` 
+`screen `   
 回车  
-`cd /opt/hass  `
-`source bin/activate  `
-`sudo hass --open-ui`  
+`cd /opt/hass  `  
+`source bin/activate  `  
+`sudo hass --open-ui`    
 可以关闭终端去喝咖啡了  
-以下是screen常用命令  
-`screen -r  `
-`screen -list  `
-`ctrl + a  `
-`d`
+以下是screen常用命令    
+`screen -r  `  
+`screen -list  `  
+`ctrl + a  `  
+`d`  
 `k`
