@@ -88,5 +88,6 @@ http://192.168.x.x:8123
 
 配置configuration.yaml各种配件时，去这里逛逛 [官网配件](https://www.home-assistant.io/components/)
 
-测试configuration.yaml里的设备，都可以正常使用。
+测试configuration.yaml里的设备，都可以正常使用。  
 
+不太懂什么是hass.io，看了这篇文章[<为什么我不推荐使用Hass.io?>](http://cxlwill.cn/Home-Assistant/No-hassio/)放弃了hass.io
