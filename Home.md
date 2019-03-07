@@ -122,4 +122,8 @@ Traceback (most recent call last):
   File "/home/lucifer/.homeassistant/deps/lib/python3.6/site-packages/pyhap/hap_server.py", line 20, in <module>
     from Crypto.Protocol.KDF import HKDF  
 
-ImportError: cannot import name 'HKDF'
+ImportError: cannot import name 'HKDF'  
+
+解决方案： 
+`pip3 install pycryptodome` 
+貌似不行？
