@@ -91,6 +91,10 @@ http://192.168.x.x:8123
 
 测试configuration.yaml里的设备，都可以正常使用。  
 
-不太懂什么是hass.io，看了这篇文章[<为什么我不推荐使用Hass.io?>](http://cxlwill.cn/Home-Assistant/No-hassio/)放弃了安装hass.io  
+不太懂什么是hass.io，看了这篇文章[<为什么我不推荐使用Hass.io?>](http://cxlwill.cn/Home-Assistant/No-hassio/)放弃了安装hass.io    
+
+参考[http://python502.com/detail/detail_411.html](http://python502.com/detail/detail_411.html)，Mossbian > Hassio > Hassbian > Raspbian  
+目前ubuntu上安装的属于Hassbian
  
-6，接入homekit
+6，接入homekit  
+是否一定要先安装Homebridge?
