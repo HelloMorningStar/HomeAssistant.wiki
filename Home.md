@@ -150,5 +150,7 @@ Traceback (most recent call last):
     hk_speed_value = self.speed_mapping.speed_to_homekit(speed)
   File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/util.py", line 150, in speed_to_homekit
     speed_range = self.speed_ranges[speed]
-KeyError: None
+KeyError: None  
+解决方案：各种重新启动，不行。再加入一部iPad(iOS12.1.1)，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！  
+等十几个小时测试再看看临时稳定性吧！
 
