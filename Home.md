@@ -7,14 +7,14 @@
 决定抛弃homebridge，改用homeassistant...
 
 ### 运行环境：
-### 1，PC（Ubuntu18)  
+**1，PC（Ubuntu18) ** 
 实测PC功耗(包含27‘ 2K显示器常开)只有39W左右，执行一条开关指令功耗2W左右，放弃了使用树梅派的想法。今后可以用废弃的android手机代替树梅派试一试，毕竟手机不会像树梅派那样热还自带UPS(电池)。
 
-### 2，米家智能设备若干...  
+**2，米家智能设备若干**...  
 
-### 3，iPad  
+**3，iPad ** 
 
-### 4，iPhone
+**4，iPhone**
 
 ### 官网安装HomeAssistant
 https://www.home-assistant.io/docs/installation/virtualenv/
