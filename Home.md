@@ -131,7 +131,7 @@ ImportError: cannot import name 'HKDF'
 `pip3 install pycryptodome` 以上问题解决，不需要单独安装homebridge  
 [参考community](https://community.home-assistant.io/t/native-homekit-custom-pincode-trouble/46394/5)  
 
-问题2，iPhone6 plus待机一会homekit就没有反应了（感叹号！），  
+问题2，iPhone6 plus待机一会homekit就没有反应了（感叹号！）， iPad重启后运行暂时稳定
 Error doing job: Future exception was never retrieved
 Traceback (most recent call last):
   File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run
@@ -151,6 +151,7 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/util.py", line 150, in speed_to_homekit
     speed_range = self.speed_ranges[speed]
 KeyError: None  
-解决方案：各种重新启动，不行。再加入一部iPad(iOS12.1.1)，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！  
-等十几个小时测试再看看临时稳定性吧！
+解决方案：各种重新启动，iPhone6 plus还是无法使用homekit(图标都是感叹号！)。再加入一部iPad(iOS12.1.1)，高版本iPad会自动把自己替换低版本iPad成为家庭中枢，这时低版本iPad和iPhone6 Plus可以使用homekit。禁止高版本iPad自动成为家庭中枢，继续使用低版本iPad作为家庭中枢。之后，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！  
+等十几个小时测试再看看临时稳定性吧！  
+遇到问题别死阖，目前以熟悉home assistant为主，暂时能用就行，等一段时间看看论坛解决方案
 
