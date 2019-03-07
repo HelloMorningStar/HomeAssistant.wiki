@@ -97,4 +97,29 @@ http://192.168.x.x:8123
 目前ubuntu上安装的属于Hassbian
  
 6，接入homekit  
-是否一定要先安装Homebridge?
+是否一定要先安装Homebridge?  
+**Log Details (ERROR)**
+
+Error during setup of component homekit  
+
+Traceback (most recent call last):  
+
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/setup.py", line 151, in _async_setup_component
+    hass, processed_config)  
+
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/__init__.py", line 84, in async_setup await hass.async_add_executor_job(homekit.setup)  
+
+  File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run result = self.fn(*self.args, **self.kwargs)  
+
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/__init__.py", line 218, in setup
+    from .accessories import HomeBridge, HomeDriver  
+
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/accessories.py", line 8, in <module> from pyhap.accessory_driver import AccessoryDriver  
+
+  File "/home/lucifer/.homeassistant/deps/lib/python3.6/site-packages/pyhap/accessory_driver.py", line 46, in <module>
+    from pyhap.hap_server import HAPServer  
+
+  File "/home/lucifer/.homeassistant/deps/lib/python3.6/site-packages/pyhap/hap_server.py", line 20, in <module>
+    from Crypto.Protocol.KDF import HKDF  
+
+ImportError: cannot import name 'HKDF'
