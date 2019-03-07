@@ -14,17 +14,7 @@
 参考configuration.yaml，里面是目前能够添加的设备（其它设备再慢慢添加）
 
 **3，iPad**    
-充分利用旧的iPad(the new ipad iOS10.3.3)，发挥余热。（iOS10.3.3 对应的homekit貌似不太稳定，待机一会就无法使用了）
-ERROR (MainThread) [homeassistant.core] Error doing job: Future exception was never retrieved
-Traceback (most recent call last):
-  File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run
-    result = self.fn(*self.args, **self.kwargs)
-  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/type_fans.py", line 132, in update_state
-    hk_speed_value = self.speed_mapping.speed_to_homekit(speed)
-  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/util.py", line 150, in speed_to_homekit
-    speed_range = self.speed_ranges[speed]
-KeyError: None
-
+充分利用旧的iPad(the new ipad iOS10.3.3)，发挥余热。 
 
 **4，iPhone**  
 旧iPhone6 Plus，Siri捷径不再支持这个型号了
