@@ -125,5 +125,5 @@ Traceback (most recent call last):
 ImportError: cannot import name 'HKDF'  
 
 解决方案： 
-`pip3 install pycryptodome` 
-貌似不行？
+`pip3 install pycryptodome` 以上问题解决，不需要单独安装homebridge  
+[参考community](https://community.home-assistant.io/t/native-homekit-custom-pincode-trouble/46394/5)
