@@ -90,4 +90,4 @@ http://192.168.x.x:8123
 
 测试configuration.yaml里的设备，都可以正常使用。  
 
-不太懂什么是hass.io，看了这篇文章[<为什么我不推荐使用Hass.io?>](http://cxlwill.cn/Home-Assistant/No-hassio/)放弃了hass.io
+不太懂什么是hass.io，看了这篇文章[<为什么我不推荐使用Hass.io?>](http://cxlwill.cn/Home-Assistant/No-hassio/)放弃了安装hass.io
