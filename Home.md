@@ -100,7 +100,7 @@ http://192.168.x.x:8123
 目前ubuntu上安装的属于Hassbian
  
 6，接入homekit  
-是否一定要先安装Homebridge?  
+问题1，是否一定要先安装Homebridge?  
 **Log Details (ERROR)**
 
 Error during setup of component homekit  
@@ -129,4 +129,26 @@ ImportError: cannot import name 'HKDF'
 
 解决方案： 
 `pip3 install pycryptodome` 以上问题解决，不需要单独安装homebridge  
-[参考community](https://community.home-assistant.io/t/native-homekit-custom-pincode-trouble/46394/5)
+[参考community](https://community.home-assistant.io/t/native-homekit-custom-pincode-trouble/46394/5)  
+
+问题2，iPhone6 plus待机一会homekit就没有反应了（感叹号！），  
+Error doing job: Future exception was never retrieved
+Traceback (most recent call last):
+  File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/type_fans.py", line 132, in update_state
+    hk_speed_value = self.speed_mapping.speed_to_homekit(speed)
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/util.py", line 150, in speed_to_homekit
+    speed_range = self.speed_ranges[speed]
+KeyError: None  
+
+ERROR (MainThread) [homeassistant.core] Error doing job: Future exception was never retrieved
+Traceback (most recent call last):
+  File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/type_fans.py", line 132, in update_state
+    hk_speed_value = self.speed_mapping.speed_to_homekit(speed)
+  File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/util.py", line 150, in speed_to_homekit
+    speed_range = self.speed_ranges[speed]
+KeyError: None
+
