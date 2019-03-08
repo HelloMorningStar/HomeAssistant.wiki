@@ -99,8 +99,11 @@ http://192.168.x.x:8123
 参考[http://python502.com/detail/detail_411.html](http://python502.com/detail/detail_411.html)，Mossbian > Hassio > Hassbian > Raspbian  
 目前ubuntu上安装的属于Hassbian
  
-6，接入homekit(从未来时间回来证明，到目前已经稳定运行12小时，移出了高版本iPad iOS12.1.1)  
-问题1，是否一定要先安装Homebridge?  答案是不需要，不过要解决以下类似的报错
+6，接入homekit(从未来时间回来证明，到目前已经稳定运行12小时，移出了高版本iPad iOS12.1.1)   
+  
+ 
+_问题1，_是否一定要先安装Homebridge?  答案是不需要，不过要解决以下类似的报错  
+
 **Log Details (ERROR)**
 
 Error during setup of component homekit  
@@ -127,7 +130,7 @@ Traceback (most recent call last):
 
 ImportError: cannot import name 'HKDF'  
 
-解决方案： 
+_解决方案_： 
 `pip3 install pycryptodome` 以上问题解决，不需要单独安装homebridge  
 [参考community](https://community.home-assistant.io/t/native-homekit-custom-pincode-trouble/46394/5)  
 
@@ -150,8 +153,10 @@ Traceback (most recent call last):
     hk_speed_value = self.speed_mapping.speed_to_homekit(speed)
   File "/usr/local/lib/python3.6/dist-packages/homeassistant/components/homekit/util.py", line 150, in speed_to_homekit
     speed_range = self.speed_ranges[speed]
-KeyError: None  
-解决方案：各种重新启动，iPhone6 plus还是无法使用homekit(图标都是感叹号！)。再加入一部iPad(iOS12.1.1)，高版本iPad会自动把自己替换低版本iPad成为家庭中枢，这时低版本iPad和iPhone6 Plus可以使用homekit。禁止高版本iPad自动成为家庭中枢，继续使用低版本iPad作为家庭中枢。之后，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！  
+KeyError: None    
+  
+
+_解决方案_：各种重新启动，iPhone6 plus还是无法使用homekit(图标都是感叹号！)。再加入一部iPad(iOS12.1.1)，高版本iPad会自动把自己替换低版本iPad成为家庭中枢，这时低版本iPad和iPhone6 Plus可以使用homekit。禁止高版本iPad自动成为家庭中枢，继续使用低版本iPad作为家庭中枢。之后，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！  
 等十几个小时测试再看看临时稳定性吧！  
 遇到问题别死阖，目前以熟悉home assistant为主，暂时能用就行，等一段时间看看论坛解决方案
 
