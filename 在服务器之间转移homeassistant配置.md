@@ -29,5 +29,5 @@ If you want to migrate your configuration to a new system then you can copy the 
 `screen -r  `  
 `screen -list  `  
 `ctrl + a  `  
-`d`  
-`k`
+`d`  退出screen
+`k`  杀死screen
