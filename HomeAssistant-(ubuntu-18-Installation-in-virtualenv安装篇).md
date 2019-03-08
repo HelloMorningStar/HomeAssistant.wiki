@@ -16,7 +16,7 @@ ubuntu18.04 lts server(运行在HDD)
 开启虚拟环境： `source /srv/homeassistant/bin/activate`  
 运行： `hass`  
 
-## Installation in virtualenv  
+## 安装步骤    
 
 ### 0，INSTALL SOME DEPENDENCIES    
 `$ sudo apt-get update  `  
