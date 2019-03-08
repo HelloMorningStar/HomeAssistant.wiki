@@ -9,7 +9,12 @@ ubuntu18.04 lts server(运行在HDD)
 
 开篇安装的homeassistant运行在ubuntu18.04 desktop，24小时开机运行还是放在HDD上比较好吧？  
 
-偶然看到[homeassistant中文官方网站](https://home-assistant-china.github.io/docs/installation/virtualenv/) 写得很清楚(相见恨晚)，决定试一试(部署一切顺利！)   
+偶然看到[homeassistant中文官方网站](https://home-assistant-china.github.io/docs/installation/virtualenv/) 写得很清楚(相见恨晚)，决定试一试(部署一切顺利！)     
+
+### 安装好了之后，常用的指令  
+切换为homeassistant用户： `sudo su -s /bin/bash homeassistant`   
+开启虚拟环境： `source /srv/homeassistant/bin/activate`  
+运行： `hass`  
 
 ## Installation in virtualenv  
 
