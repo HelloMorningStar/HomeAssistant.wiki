@@ -97,7 +97,7 @@ http://192.168.x.x:8123
 不太懂什么是hass.io，看了这篇文章[<为什么我不推荐使用Hass.io?>](http://cxlwill.cn/Home-Assistant/No-hassio/)放弃了安装hass.io    
 
 参考[http://python502.com/detail/detail_411.html](http://python502.com/detail/detail_411.html)，Mossbian > Hassio > Hassbian > Raspbian  
-目前ubuntu上安装的属于Hassbian
+目前ubuntu上安装的属于Python Virtual Env，网上杂乱的文章也多，我这也是从杂乱中慢慢理清，目标很明确 - 部署智能化的家居环境
  
 6，接入homekit(从未来时间回来证明，到目前已经稳定运行12小时，移出了高版本iPad iOS12.1.1)   
   
