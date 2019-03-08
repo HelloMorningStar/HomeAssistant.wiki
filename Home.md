@@ -102,7 +102,7 @@ http://192.168.x.x:8123
 6，接入homekit(从未来时间回来证明，到目前已经稳定运行12小时，移出了高版本iPad iOS12.1.1)   
   
  
-_问题1，_是否一定要先安装Homebridge?  答案是不需要，不过要解决以下类似的报错  
+_问题1，_ 是否一定要先安装Homebridge?  答案是不需要，不过要解决以下类似的报错  
 
 **Log Details (ERROR)**
 
@@ -134,7 +134,7 @@ _解决方案_：
 `pip3 install pycryptodome` 以上问题解决，不需要单独安装homebridge  
 [参考community](https://community.home-assistant.io/t/native-homekit-custom-pincode-trouble/46394/5)  
 
-问题2，iPhone6 plus待机一会homekit就没有反应了（感叹号！）， iPad重启后运行暂时稳定
+_问题2，_ iPhone6 plus待机一会homekit就没有反应了（感叹号！）， iPad重启后运行暂时稳定
 Error doing job: Future exception was never retrieved
 Traceback (most recent call last):
   File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run
