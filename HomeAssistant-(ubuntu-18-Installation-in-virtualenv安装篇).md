@@ -13,4 +13,14 @@ ubuntu18.04 lts server(运行在HDD)
 
 ## Installation in virtualenv  
 
-1，
+### 1，INSTALL SOME DEPENDENCIES    
+`$ sudo apt-get update  `
+`$ sudo apt-get upgrade  `
+`$ sudo apt-get install python3-pip python3-dev  `
+`$ sudo pip3 install --upgrade virtualenv ` 
+
+### 2，CREATE A HOME ASSISTANT USER & GROUP  
+`$ sudo adduser --system homeassistant  `
+`$ sudo addgroup homeassistant  `
+
+3，
