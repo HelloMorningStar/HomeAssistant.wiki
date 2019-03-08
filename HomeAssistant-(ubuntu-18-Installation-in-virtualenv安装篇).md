@@ -45,4 +45,14 @@ If you plan to use a Z-Wave controller, you will need to add this user to the di
 `(homeassistant)$ pip3 install --upgrade homeassistant`   
 
 ### 7，RUN HOME ASSISTANT     
-`$ sudo -u homeassistant -H /srv/homeassistant/bin/hass`
+If you are in the virtualenv, you can just run `hass` and it will work as normal.   
+
+If the virtualenv is not activated, you just use the hass executable in the bin directory mentioned earlier. There is one caveat… Because Home Assistant stores its configuration in the user’s home directory, we need to be the user homeassistant user or specify the configuration with -c.  
+`$ sudo -u homeassistant -H /srv/homeassistant/bin/hass`  
+The -H flag is important. It sets the $HOME environment variable to /home/homeassistant so hass can find its configuration.  
+
+### UPGRADING HOME ASSISTANT  
+Upgrading Home Assistant is simple, just repeat steps 3, 5 and 6.  
+
+### STARTING HOME ASSISTANT ON BOOT  
+The autostart instructions will work just fine, just be sure to replace /usr/bin/hass with /srv/homeassistant/bin/hass and specify the homeassistant user where appropriate.
