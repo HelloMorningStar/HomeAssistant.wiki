@@ -20,7 +20,7 @@ _i3的集成显卡，Windows10下用sketchup/autoCAD/Photoshop很流畅；我不
 以下具体安装说明：
 （记录一下还是有必要的，未完，等有空再写记录）  
 
-双系统时间不同步问题：  
+### 双系统时间不同步问题：    
 `sudo apt-get install ntpdate`    
 `sudo ntpdate time.windows.com  `  
 `sudo hwclock --localtime --systohc  `  
