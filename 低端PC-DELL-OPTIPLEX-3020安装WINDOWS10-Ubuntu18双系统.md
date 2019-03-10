@@ -18,4 +18,10 @@ Windows10和UBUNTU18 开机都在10S以内，感觉Ubuntu18可能只有5s(反正
 _i3的集成显卡，Windows10下用sketchup/autoCAD/Photoshop很流畅；我不玩游戏，所以不关心游戏性能；后续有空可以安装一个驱动齐全的低功耗显卡试一试_
 
 以下具体安装说明：
-（记录一下还是有必要的，未完，等有空再写记录）
+（记录一下还是有必要的，未完，等有空再写记录）  
+
+双系统时间不同步问题：  
+`sudo apt-get install ntpdate`    
+`sudo ntpdate time.windows.com  `  
+`sudo hwclock --localtime --systohc  `  
+`reboot  `  
