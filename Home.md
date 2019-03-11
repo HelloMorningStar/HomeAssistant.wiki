@@ -22,7 +22,12 @@
 ### 官网安装HomeAssistant
 https://www.home-assistant.io/docs/installation/virtualenv/
 
-ubuntu18按照以上安装全是坑，以上官网对ubuntu安装说明跳来跳去，查阅比较麻烦！
+ubuntu18按照以上安装全是坑，以上官网对ubuntu安装说明跳来跳去，查阅比较麻烦！  
+  
+要在Ubuntu 18安装home assistant请参考[正确安装Ubuntu 18](https://github.com/HelloMorningStar/HomeAssistant/wiki/HomeAssistant-(ubuntu-18-Installation-in-virtualenv%E5%AE%89%E8%A3%85%E7%AF%87))
+  
+以下安装也是可以，但建议按照以上官网安装方式。
+  
 
 ### ubuntu18.04快速安装homeassistant
 1.安装python3.5  
