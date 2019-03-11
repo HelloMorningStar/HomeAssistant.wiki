@@ -3,8 +3,8 @@
 ### 尝试过“米家设备通过homebridge+homekit+Siri“控制，但是感觉不太好用：
 1）不如iOS上米家APP+Siri捷径来得方便；  
 
-2）homekit对通过homebridge接入的设备状态更新有些不够快速还会有假死的状态（不知道是homebridge还是homekit的问题？），一言难尽。(补记：估计是无线路由器的问题，一台buffalo 路由器没有开启多播嗅探功能，会导致ipad如果接入这个网络时，链接homebridge或者home assistant中的HomeKit 不稳定)
-决定抛弃homebridge，改用homeassistant(对故障错误判断却导致正确的选择了home assistant）
+2）homekit对通过homebridge接入的设备状态更新有些不够快速还会有假死的状态（不知道是homebridge还是homekit的问题？），一言难尽。(补记：估计是无线路由器的问题，其中一台buffalo 路由器没有开启多播嗅探功能，可能会导致ipad如果接入这个网络时，链接homebridge或者home assistant中的HomeKit 不稳定)
+决定抛弃homebridge，改用homeassistant(不过对故障错误判断却导致正确的选择了home assistant）
 
 ### 安装home assistant试一试？...运行环境：
 **1，PC（Ubuntu18)**    
