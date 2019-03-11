@@ -6,5 +6,13 @@
 基本要求：  
 iOS device running at least iOS 9, but iOS 10 is greatly preferred.  
 Home Assistant 0.42.4 or higher for push notification support.  
-SSL is strongly recommended. Self-signed SSL certificates will not work due to Apple’s limitations.  
+SSL is strongly recommended. Self-signed SSL certificates will not work due to Apple’s limitations.    
+
+配置非常简单：  
+配置 ---> 集成 ---> 选择 Home Assistant iOS   
+地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？  
+
+配置SSL：  
+根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验
+
 
