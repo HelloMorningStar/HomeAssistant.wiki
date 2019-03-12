@@ -15,7 +15,7 @@
 **配置SSL：**   
 根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验  
 在本地局域网配置失败！！！  
-主要是证书SSL（自签名证书）不能被信任  
+主要是证书SSC（自签名证书）不能被信任  
 
 根据教程[配置DuckDNS](https://www.home-assistant.io/addons/duckdns/)
 
