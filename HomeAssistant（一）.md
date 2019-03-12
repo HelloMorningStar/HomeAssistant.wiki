@@ -13,6 +13,10 @@
 地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？  
 
 **配置SSL：**   
-根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验
+根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验  
+在本地局域网配置失败！！！  
+主要是证书SSL（自签名证书）不能被信任  
+
+根据教程[配置DuckDNS](https://www.home-assistant.io/addons/duckdns/)
 
 
