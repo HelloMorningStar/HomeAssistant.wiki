@@ -39,7 +39,7 @@ configuration.yaml文件加入以下语句：
   ssl_key: ~/.homeassistant/server.key
 </pre>  
 
-**配置外部访问（域名或内部IP）  FRP成功！**   
+**配置外部访问（域名或内部IP）  FRP成功SSH/WEB内网服务器！**   
 **配置DuckDNS**[DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
 
 **配置FRP**，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0) ，这次成功了！  
