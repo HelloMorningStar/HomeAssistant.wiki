@@ -79,12 +79,14 @@ configuration.yaml文件加入以下语句：
   
 外网服务器：  
 <pre>[common]
+privilege_token = 12345678
 bind_port = 7000
 vhost_https_port = 443
 </pre>  
 
 局域网服务器：  
 <pre>[common]
+privilege_token = 12345678
 server_addr = www_server_ip
 server_port = 7000
 
