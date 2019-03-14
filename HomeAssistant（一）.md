@@ -21,9 +21,9 @@
 
 配置FRP，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0)  
 
-下载frp到服务器  
-wget https://github.com/fatedier/frp/releases/download/v0.25.0/frp_0.25.0_linux_amd64.tar.gz  
-tar xzvf frp_0.25.0_linux_amd64.tar.gz
+下载frp到服务器    
+`wget https://github.com/fatedier/frp/releases/download/v0.25.0/frp_0.25.0_linux_amd64.tar.gz  `  
+`tar xzvf frp_0.25.0_linux_amd64.tar.gz`  
 
 
 
