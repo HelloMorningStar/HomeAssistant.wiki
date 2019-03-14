@@ -31,6 +31,25 @@
 可以自己修改frps.ini 的 bind_port = 7000  
 `./frps -c ./frps.ini`  
 
+下载frp到本地局域网服务器
+`wget https://github.com/fatedier/frp/releases/download/v0.25.0/frp_0.25.0_linux_amd64.tar.gz  `    
+`tar xzvf frp_0.25.0_linux_amd64.tar.gz`        
+`mv frp_0.25.0_linux_amd64 frp`   
+修改客户端的配置文件frpc.ini      
+`server_addr = xxx.xxx.xxx.xxx`  
+`server_port = 7000`  
+
+`[ssh]`  
+`type = tcp`  
+`local_ip = xxx.xxx.xxx.xxx`  
+`local_port = 22`  
+`remote_port = 6000`  
+
+启动客户端  
+`./frpc -c ./frpc.ini`      
+在任意联网终端输入  
+`ssh -oPort=6000 usr(local_lan_server_usr)@your_web_server_ip`  
+
 
 
 
