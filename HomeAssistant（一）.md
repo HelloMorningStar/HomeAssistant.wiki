@@ -29,7 +29,15 @@
 `openssl x509 -req -in server.csr -out server.crt -signkey server.key -days 3650`  
 私钥对证书申请进行签名从而生成证书（服务器IP）：   
 `sudo openssl x509 -req -in server-g.csr -out server-g.crt -signkey server.key -days 3650`    
-  
+在iPhone上安装了为本地服务器和外部服务器IP生成的证书（无需申请域名）  
+configuration.yaml文件加入以下语句：
+
+<pre>http:
+  base_url: https://server_ip:443
+  ssl_certificate: ~/.homeassistant/server.crt
+  ssl_certificate: ~/.homeassistant/server-g.crt
+  ssl_key: ~/.homeassistant/server.key
+</pre>  
 
 **配置外部访问（域名或内部IP）  FRP成功！**   
 **配置DuckDNS**[DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
@@ -63,7 +71,34 @@
 启动客户端  
 `./frpc -c ./frpc.ini`      
 在任意联网终端输入  
-`ssh -oPort=6000 usr(local_lan_server_usr)@your_web_server_ip`  
+`ssh -oPort=6000 usr(local_lan_server_usr)@your_web_server_ip`    
+
+
+最终配置文件：  
+  
+外网服务器：  
+<pre>[common]
+bind_port = 7000
+vhost_https_port = 443
+</pre>  
+
+局域网服务器：  
+<pre>[common]
+server_addr = www_server_ip
+server_port = 7000
+
+[ssh]
+type = tcp
+local_ip = local_server_ip
+local_port = 22
+remote_port = 5000
+
+[web]
+type = https
+local_ip = local_server_ip
+local_port = 443
+custom_domains = www_server_ip
+</pre>
 
 
 
