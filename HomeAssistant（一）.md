@@ -11,7 +11,8 @@
 **配置非常简单：**    
 配置 ---> 集成 ---> 选择 Home Assistant iOS   
 地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？  
-
+   
+### 2,产生了外网访问家里服务器的需求，研究配置 
 **配置SSL：**   
 根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验  
 在本地局域网配置失败！！！  
@@ -23,7 +24,7 @@
 根据私钥生成证书申请文件csr（服务器IP）： `sudo openssl req -new -key server.key -out server-g.csr`   
 私钥对证书申请进行签名从而生成证书（本地IP）： `openssl x509 -req -in server.csr -out server.crt -signkey server.key -days 3650`  
 私钥对证书申请进行签名从而生成证书（服务器IP）： `sudo openssl x509 -req -in server-g.csr -out server-g.crt -signkey server.key -days 3650`  
-## 配置外部访问（域名或内部IP）  FRP成功！  
+**配置外部访问（域名或内部IP）  FRP成功！**   
 **配置DuckDNS**[DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
 
 **配置FRP**，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0) ，这次成功了！  
