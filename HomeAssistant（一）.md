@@ -19,6 +19,7 @@
 主要是证书SSC（自签名证书）不能被信任    
 
 **配置SSL总算成功了，方法如下：**  
+参考[第二种方法](https://ningyu1.github.io/site/post/51-ssl-cert/)    
 生成私钥：  
 `sudo openssl genrsa -out server.key 1024`  
 根据私钥生成证书申请文件csr（本地IP）：   
