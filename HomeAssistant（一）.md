@@ -29,7 +29,7 @@
 `cd frp`    
 `cat frps.ini`  
 可以自己修改frps.ini 的 bind_port = 7000  
-`sudo ./frps -c ./frps.ini`  
+`./frps -c ./frps.ini`  
 
 
 
