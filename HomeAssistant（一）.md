@@ -19,7 +19,12 @@
 
 根据教程[配置DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
 
-配置FRP，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0)
+配置FRP，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0)  
+
+下载frp到服务器  
+wget https://github.com/fatedier/frp/releases/download/v0.25.0/frp_0.25.0_linux_amd64.tar.gz  
+tar xzvf frp_0.25.0_linux_amd64.tar.gz
+
 
 
 
