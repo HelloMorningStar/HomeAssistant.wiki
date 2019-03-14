@@ -12,7 +12,7 @@
 配置 ---> 集成 ---> 选择 Home Assistant iOS   
 地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？  
    
-### 2,产生了外网访问家里服务器的需求，研究配置 
+### 2,产生了外网访问办公室服务器的需求，研究配置 
 **配置SSL：**   
 根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验  
 在本地局域网配置失败！！！  
