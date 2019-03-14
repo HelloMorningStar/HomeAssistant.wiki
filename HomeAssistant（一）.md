@@ -15,8 +15,14 @@
 **配置SSL：**   
 根据文档[Self-signed Certificate for SSL/TLS](https://www.home-assistant.io/docs/ecosystem/certificates/tls_self_signed_certificate/)进行实验  
 在本地局域网配置失败！！！  
-主要是证书SSC（自签名证书）不能被信任  
+主要是证书SSC（自签名证书）不能被信任    
 
+**配置SSL总算成功了，方法如下：**  
+生成私钥： `sudo openssl genrsa -out server.key 1024`  
+根据私钥生成证书申请文件csr（本地IP）： `sudo openssl req -new -key server.key -out server.csr`  
+根据私钥生成证书申请文件csr（服务器IP）： `sudo openssl req -new -key server.key -out server-g.csr`   
+私钥对证书申请进行签名从而生成证书（本地IP）： `openssl x509 -req -in server.csr -out server.crt -signkey server.key -days 3650`  
+私钥对证书申请进行签名从而生成证书（服务器IP）： `sudo openssl x509 -req -in server-g.csr -out server-g.crt -signkey server.key -days 3650`  
 ## 配置外部访问（域名或内部IP）  FRP成功！  
 **配置DuckDNS**[DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
 
