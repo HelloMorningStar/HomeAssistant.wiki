@@ -24,7 +24,12 @@
 下载frp到服务器    
 `wget https://github.com/fatedier/frp/releases/download/v0.25.0/frp_0.25.0_linux_amd64.tar.gz  `  
 `tar xzvf frp_0.25.0_linux_amd64.tar.gz`      
-`mv frp_0.25.0_linux_amd64 frp`
+`mv frp_0.25.0_linux_amd64 frp`    
+在服务器启动frps  
+`cd frp`    
+`cat frps.ini`  
+可以自己修改frps.ini 的 bind_port = 7000  
+`sudo ./frps -c ./frps.ini`  
 
 
 
