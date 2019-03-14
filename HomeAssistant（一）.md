@@ -17,9 +17,10 @@
 在本地局域网配置失败！！！  
 主要是证书SSC（自签名证书）不能被信任  
 
-根据教程[配置DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
+## 配置外部访问（域名或内部IP）  FRP成功！  
+**配置DuckDNS**[DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
 
-配置FRP，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0)  
+**配置FRP**，参考[配置FRP](https://www.jianshu.com/p/00c79df1aaf0) ，这次成功了！  
 
 下载frp到服务器    
 `wget https://github.com/fatedier/frp/releases/download/v0.25.0/frp_0.25.0_linux_amd64.tar.gz  `  
