@@ -4,7 +4,7 @@
   
 生成了doublecat.crt  doublecat.key     
   
-转化成pfx
+转化成pfx  
 `openssl pkcs12 -inkey  doublecat.key -in  doublecat.crt -export -out  doublecat.pfx` 
 
 
