@@ -31,7 +31,7 @@
 私钥对证书申请进行签名从而生成证书（服务器IP）：   
 `sudo openssl x509 -req -in server-g.csr -out server-g.crt -signkey server.key -days 3650`    
 在iPhone上安装了为本地服务器和外部服务器IP生成的证书（无需申请域名）  
-configuration.yaml文件加入以下语句：
+configuration.yaml文件加入以下语句(必须按此顺序，否则iPhone不能连接外部server_ip)：
 
 <pre>http:
   base_url: https://server_ip:443
