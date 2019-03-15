@@ -40,7 +40,7 @@ configuration.yaml文件加入以下语句(必须按此顺序，否则iPhone不�
   ssl_key: ~/.homeassistant/server.key
 </pre>  
   
-以上证书只能在iOS上使用，Chrome无效。  
+以上证书只能在iOS上使用，PC上Chrome无效。  
 
  
 
