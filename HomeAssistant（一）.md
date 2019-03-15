@@ -39,6 +39,10 @@ configuration.yaml文件加入以下语句(必须按此顺序，否则iPhone不�
   ssl_certificate: ~/.homeassistant/server-g.crt
   ssl_key: ~/.homeassistant/server.key
 </pre>  
+  
+以上证书只能在iOS上使用，Chrome无效。  
+
+ 
 
 **配置外部访问（域名或内部IP）  FRP成功SSH/WEB内网服务器！**   
 **配置DuckDNS**[DuckDNS](https://www.home-assistant.io/addons/duckdns/) 局域网内部服务器运行成功测试OK，但最终配置失败了！  
