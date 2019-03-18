@@ -20,8 +20,8 @@ ubuntu18.04 lts server(运行在HDD)
 问题排查（待测试）：   
 1，frp 是成功的，提示为本地ip拒绝连接。(check-pass)  
 2，尝试一下http连接？(check-pass)  
-3，尝试一下htpps连接？...(check-failed)    
-4，以前配置成功的是ubuntu桌面版本，这次是服务器版本，难道服务器还缺少设置？  
+3，尝试一下htpps连接？...(check-pass)    
+4，以前配置成功的是ubuntu桌面版本，这次是服务器版本，难道服务器还缺少设置？  (结论OK，之前的问题处在SSL密钥和证书上)  
 
 
 ## 安装步骤    
