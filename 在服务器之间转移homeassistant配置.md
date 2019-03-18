@@ -32,4 +32,4 @@ If you want to migrate your configuration to a new system then you can copy the 
 `d`  退出screen  
 `k`  杀死screen  
 
-6，实际测试home assistant bridge无法在服务器之间转移，需要重新在homekit添加。这点就没有homebridge的转移方便了（如果谁知道，请告诉我）
+6，实际测试home assistant bridge可以在服务器之间转移，非常方便。
