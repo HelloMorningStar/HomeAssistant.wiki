@@ -13,7 +13,7 @@
 地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？   
 
 遇到的问题：  
-1）配置ios出现许多重复的battery_level等，在web界面无法删除，需要打开隐藏文件 
+1）配置ios出现许多重复的battery_level等，在web界面无法删除，需要打开隐藏文件   
 `ls -a`  
 `sudo gedit .ios.conf`  手动删除其中重复的部分即可    
 2）编辑.ios.conf文件后还需要从配置中移除ios，删除无效的实体，重新启动hass即可    
