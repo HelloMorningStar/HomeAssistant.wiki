@@ -10,7 +10,15 @@
 
 **配置非常简单：**    
 配置 ---> 集成 ---> 选择 Home Assistant iOS   
-地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？  
+地图中家庭位置要用google earth（注意不是google maps）获得经纬度坐标，设置电子围栏，即可知晓授权的iPhone（iPhone端安装home assistant，并进行一些授权）是否在家？   
+
+遇到的问题：  
+1）配置ios出现许多重复的battery_level等，在web界面无法删除，需要打开隐藏文件 
+`ls -a`  
+`sudo gedit .ios.conf`  手动删除其中重复的部分即可  
+2）我仍然无法解决自签名证书（目前在desktop版本上可以使用，但是在服务器版本上却无法使用）？  
+
+  
    
 ### 2,产生了外网访问办公室服务器的需求，研究配置 
 **配置SSL：**   
