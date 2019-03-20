@@ -16,10 +16,10 @@
 5，解决问题 usr is not in the sudoers file    
   
 `sudo gedit gedit /etc/sudoers`  
-在root下面添加用户，例如用户是homeassistant  
-# User privilege specification  
-root	ALL=(ALL:ALL) ALL  
-homeassistant ALL=(ALL)ALL  
+在root下面添加用户，例如用户是homeassistant    
+`# User privilege specification  `  
+`root	ALL=(ALL:ALL) ALL  `  
+`homeassistant ALL=(ALL)ALL `   
  
 
 
