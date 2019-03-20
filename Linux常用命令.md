@@ -9,7 +9,18 @@
 例如安装了ydcv词典 `pip3 install ydcv`    
 结果安装到了 ~/.local/bin/ydcv    
 每次要输入路径才能执行，很麻烦，那么就搞个软连接（类似windows快捷方式） 
-如果要想打开终端输入ydcv即可打开词典，可以建立一个软连接 `sudo ln -s ~/.local/bin/ydcv /usr/local/bin/ydcv`
+如果要想打开终端输入ydcv即可打开词典，可以建立一个软连接 `sudo ln -s ~/.local/bin/ydcv /usr/local/bin/ydcv`  
+  
+4，为root设置密码 `sudo passwd root`   
+ 
+5，解决问题 usr is not in the sudoers file    
+  
+`sudo gedit gedit /etc/sudoers`  
+在root下面添加用户，例如用户是homeassistant  
+# User privilege specification  
+root	ALL=(ALL:ALL) ALL  
+homeassistant ALL=(ALL)ALL  
+ 
 
 
              
