@@ -35,7 +35,7 @@
 根据私钥生成证书申请文件csr（服务器IP）：   
 `sudo openssl req -new -key server.key -out server-g.csr`   
 私钥对证书申请进行签名从而生成证书（本地IP）：   
-`openssl x509 -req -in server.csr -out server.crt -signkey server.key -days 3650`  
+`sudo openssl x509 -req -in server.csr -out server.crt -signkey server.key -days 3650`  
 私钥对证书申请进行签名从而生成证书（服务器IP）：   
 `sudo openssl x509 -req -in server-g.csr -out server-g.crt -signkey server.key -days 3650`    
 在iPhone上安装了为本地服务器和外部服务器IP生成的证书（无需申请域名）  
