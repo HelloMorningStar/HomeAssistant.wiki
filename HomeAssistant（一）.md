@@ -171,4 +171,5 @@ Cleaning up challenges
    
   
 修改private-key权限，否则无法从外网服务器拷贝到本地服务器  
-`chmod 400 ~/.ssh/[KEY_FILENAME]`
+`chmod 400 ~/.ssh/[KEY_FILENAME]`  
+浏览器都正常了，但是生成的证书在iOS上home assistant APP不能用？
