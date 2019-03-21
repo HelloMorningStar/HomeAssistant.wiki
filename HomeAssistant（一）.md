@@ -115,6 +115,10 @@ local_port = 443
 custom_domains = www_server_ip
 </pre>
 
-
+  
+### 3,再议SSL  
+这次研究letsencrypt  
+https://letsencrypt.org/  
+[certbot](https://certbot.eff.org/) 
 
 
