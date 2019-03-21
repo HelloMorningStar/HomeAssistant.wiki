@@ -168,5 +168,7 @@ Cleaning up challenges
    Donating to ISRG / Let&apos;s Encrypt:   https://letsencrypt.org/donate
    Donating to EFF:                    https://eff.org/donate-le
 </pre>
-
-
+   
+  
+修改private-key权限，否则无法从外网服务器拷贝到本地服务器  
+`chmod 400 ~/.ssh/[KEY_FILENAME]`
