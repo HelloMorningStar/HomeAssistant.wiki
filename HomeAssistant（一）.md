@@ -204,4 +204,6 @@ tcp6       0      0 :::<font color="#EF2929"><b>80</b></font>                   
 </pre>   
 
 开启一个临时web测试  
-`python -m SimpleHTTPServer 8080`
+`python -m SimpleHTTPServer 8080`  
+
+问题出在80和443端口均被ISP禁止了，怎么办？
