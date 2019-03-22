@@ -183,4 +183,9 @@ Cleaning up challenges
   
 ---------------------   
 
-浏览器都正常了，但是生成的证书在iOS上home assistant APP不能用？  
+浏览器都正常了，但是生成的证书在iOS上home assistant APP不能用？    
+
+<pre>sudo netstat -tlnp|grep 80
+tcp6       0      0 :::<font color="#EF2929"><b>80</b></font>                   :::*                    LISTEN      17116/apache2   </pre>    
+
+
