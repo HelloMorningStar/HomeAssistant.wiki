@@ -184,8 +184,21 @@ Cleaning up challenges
 ---------------------   
 
 浏览器都正常了，但是生成的证书在iOS上home assistant APP不能用？    
-
+  
+在局域网内部服务器配置时提示80端口被占用，查询解决
 <pre>sudo netstat -tlnp|grep 80
 tcp6       0      0 :::<font color="#EF2929"><b>80</b></font>                   :::*                    LISTEN      17116/apache2   </pre>    
+  
+<pre>sudo /etc/init.d/apache2 stop
+</pre>  
+  
+局域网内部服务器错误提示：
+<pre><b>IMPORTANT NOTES:</b>
+ - The following errors were reported by the server:
 
-
+   Domain: www.your_domain.com
+   Type:   connection
+   Detail: Fetching
+   http://www.your_domain.com/.well-known/acme-challenge/wy4ScaEcNu0YXfuqQu4x96JVPlVPOHdp6HRVT9a9oNw:
+   Connection refused
+</pre>
