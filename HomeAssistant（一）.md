@@ -218,5 +218,10 @@ PORT    STATE SERVICE
 139/tcp open  netbios-ssn  
 445/tcp open  microsoft-ds  
 631/tcp open  ipp  
-</pre>
+</pre>  
+
+  
+临时打开制定的端口，重启服务器后会关闭  
+sudo iptables -I INPUT -p tcp --dport 443 -j ACCEPT  
+sudo iptables-save
 
