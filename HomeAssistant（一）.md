@@ -201,4 +201,7 @@ tcp6       0      0 :::<font color="#EF2929"><b>80</b></font>                   
    Detail: Fetching
    http://www.your_domain.com/.well-known/acme-challenge/wy4ScaEcNu0YXfuqQu4x96JVPlVPOHdp6HRVT9a9oNw:
    Connection refused
-</pre>
+</pre>   
+
+开启一个临时web测试  
+`python -m SimpleHTTPServer 8080`
