@@ -205,5 +205,18 @@ tcp6       0      0 :::<font color="#EF2929"><b>80</b></font>                   
 
 开启一个临时web测试  
 `python -m SimpleHTTPServer 8080`  
+  
+查看开放的端口：  
+`nmap 127.0.0.1`  
+<pre>Starting Nmap 7.70 ( https://nmap.org ) at 2019-03-22 16:21 CST  
+Nmap scan report for localhost (127.0.0.1)  
+Host is up (0.000054s latency).  
+Not shown: 995 closed ports  
+PORT    STATE SERVICE  
+22/tcp  open  ssh  
+80/tcp  open  http  
+139/tcp open  netbios-ssn  
+445/tcp open  microsoft-ds  
+631/tcp open  ipp  
+</pre>
 
-问题出在80和443端口均被ISP禁止了，怎么办？
