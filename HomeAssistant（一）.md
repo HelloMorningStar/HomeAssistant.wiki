@@ -183,7 +183,7 @@ Cleaning up challenges
   
 ---------------------   
 
-以上证书是在外网服务器生成，fetch安装后，浏览器都正常了，但是生成的证书在iOS上home assistant APP不能用？待研究...    
+以上证书是在外网服务器生成，fetch安装后，浏览器都正常了，但是生成的证书在iOS上home assistant APP不能用？待研究(要安装3份*.pem证书到iPhone就可以了)    
   
 在局域网内部服务器配置时提示80端口被占用，查询解决 `sudo /etc/init.d/apache2 stop`  
 <pre>sudo netstat -tlnp|grep 80
