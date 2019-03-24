@@ -26,7 +26,7 @@
 在本地局域网配置失败！！！  
 主要是证书SSC（自签名证书）不能被信任    
 
-**配置SSL总算成功了，方法如下：**  
+**配置SSL总算成功了（仅仅对首页的安装方式有效），方法如下：**  
 参考[第二种方法](https://ningyu1.github.io/site/post/51-ssl-cert/)    
 生成私钥：  
 `sudo openssl genrsa -out server.key 1024`  
