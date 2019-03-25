@@ -6,4 +6,30 @@
 
 怎样停止docker中运行的hassio呢？  
 [可以用命令行停止吗？](https://www.home-assistant.io/hassio/commandline/)  
-  
+    
+Home Assistant  
+
+$ hassio homeassistant info  
+$ hassio homeassistant logs  
+$ hassio homeassistant check  
+$ hassio homeassistant restart  
+$ hassio homeassistant start  
+$ hassio homeassistant stop  
+$ hassio homeassistant update  
+Supervisor  
+
+$ hassio supervisor info  
+$ hassio supervisor logs  
+$ hassio supervisor reload  
+$ hassio supervisor update  
+Host  
+
+$ hassio host reboot  
+$ hassio host shutdown  
+$ hassio host update  
+Hardware  
+
+$ hassio hardware info  
+$ hassio hardware audio  
+
+
