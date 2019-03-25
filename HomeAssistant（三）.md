@@ -4,4 +4,6 @@
   
   
 
-怎样停止docker中运行的hassio呢？
+怎样停止docker中运行的hassio呢？  
+[可以用命令行停止吗？](https://www.home-assistant.io/hassio/commandline/)  
+  
