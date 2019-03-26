@@ -88,15 +88,16 @@ configuration.yaml文件加入以下语句(必须按此顺序，否则iPhone不�
 
 
 最终配置文件：  
-  
-外网服务器：  
+注意要监听80/443端口必须以root用户名义启动  
+外网服务器： (注意：终于搞清楚了，vhost_http_port / vhost_https_port只能分别指定一个端口) 
 <pre>[common]
 privilege_token = 12345678
-bind_port = 7000
+bind_port = 7000  
+bind_port = 80
 vhost_https_port = 443
 </pre>  
 
-局域网服务器：  
+局域网服务器：  (注意：local_port必须指定，且必须区分子/域名，也就是一个指定的本地端口对应一个子/域名)
 <pre>[common]
 privilege_token = 12345678
 server_addr = www_server_ip
