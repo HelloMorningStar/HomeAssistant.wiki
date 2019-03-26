@@ -227,7 +227,7 @@ sudo iptables -I INPUT -p tcp --dport 443 -j ACCEPT
 sudo iptables-save
    
   
-sudo mkdir -p  /opt/mattermost/.well-known/acme-challenge/  
-echo -n "Testing acme-challenge" >  /opt/mattermost/.well-known/acme-challenge/test   
-certbot certonly --webroot -w /opt/mattermost/ -d
+`sudo mkdir -p  /opt/mattermost/.well-known/acme-challenge/`    
+`echo -n "Testing acme-challenge" >  /opt/mattermost/.well-known/acme-challenge/test   `  
+`certbot certonly --webroot -w /opt/mattermost/ -d`  
 
