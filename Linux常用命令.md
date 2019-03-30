@@ -51,7 +51,8 @@ net.ipv6.conf.lo.disable_ipv6 = 1
 7，查找文件  
 find / -name +文件名  
 locate+文件名  
-which+可执行文件名
+which+可执行文件名  
+whereis+程序名称 
  
 
 
