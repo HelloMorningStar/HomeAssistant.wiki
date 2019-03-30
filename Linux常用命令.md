@@ -32,7 +32,7 @@ net.ipv6.conf.all.disable_ipv6 = 1
 
 net.ipv6.conf.default.disable_ipv6 = 1
 
-net.ipv6.conf.lo.disable_ipv6 = 1
+net.ipv6.conf.lo.disable_ipv6 = 1   
 
 3）After that run $ cat /proc/sys/net/ipv6/conf/all/disable_ipv6
 
@@ -48,6 +48,10 @@ net.ipv6.conf.lo.disable_ipv6 = 1
 
 5）Repeat above “Step 3” and it will now report 1.
   
+7，查找文件  
+find / -name +文件名  
+locate+文件名  
+which+可执行文件名
  
 
 
