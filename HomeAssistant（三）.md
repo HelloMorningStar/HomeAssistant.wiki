@@ -34,4 +34,5 @@ Hardware
 $ hassio hardware info  
 $ hassio hardware audio  
 
-
+   
+[在虚拟机中安装hassio](https://www.home-assistant.io/blog/2017/11/29/hassio-virtual-machine/)
