@@ -30,6 +30,7 @@ If you want to migrate your configuration to a new system then you can copy the 
 `screen -list  `  
 `ctrl + a  `  
 `d`  退出screen  
-`k`  杀死screen  
+`k`  杀死screen    
+-S <作业名称> 　指定screen作业的名称
 
 6，实际测试home assistant bridge可以在服务器之间转移，非常方便。
