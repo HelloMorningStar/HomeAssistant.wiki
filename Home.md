@@ -162,7 +162,9 @@ Traceback (most recent call last):
 KeyError: None    
   
 
-_解决方案_（其实目前无解，绕开问题了）：各种重新启动，iPhone6 plus还是无法使用homekit(图标都是感叹号！)。再加入一部iPad(iOS12.1.1)，高版本iPad会自动把自己替换低版本iPad成为家庭中枢，这时低版本iPad和iPhone6 Plus可以使用homekit。禁止高版本iPad自动成为家庭中枢，继续使用低版本iPad作为家庭中枢。之后，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！等十几个小时测试再看看临时稳定性吧！遇到问题别死阖，目前以熟悉home assistant为主，暂时能用就行，等一段时间看看论坛解决方案  
+_解决方案_（其实目前无解，绕开问题了）：各种重新启动，iPhone6 plus还是无法使用homekit(图标都是感叹号！)。再加入一部iPad(iOS12.1.1)，高版本iPad会自动把自己替换低版本iPad成为家庭中枢，这时低版本iPad和iPhone6 Plus可以使用homekit。禁止高版本iPad自动成为家庭中枢，继续使用低版本iPad作为家庭中枢。之后，home assistant log还是会不断报错，不过两部iPad和手机运行暂时稳定，没有假死！等十几个小时测试再看看临时稳定性吧！遇到问题别死阖，目前以熟悉home assistant为主，暂时能用就行，等一段时间看看论坛解决方案   
+
+[使用python-miio](https://github.com/syssi/xiaomi_fan/issues/18)   
 
 **_问题3，_ 新添加的设备如何加入homekit?**  
 比较搞笑的是，我正准备研究如何添加未列入homekit的设备，结果重新启动一下服务器hass --open-ui，设备就自动出现在了homekit里 
