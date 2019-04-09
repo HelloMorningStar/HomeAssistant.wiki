@@ -32,9 +32,36 @@
 安例子配置很简单，但是自动化马上有一个问题要学习，如何对设备进行分组？特别是像小米网关下面的设备，比如switch在configuration.yaml中没有（自动发现的设备），怎么设置分组呢？  
 按照以下实例：  
 <pre>group:
-  living_room:
-    - light.gateway_light_286c0788b4c4
-    - switch.wall_switch_158d00013f83df
+  living_room_lights:
+    name: 客厅Lights
+<font color="#06989A">#    view: yes</font>
+    entities:
+      - light.gateway_light_286c0788b4c4  #网关灯
+      - switch.wall_switch_158d00013f83df #走廊灯
+      - switch.wall_switch_158d00013f845e #水晶灯
+      - switch.wall_switch_158d00013e6b4f #吊灯
+      - switch.plug_158d000153de1f #鱼缸灯
+  living_room_sockets:
+    name: 客厅Sockets
+    entities:
+      - switch.yin_xiang_dian_yuan #音响电源
+      - switch.shu_zhuo_dian_yuan #书桌电源
+  living_room_climates:
+    name: 客厅Climates
+    entities:
+      - fan.kong_qi_jing_hua_qi #空气净化器
+  master_bedroom:
+    name: 主卧Lights
+    entities:
+      - light.tai_deng #台灯
+  north_balcony_socket:
+    name: 北阳台Sockets
+    entities:
+      - switch.bei_yang_tai_qu_nuan_qi #北阳台取暖器
+  kitchen_sockets:
+    name: 厨房Sockets
+    entities:
+      - switch.chou_you_yan_ji #油烟机
 
 automation:
   alias: Turn on the lights when the sun sets
@@ -49,5 +76,7 @@ automation:
     state: &apos;home&apos;
   action:
     service: homeassistant.turn_on
-    entity_id: group.living_room
+    entity_id:
+      - group.living_room_lights
+      - group.master_bedroom
 </pre>
