@@ -60,4 +60,7 @@
         friendly_name: 客厅湿度
         value_template: &apos;{{ states.fan.kong_qi_jing_hua_qi.attributes.humidity }}&apos;
         unit_of_measurement: &apos;%&apos;
-</pre>
+</pre>    
+  
+### 2，得加快学习进度了，自动化配置学习：      
+[automation](https://www.home-assistant.io/getting-started/automation/)
