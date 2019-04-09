@@ -64,3 +64,4 @@
   
 ### 2，得加快学习进度了，自动化配置学习：      
 [automation](https://www.home-assistant.io/getting-started/automation/)
+安例子配置很简单，但是自动化马上有一个问题要学习，如何对设备进行分组？特别是像小米网关下面的设备，比如switch在configuration.yaml中没有（自动发现的设备），怎么设置分组呢？
