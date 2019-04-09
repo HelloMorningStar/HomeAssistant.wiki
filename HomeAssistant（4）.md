@@ -64,4 +64,25 @@
   
 ### 2，得加快学习进度了，自动化配置学习：      
 [automation](https://www.home-assistant.io/getting-started/automation/)
-安例子配置很简单，但是自动化马上有一个问题要学习，如何对设备进行分组？特别是像小米网关下面的设备，比如switch在configuration.yaml中没有（自动发现的设备），怎么设置分组呢？
+安例子配置很简单，但是自动化马上有一个问题要学习，如何对设备进行分组？特别是像小米网关下面的设备，比如switch在configuration.yaml中没有（自动发现的设备），怎么设置分组呢？  
+按照以下实例：  
+<pre>group:
+  living_room:
+    - light.gateway_light_286c0788b4c4
+    - switch.wall_switch_158d00013f83df
+
+automation:
+  alias: Turn on the lights when the sun sets
+  hide_entity: false
+  trigger:
+    platform: sun
+    event: sunset
+<font color="#06989A">#    offset: &quot;-01:00:00&quot;</font>
+  condition:
+    condition: state
+    entity_id: group.all_devices
+    state: &apos;home&apos;
+  action:
+    service: homeassistant.turn_on
+    entity_id: group.living_room
+</pre>
