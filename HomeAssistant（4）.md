@@ -79,4 +79,6 @@ automation:
     entity_id:
       - group.living_room_lights
       - group.master_bedroom
-</pre>
+</pre>  
+  
+###3，homekite加入未自动显示的entities
