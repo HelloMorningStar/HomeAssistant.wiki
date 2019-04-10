@@ -80,5 +80,5 @@ automation:
       - group.living_room_lights
       - group.master_bedroom
 </pre>  
-  
-###3，homekite加入未自动显示的entities
+   
+### 3，homekite加入未自动显示的entities
