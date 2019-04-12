@@ -81,4 +81,29 @@ automation:
       - group.master_bedroom
 </pre>  
    
-### 3，homekite加入未自动显示的entities
+### 3，homekite加入未自动显示的entities   
+这里以小米空气净化器为例子：  
+通过 xiaomi_miio加入的空气净化器只有开关，其它参数的显示非常不方便，而且也不能够显示在homekit里。这里需要用到几个途径来实现：   
+1）sensor  
+废话不说，直接看代码：   
+<pre>sensor:    
+  - platform: template
+    sensors:
+
+      xiaomi_ap_aqi:
+        friendly_name: 客厅空气质量
+        value_template: &quot;{{ states.fan.kong_qi_jing_hua_qi.attributes.aqi }}&quot;
+        unit_of_measurement: &apos;AQI&apos;
+
+      xiaomi_ap_temp:
+        friendly_name: 客厅温度
+        value_template: &quot;{{ states.fan.kong_qi_jing_hua_qi.attributes.temperature }}&quot;
+        unit_of_measurement: &apos;°C&apos;
+
+      xiaomi_ap_humid:
+        friendly_name: 客厅湿度
+        value_template: &quot;{{ states.fan.kong_qi_jing_hua_qi.attributes.humidity }}&quot;
+        unit_of_measurement: &apos;%&apos;
+</pre>
+ 
+
