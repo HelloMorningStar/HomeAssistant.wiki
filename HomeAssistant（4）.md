@@ -131,4 +131,21 @@ automation:
           {% elif states.input_select.xiaomi_ap_mode.state == &quot;最爱&quot; %}Favorite
           {% endif %}
 
-</pre>  
+</pre>    
+4）最后采用group把以上设置的参数和功能生成一个关于小米空气净化器的面板  
+<pre>  living_room_climates:
+    name: 客厅Climates
+    view: no
+    control: hidden
+    entities:
+      - fan.kong_qi_jing_hua_qi
+      - input_select.xiaomi_ap_mode
+<font color="#06989A">#      - switch.xiaomi_ap_led</font>
+<font color="#06989A">#      - switch.xiaomi_ap_buzzer</font>
+      - sensor.xiaomi_ap_aqi
+      - sensor.xiaomi_ap_temp
+      - sensor.xiaomi_ap_humid
+</pre>   
+这里我觉得led和声音的开关没有必要设置，毕竟放在客厅不会影响人，反而有显示和声音更好，如需要设置就在switch里创建这些entities  
+
+
