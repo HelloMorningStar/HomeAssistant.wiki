@@ -84,26 +84,51 @@ automation:
 ### 3，homekite加入未自动显示的entities   
 这里以小米空气净化器为例子：  
 通过 xiaomi_miio加入的空气净化器只有开关，其它参数的显示非常不方便，而且也不能够显示在homekit里。这里需要用到几个途径来实现：   
-1）sensor  
+1）sensor  (利用template,自定义sensors并从entity获取值)
 废话不说，直接看代码：   
 <pre>sensor:    
   - platform: template
     sensors:
-
       xiaomi_ap_aqi:
         friendly_name: 客厅空气质量
         value_template: &quot;{{ states.fan.kong_qi_jing_hua_qi.attributes.aqi }}&quot;
         unit_of_measurement: &apos;AQI&apos;
-
       xiaomi_ap_temp:
         friendly_name: 客厅温度
         value_template: &quot;{{ states.fan.kong_qi_jing_hua_qi.attributes.temperature }}&quot;
         unit_of_measurement: &apos;°C&apos;
-
       xiaomi_ap_humid:
         friendly_name: 客厅湿度
         value_template: &quot;{{ states.fan.kong_qi_jing_hua_qi.attributes.humidity }}&quot;
         unit_of_measurement: &apos;%&apos;
-</pre>
- 
+</pre>   
+这样空气净化器测量环境的空气质量、温度、湿度读数就可以显示在顶部的显示栏目里了。但是这样显示可能不如专门为小米空气净化器定制一个显示面板，集中显示所有希望看到的参数和控制开关，比如三种模式，那么就需要接下来继续。   
+2)定义输入选项，input_select  
+<pre>input_select:
+  xiaomi_ap_mode:
+    name: 模式
+    icon: mdi:fan
+    options:
+      - &quot;自动&quot;
+      - &quot;睡眠&quot;
+      - &quot;最爱&quot;
+</pre>  
+以上可以出现选择面板，但是目前还什么都不是，功能执行还需要再接下来赋予。  
+3）利用automation赋予具体功能   
+<pre>  automation
+    - alias: xiaomi_ap_set_mode
+    initial_state: true
+    trigger:
+      platform: state
+      entity_id: input_select.xiaomi_ap_mode
+    action:
+      service: fan.turn_on
+      data_template:
+        entity_id: fan.kong_qi_jing_hua_qi
+        speed: &gt;
+          {% if states.input_select.xiaomi_ap_mode.state == &quot;自动&quot; %}Auto
+          {% elif states.input_select.xiaomi_ap_mode.state == &quot;睡眠&quot; %}Silent
+          {% elif states.input_select.xiaomi_ap_mode.state == &quot;最爱&quot; %}Favorite
+          {% endif %}
 
+</pre>  
