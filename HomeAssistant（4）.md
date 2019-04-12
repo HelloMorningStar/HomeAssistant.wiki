@@ -148,4 +148,4 @@ automation:
 </pre>   
 这里我觉得led和声音的开关没有必要设置，毕竟放在客厅不会影响人，反而有显示和声音更好，如需要设置就在switch里创建这些entities  
 
-
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-04-12%2013-31-49.png)
