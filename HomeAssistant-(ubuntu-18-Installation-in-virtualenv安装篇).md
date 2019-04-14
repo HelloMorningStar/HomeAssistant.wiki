@@ -68,4 +68,48 @@ The -H flag is important. It sets the $HOME environment variable to /home/homeas
 Upgrading Home Assistant is simple, just repeat steps 3, 5 and 6.  
 
 ### STARTING HOME ASSISTANT ON BOOT  
-The autostart instructions will work just fine, just be sure to replace /usr/bin/hass with /srv/homeassistant/bin/hass and specify the homeassistant user where appropriate.
+The autostart instructions will work just fine, just be sure to replace /usr/bin/hass with /srv/homeassistant/bin/hass and specify the homeassistant user where appropriate.  
+
+补充：开机启动homeassistant和frpc  
+1)hass  
+sudo nano /etc/systemd/system/home-assistant@homeassistant.service  
+<pre>[Unit]
+Description=Home Assistant
+After=network-online.target
+
+[Service]
+Type=simple
+User=%i
+ExecStart=/srv/homeassistant/bin/hass -c &quot;/home/homeassistant/.homeassistant&quot;
+
+[Install]
+WantedBy=multi-user.target
+
+</pre>  
+
+接下来：  
+sudo systemctl --system daemon-reload  
+sudo systemctl enable home-assistant@homeassistant  
+(如果要禁止开机启动： sudo systemctl disable home-assistant@homeassistant)  
+(如果要现在就启动： sudo systemctl start home-assistant@homeassistant)  
+  
+2)frpc  
+sudo nano /etc/systemd/system/frpc@YOUR_USER_NAME.service   
+<pre>[Unit]
+Description=frpc
+After=network-online.target
+
+[Service]
+Type=simple
+User=%i
+<font color="#06989A">#ExecStart=/usr/local/bin/frpc -c /etc/frp/frpc.ini</font>
+ExecStart=/home/YOUR_USER_NAME/frp/frpc -c /home/YOUR_USER_NAME/frp/frpc.ini
+
+[Install]
+WantedBy=multi-user.target
+</pre>  
+sudo systemctl --system daemon-reload  
+sudo systemctl enable frpc@YOUR_USER_NAME   
+(如果要禁止开机启动： sudo systemctl disable frpc@YOUR_USER_NAME)  
+(如果要现在就启动： sudo systemctl start frpc@YOUR_USER_NAME)  
+
