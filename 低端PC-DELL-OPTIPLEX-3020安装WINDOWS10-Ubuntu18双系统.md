@@ -26,5 +26,6 @@ _i3的集成显卡，Windows10下用sketchup/autoCAD/Photoshop很流畅；我不
 `sudo hwclock --localtime --systohc  `  
 `reboot  `  
   
-今日win10升级搞坏了Ubuntu EFI引导，修复方法如下。  
+今日win10升级搞坏了Ubuntu EFI引导，修复方法如下。     
+
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/854FF26D-0097-4378-8582-C2F80DAD4214.png)
