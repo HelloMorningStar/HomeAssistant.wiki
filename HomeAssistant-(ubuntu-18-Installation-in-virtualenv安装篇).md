@@ -111,5 +111,7 @@ WantedBy=multi-user.target
 sudo systemctl --system daemon-reload  
 sudo systemctl enable frpc@YOUR_USER_NAME   
 (如果要禁止开机启动： sudo systemctl disable frpc@YOUR_USER_NAME)  
-(如果要现在就启动： sudo systemctl start frpc@YOUR_USER_NAME)  
+(如果要现在就启动： sudo systemctl start frpc@YOUR_USER_NAME)   
+
+
 
