@@ -113,5 +113,5 @@ sudo systemctl enable frpc@YOUR_USER_NAME
 (如果要禁止开机启动： sudo systemctl disable frpc@YOUR_USER_NAME)  
 (如果要现在就启动： sudo systemctl start frpc@YOUR_USER_NAME)   
 
-
-
+try upgrade homeassistant to latest ver. I need more than 20 minutes...
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-04-15%2014-17-08.png)
