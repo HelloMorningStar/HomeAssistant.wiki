@@ -166,4 +166,6 @@ automation:
 
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-04-12%2013-31-49.png)  
 
-以上设置空气净化器的温度可以在homekit里显示，但是空气质量和湿度却没有显示。什么原因？我还没有来得及去查询。
+以上设置空气净化器的温度可以在homekit里显示，但是空气质量和湿度却没有显示。什么原因？我还没有来得及去查询。   
+### 4，更改icon  
+[http://materialdesignicons.com/](icon)
