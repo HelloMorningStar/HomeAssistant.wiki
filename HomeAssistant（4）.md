@@ -115,7 +115,7 @@ automation:
 </pre>  
 以上可以出现选择面板，但是目前还什么都不是，功能执行还需要再接下来赋予。  
 3）利用automation赋予具体功能   
-<pre>  automation  
+<pre>automation  
 <font color="#06989A">#读取小米空气净化器三种工作模式的状态，并在控制面板显示当前选择的状态</font>
   - alias: xiaomi_ap_get_mode
     initial_state: true
