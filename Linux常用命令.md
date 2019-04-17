@@ -54,7 +54,7 @@ locate+文件名
 which+可执行文件名  
 whereis+程序名称 
   
-8，开启X11  
+8，开启服务器X11  
 $ sudo vi /etc/ssh/sshd_config  
 X11Forwarding yes    
 X11UseLocalhost no     
