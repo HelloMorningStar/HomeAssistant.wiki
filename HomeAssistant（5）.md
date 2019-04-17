@@ -20,7 +20,7 @@ Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利�
 <font color="#06989A">      # Optional</font>
       value_template: &apos;{{ state.attributes.load_power }}&apos;
 <font color="#06989A">      # At least one of the following required</font>
-      above: 0
+      above: 10
 <font color="#06989A">#      below: 25</font>
       for:
 <font color="#06989A">#        seconds: 5</font>
@@ -48,4 +48,30 @@ battery_level: 100
 friendly_name: 充电插座  
 icon: mdi:power-socket    
 本次充电用了0.031KW/h  
-白忙活了，那么就联动一下网关灯变为绿色表示充满电了吧
+以上白忙活了，那么就联动一下网关灯改变颜色表示充满电了吧（目前我还不会设置网关灯的颜色，这里暂时用开关代替）  
+<pre>  - alias: xiaomi_socket_in_use
+    initial_state: true
+    hide_entity: true
+    trigger:
+      platform: numeric_state
+      entity_id: switch.plug_158d000153de1f
+      value_template: &apos;{{ state.attributes.in_use }}&apos;
+      above: 0
+    condition:
+    action:
+      service: homeassistant.turn_on
+      entity_id: light.gateway_light_286c0788b4c4  #网关灯
+
+  - alias: xiaomi_socket_not_in_use
+    initial_state: true
+    hide_entity: true
+    trigger:
+      platform: numeric_state
+      entity_id: switch.plug_158d000153de1f
+      value_template: &apos;{{ state.attributes.in_use }}&apos;
+      below: 1
+    condition:
+    action:
+      service: homeassistant.turn_off
+      entity_id: light.gateway_light_286c0788b4c4  #网关灯
+</pre>
