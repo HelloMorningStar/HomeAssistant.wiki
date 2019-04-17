@@ -61,7 +61,10 @@ X11UseLocalhost no
 sudo /etc/init.d/ssh restart
 or sudo systemctl restart ssh.service
 ssh -X user_name@192.168.x.xxx  
-例如文本编辑就可以使用gedit了   
-
+例如文本编辑就可以使用gedit了    
+ 
+9，中文输入法问题(无法按照数字键选择词语)  
+sudo rm -rf ~/.cache/ibus/libpinyin 
+重启 ibus restart
 
              
