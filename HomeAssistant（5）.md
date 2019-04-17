@@ -30,4 +30,13 @@ Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利�
       service: homeassistant.turn_off
       entity_id:
         - switch.plug_158d000153de1f
-</pre>
+</pre>  
+
+以上实现充电4小时自动关闭电源，但是没有实现插上充电器自动开启电源（好像关闭socket后可以检测的参数不够）  
+attributes中只有这些参数返回，如果自动关闭电源后in_use和load_power就为0了，也就是说插上充电器时没有可以检测的参数返回？  
+in_use: 1  
+load_power: 13.96  
+power_consumed: 1019928  
+battery_level: 100   
+friendly_name: 充电插座  
+icon: mdi:power-socket  
