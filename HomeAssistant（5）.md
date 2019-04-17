@@ -11,26 +11,23 @@ Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利�
 (condition)  ?:   
 (action)     Turn off the socket after 4 hours       
   
-`#xiaomi_socket get power  `  
-  `- alias: xiaomi_socket_get_power  `  
-    `initial_state: true  `  
-    `trigger:  `  
-      `platform: numeric_state  `  
-      `entity_id: switch.plug_158d000153de1f  `  
-      `#Optional  `  
-      `value_template: '{{ state.attributes.load_power }}'  `  
-      `#At least one of the following required  `  
-      `above: 0  `  
-`#below: 25  `  
-      `for:  `  
-`#seconds: 5  `  
-        `hours: 4  `  
-    `condition:   `  
-    `action:  `  
-      `service: homeassistant.turn_off  `  
-      `entity_id:   `  
-        `- switch.plug_158d000153de1f  `  
-  
-
-  
-
+<pre><font color="#06989A">#xiaomi_socket get power</font>
+  - alias: xiaomi_socket_get_power
+    initial_state: true
+    trigger:
+      platform: numeric_state
+      entity_id: switch.plug_158d000153de1f
+<font color="#06989A">      # Optional</font>
+      value_template: &apos;{{ state.attributes.load_power }}&apos;
+<font color="#06989A">      # At least one of the following required</font>
+      above: 0
+<font color="#06989A">#      below: 25</font>
+      for:
+<font color="#06989A">#        seconds: 5</font>
+        hours: 4
+    condition:
+    action:
+      service: homeassistant.turn_off
+      entity_id:
+        - switch.plug_158d000153de1f
+</pre>
