@@ -40,7 +40,7 @@ power_consumed: 1019928
 battery_level: 100   
 friendly_name: 充电插座  
 icon: mdi:power-socket  
-充满后状态值的变化，说明吸尘器自己的充电管理可以断电，无需用插头开关控制（说明书的描述并不妥当）
+充满后状态值的变化，说明吸尘器自己的充电管理可以断电，无需用插头开关控制（说明书的描述并不妥当）  
 in_use: 0  
 load_power: 0  
 power_consumed: 1019959  
