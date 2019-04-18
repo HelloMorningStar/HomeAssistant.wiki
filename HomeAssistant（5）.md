@@ -74,4 +74,6 @@ icon: mdi:power-socket
     action:
       service: homeassistant.turn_off
       entity_id: light.gateway_light_286c0788b4c4  #网关灯
-</pre>
+</pre>  
+  
+后续判断改为load_power比in_use好一些，吸尘器充满电后，对后续的涓流充电我并不关心。
