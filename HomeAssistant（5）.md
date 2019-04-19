@@ -6,7 +6,7 @@
 关键词：  
 1）自定义ha-floorplan.html页面文件，配合SVG格式图片floorplan.svg，将图片中的可视化设备赋予系统设备的实例ID，达到关联控制的目的。  
 2）2D/3D（可以先从2D入手学习，据说3D有一些问题：角度固定导致设备显示问题；灯具的显示控制问题；SVG本身的局限性，不支持三位物体的描述）   
-3）使用工具：Inkscape(sketchup可以吗？)
+3）使用工具：Inkscape(sketchup可以吗？)  
 4）安装项目：需要修改的文件floorplan.yaml（设备配置）/floorplan.svg（平面图片文件）/floorplan.css（显示效果样式文件）  
 5）显示方式：  
 侧边栏  
