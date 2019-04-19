@@ -76,7 +76,7 @@ icon: mdi:power-socket
       entity_id: light.gateway_light_286c0788b4c4  #网关灯
 </pre>  
   
-后续判断改为load_power比in_use好一些，吸尘器充满电后，对后续的涓流充电我并不关心。  
+后续判断改为load_power比in_use好一些，吸尘器充满电后，对后续的涓流充电（功率在3W以下，这里阀值设为5）我并不关心。  
 改进后：  
 <pre><font color="#06989A">#xiaomi_socket in_use</font>
   - alias: xiaomi_socket_in_use
