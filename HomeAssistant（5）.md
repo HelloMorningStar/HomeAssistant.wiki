@@ -3,7 +3,35 @@
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-04-16%2021-22-26.png)  
   
 准备花点时间改变一下，画出房型图    
-
+关键词：  
+1）自定义ha-floorplan.html页面文件，配合SVG格式图片floorplan.svg，将图片中的可视化设备赋予系统设备的实例ID，达到关联控制的目的。  
+2）2D/3D（可以先从2D入手学习，据说3D有一些问题：角度固定导致设备显示问题；灯具的显示控制问题；SVG本身的局限性，不支持三位物体的描述）   
+3）使用工具：Inkscape(sketchup可以吗？)
+4）安装项目：需要修改的文件floorplan.yaml（设备配置）/floorplan.svg（平面图片文件）/floorplan.css（显示效果样式文件）  
+5）显示方式：  
+侧边栏  
+panel_custom:  
+  - name: floorplan  
+    sidebar_title: Floorplan   
+    sidebar_icon: mdi:bulletin-board  
+    url_path: floorplan  
+    config: !include floorplan.yaml  
+状态卡片   
+homeassistant:   
+  customize:     
+    binary_sensor.floorplan:  
+      custom_ui_state_card: floorplan  
+      config: !include floorplan.yaml  
+binary_sensor:  
+  - platform: mqtt  
+    state_topic: dummy/floorplan/sensor  
+    name: Floorplan  
+group:  
+  zones:  
+    name: Zones  
+    entities:  
+      - binary_sensor.floorplan  
+6）Floorplan初始界面：有默认图，需要我们自己在floorplan.yaml中加入设备
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
 Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利用智能插座根据功率的变化自动定时切断电源。  
 利用automation  
