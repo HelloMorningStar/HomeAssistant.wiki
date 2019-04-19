@@ -3,7 +3,7 @@
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-04-16%2021-22-26.png)  
   
 准备花点时间改变一下，画出房型图    
-关键词：  
+要点：  
 1）自定义ha-floorplan.html页面文件，配合SVG格式图片floorplan.svg，将图片中的可视化设备赋予系统设备的实例ID，达到关联控制的目的。  
 2）2D/3D（可以先从2D入手学习，据说3D有一些问题：角度固定导致设备显示问题；灯具的显示控制问题；SVG本身的局限性，不支持三位物体的描述）   
 3）使用工具：Inkscape(sketchup可以吗？)  
