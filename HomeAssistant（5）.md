@@ -76,4 +76,43 @@ icon: mdi:power-socket
       entity_id: light.gateway_light_286c0788b4c4  #网关灯
 </pre>  
   
-后续判断改为load_power比in_use好一些，吸尘器充满电后，对后续的涓流充电我并不关心。
+后续判断改为load_power比in_use好一些，吸尘器充满电后，对后续的涓流充电我并不关心。  
+改进后：  
+<pre><font color="#06989A">#xiaomi_socket in_use</font>
+  - alias: xiaomi_socket_in_use
+    initial_state: true
+    hide_entity: true
+    trigger:
+      platform: numeric_state
+      entity_id: switch.plug_158d000153de1f
+<font color="#06989A">#      value_template: &apos;{{ state.attributes.in_use }}&apos;</font>
+      value_template: &apos;{{ state.attributes.load_power }}&apos;
+<font color="#06989A">#      above: 0    </font>
+      above: 5
+    condition:
+    action:
+      service: homeassistant.turn_on
+      data_template:
+        entity_id: light.gateway_light_286c0788b4c4  #网关灯
+        brightness: 25
+<font color="#06989A">#        color_name: red</font>
+        rgb_color: [255,0,255]
+  - alias: xiaomi_socket_not_in_use
+    initial_state: true
+    hide_entity: true
+    trigger:
+      platform: numeric_state
+      entity_id: switch.plug_158d000153de1f
+<font color="#06989A">#      value_template: &apos;{{ state.attributes.in_use }}&apos;</font>
+      value_template: &apos;{{ state.attributes.load_power }}&apos;
+<font color="#06989A">#      below: 1    </font>
+      below: 5
+    condition:
+    action:
+      service: homeassistant.turn_on
+      data_template:
+        entity_id: light.gateway_light_286c0788b4c4  #网关灯
+        brightness: 25
+        color_name: green
+
+</pre>
