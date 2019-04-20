@@ -33,8 +33,8 @@
       `- binary_sensor.floorplan  `  
 6）Floorplan初始界面：有默认图，需要我们自己在floorplan.yaml中加入设备  
   
-安装floorplan  
-1) To get started, copy the following files from this repo to your Home Assistant directory:  
+### 安装floorplan  
+To get started, copy the following files from this repo to your Home Assistant directory:  
 www/custom_ui/floorplan/ha-floorplan.html  
 www/custom_ui/floorplan/floorplan.svg  
 www/custom_ui/floorplan/floorplan.css  
