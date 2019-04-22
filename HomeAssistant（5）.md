@@ -33,14 +33,8 @@
       `- binary_sensor.floorplan  `  
 6）Floorplan初始界面：有默认图，需要我们自己在floorplan.yaml中加入设备  
   
-### 安装floorplan  
-To get started, copy the following files from this repo to your Home Assistant directory:  
-www/custom_ui/floorplan/ha-floorplan.html  
-www/custom_ui/floorplan/floorplan.svg  
-www/custom_ui/floorplan/floorplan.css  
-www/custom_ui/floorplan/lib/jquery-3.2.1.min.js  
-www/custom_ui/floorplan/lib/moment.min.js  
-www/custom_ui/floorplan/lib/svg-pan-zoom.min.js    
+### 安装floorplan  [Jump to floorplan](https://github.com/pkozul/ha-floorplan)   
+  ![如图复制下载到对应的位置](https://github.com/HelloMorningStar/add_pic/blob/master/documents-624x495.png)  
 
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
 Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利用智能插座根据功率的变化自动定时切断电源。  
