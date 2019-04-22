@@ -119,9 +119,24 @@ automation:
 <font color="#06989A">#读取小米空气净化器三种工作模式的状态，并在控制面板显示当前选择的状态</font>
   - alias: xiaomi_ap_get_mode
     initial_state: true
+    hide_entity: true
     trigger:
-      platform: time_pattern
-      seconds: &apos;/5&apos;
+<font color="#06989A">#      platform: time_pattern</font>
+<font color="#06989A">#      seconds: &apos;/5&apos;</font>
+      - platform: numeric_state
+        entity_id: fan.kong_qi_jing_hua_qi
+        value_template: &apos;{{ state.attributes.motor_speed }}&apos;
+        above: 0
+      - platform: template
+        value_template: &quot;{% if is_state(&apos;fan.kong_qi_jing_hua_qi&apos;, &apos;on&apos;) %}true{% endif %}&quot;
+      - platform: template
+        value_template: &quot;{% if is_state(&apos;fan.kong_qi_jing_hua_qi&apos;, &apos;off&apos;) %}true{% endif %}&quot;
+      - platform: template
+        value_template: &quot;{% if is_state_attr(&apos;fan.kong_qi_jing_hua_qi&apos;, &apos;mode&apos;, &apos;auto&apos;) %}true{% endif %$
+      - platform: template
+        value_template: &quot;{% if is_state_attr(&apos;fan.kong_qi_jing_hua_qi&apos;, &apos;mode&apos;, &apos;silent&apos;) %}true{% endif$
+      - platform: template
+        value_template: &quot;{% if is_state_attr(&apos;fan.kong_qi_jing_hua_qi&apos;, &apos;mode&apos;, &apos;favorite&apos;) %}true{% end$
     action:
       service: input_select.select_option
       data_template:
@@ -131,6 +146,7 @@ automation:
           {% elif states.fan.kong_qi_jing_hua_qi.attributes.mode == &quot;silent&quot; %}睡眠
           {% elif states.fan.kong_qi_jing_hua_qi.attributes.mode == &quot;favorite&quot; %}最爱
           {% endif %}
+
 #小米空气净化器三种工作模式选择 
     - alias: xiaomi_ap_set_mode
     initial_state: true
