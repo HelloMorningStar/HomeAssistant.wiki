@@ -41,7 +41,9 @@ group:
     sidebar_title: 我的家  
     sidebar_icon: mdi:home  
     config: !include floorplan.yaml  
-</pre>
+</pre>    
+HomeAssistant的http组件会将配置目录中www目录中的文件映射为前端可以访问的local静态文件。panel_custom组件根据其配置项提供服务。  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/documents_and_visit-768x421.png)
 
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
 Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利用智能插座根据功率的变化自动定时切断电源。  
