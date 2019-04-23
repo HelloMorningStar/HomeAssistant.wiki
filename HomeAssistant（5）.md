@@ -10,31 +10,38 @@
 4）安装项目：需要修改的文件floorplan.yaml（设备配置）/floorplan.svg（平面图片文件）/floorplan.css（显示效果样式文件）  
 5）显示方式：  
 侧边栏  
-`panel_custom:  `  
-  `- name: floorplan  `  
-  `  sidebar_title: Floorplan   `  
-  `  sidebar_icon: mdi:bulletin-board  `  
-  `  url_path: floorplan  `  
-  `  config: !include floorplan.yaml`        
+<pre>panel_custom:    
+  - name: floorplan    
+    sidebar_title: Floorplan     
+    sidebar_icon: mdi:bulletin-board    
+    url_path: floorplan    
+    config: !include floorplan.yaml</pre>        
 状态卡片      
-`homeassistant:   `  
-  `customize:     `  
-    `binary_sensor.floorplan:  `  
-      `custom_ui_state_card: floorplan  `  
-      `config: !include floorplan.yaml  `  
-`binary_sensor:  `  
-  `- platform: mqtt  `  
-    `state_topic: dummy/floorplan/sensor  `  
-    `name: Floorplan  `  
-`group:  `  
-  `zones:  `  
-    `name: Zones  `  
-    `entities:  `  
-      `- binary_sensor.floorplan  `  
+<pre>homeassistant:     
+  customize:       
+    binary_sensor.floorplan:    
+      custom_ui_state_card: floorplan    
+      config: !include floorplan.yaml    
+binary_sensor:   
+  - platform: mqtt    
+    state_topic: dummy/floorplan/sensor    
+    name: Floorplan    
+group:    
+  zones:    
+    name: Zones  
+    entities:  
+      - binary_sensor.floorplan    </pre>
 6）Floorplan初始界面：有默认图，需要我们自己在floorplan.yaml中加入设备  
   
 ### 安装floorplan  [Jump to floorplan](https://github.com/pkozul/ha-floorplan)   
-  ![如图复制下载到对应的位置](https://github.com/HelloMorningStar/add_pic/blob/master/documents-624x495.png)  
+  ![如图复制下载到对应的位置](https://github.com/HelloMorningStar/add_pic/blob/master/documents-624x495.png)    
+在configuration.yaml加入以下配置：  
+<pre>panel_custom:  
+  - name: floorplan  
+    sidebar_title: 我的家  
+    sidebar_icon: mdi:home  
+    config: !include floorplan.yaml  
+</pre>
 
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
 Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利用智能插座根据功率的变化自动定时切断电源。  
