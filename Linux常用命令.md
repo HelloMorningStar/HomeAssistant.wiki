@@ -65,6 +65,13 @@ ssh -X user_name@192.168.x.xxx
  
 9，中文输入法问题(无法按照数字键选择词语)  
 sudo rm -rf ~/.cache/ibus/libpinyin 
-重启 ibus restart
-
-             
+重启 ibus restart  
+  
+10，对于安装多操作系统引导顺序有用  
+更改GRUB引导菜单默认启动项  
+1）修改 /etc/default/grub 文件  
+root@ubuntu:~# vi  /etc/default/grub  
+找到GRUB_DEFAULT=0     #更改数字设置默认启动项，想要改为第N项默认就把0改成N-1看到启动界面是第几项N就是几，将数字减去1  
+GRUB_TIMEOUT=10 选项是设定菜单等待时间，默认为10秒，设置为-1取消倒计时，这个选项也可以一起更改。  
+2）重新生成GRUB的启动菜单配置文件(/boot/grub/grub.cfg),如果上面的一起配置，执行一次就可以。  
+root@ubuntu:~# update-grub  
