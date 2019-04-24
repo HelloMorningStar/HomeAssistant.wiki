@@ -68,7 +68,7 @@ sudo rm -rf ~/.cache/ibus/libpinyin
 重启 ibus restart  
   
 10，对于安装多操作系统引导顺序有用  
-更改GRUB引导菜单默认启动项  
+~#更改GRUB引导菜单默认启动项#  
 1）修改 /etc/default/grub 文件  
 root@ubuntu:~# vi  /etc/default/grub  
 找到GRUB_DEFAULT=0     #更改数字设置默认启动项，想要改为第N项默认就把0改成N-1看到启动界面是第几项N就是几，将数字减去1  
