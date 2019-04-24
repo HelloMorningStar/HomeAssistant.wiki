@@ -45,6 +45,16 @@ group:
 HomeAssistant的http组件会将配置目录中www目录中的文件映射为前端可以访问的local静态文件。panel_custom组件根据其配置项提供服务。  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/documents_and_visit-768x421.png)
 
+制作2D图，使用inkspace，图标和阴影的ID设置成HomeAssistant中实体的ID，将文件保存为floorplan.svg去覆盖源文件。  
+配置floorplan.yaml文件  
+[动态的样式](https://www.hachina.io/docs/3174.html)和[作为状态卡配置](https://www.hachina.io/docs/3175.html)（略过）   
+ 
+  
+制作3D图
+去sweet home 3d官方网站[下载](http://www.sweethome3d.com/download.jsp)
+[安装sweet home 3d](https://howto-ubuntunew.blogspot.com/2017/10/how-to-install-sweet-home-3d-552.html)  
+
+
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
 Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利用智能插座根据功率的变化自动定时切断电源。  
 利用automation  
