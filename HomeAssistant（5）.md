@@ -52,7 +52,8 @@ HomeAssistant的http组件会将配置目录中www目录中的文件映射为前
   
 制作3D图
 去sweet home 3d官方网站[下载](http://www.sweethome3d.com/download.jsp)
-[安装sweet home 3d](https://howto-ubuntunew.blogspot.com/2017/10/how-to-install-sweet-home-3d-552.html)  
+[安装sweet home 3d](https://howto-ubuntunew.blogspot.com/2017/10/how-to-install-sweet-home-3d-552.html)    
+![](https://github.com/HelloMorningStar/add_pic/blob/master/SHCANNES-Apr260833.png)
 
 
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
