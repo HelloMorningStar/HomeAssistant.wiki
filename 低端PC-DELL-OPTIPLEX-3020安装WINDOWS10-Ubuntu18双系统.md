@@ -39,5 +39,5 @@ _i3的集成显卡，Windows10下用sketchup/autoCAD/Photoshop很流畅；我不
 2）另外一台同样配置的电脑主要作为终端和工作电脑，准备在PCIe插槽加装NVME硬盘。  
 
 ### 开始迁移
-sudo cp -Rf /home/homeassistant /dist_dir
+sudo cp -Rf /home/homeassistant /dist_dir   
 sudo cp -Rf ~/frp /dist_dir
