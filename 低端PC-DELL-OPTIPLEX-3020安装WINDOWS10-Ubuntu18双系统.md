@@ -28,4 +28,12 @@ _i3的集成显卡，Windows10下用sketchup/autoCAD/Photoshop很流畅；我不
   
 今日win10升级搞坏了Ubuntu EFI引导，修复方法如下。     
 
-![](https://github.com/HelloMorningStar/add_pic/blob/master/854FF26D-0097-4378-8582-C2F80DAD4214.png)
+![](https://github.com/HelloMorningStar/add_pic/blob/master/854FF26D-0097-4378-8582-C2F80DAD4214.png)  
+  
+前面废话太多，下面... 
+
+## 重新规划一下系统  
+随着智能化家居学习渐入佳境，准备把手里的两台DELL 3020重新规划一下。  
+1）首先是用于homeassistant服务器的那台PC：  
+系统有128G SSD全部分配给了WIN10和UBUNTU 18。自己拆除光驱加装了一块闲置已久的250G HDD笔记本硬盘（安装了UBUNTU 18），随着homeassistant的长期使用，SSD寿命短作为服务器硬盘不划算，决定把homeassistant系统迁移至HDD上。  
+2）另外一台同样配置的电脑主要作为终端和工作电脑，准备在PCIe插槽加装NVME硬盘。
