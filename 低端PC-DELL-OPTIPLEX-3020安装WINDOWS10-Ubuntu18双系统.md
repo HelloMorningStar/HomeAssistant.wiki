@@ -43,3 +43,5 @@ sudo cp -Rf /home/homeassistant /dist_dir
 sudo cp -Rf ~/frp /dist_dir  
 运行一次hass，把hass升级为相同的版本（有些components库可能不一样），删除数据库home-assistant_v2.db（因为会不断报错，删除后系统会重新建立数据库） 
 把hass和frp设置为随系统启动服务，迁移工作完成。
+
+20190430，在工作电脑上安装了第三个系统，还是Ubuntu，不知道会不会影响以前的两个系统，忐忑不安……
