@@ -6,4 +6,8 @@
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/%E8%8E%B7%E5%8F%96token.PNG)  
   
 ## 2,再次尝试本地服务器更新SSL证书  
-[Letsencryt自动更新设置](https://www.home-assistant.io/docs/ecosystem/certificates/lets_encrypt/#4---obtain-a-tlsssl-certificate-from-lets-encrypt)
+[Letsencryt自动更新设置](https://www.home-assistant.io/docs/ecosystem/certificates/lets_encrypt/#4---obtain-a-tlsssl-certificate-from-lets-encrypt)    
+Among all users, let us only find the sudo or super users in our Linux system.  
+`sudogrep '^sudo:.*$' /etc/group | cut -d: -f4`   
+list all users in the system. To do so, run:   
+`awk -F':' '{ print }' /etc/passwd`
