@@ -245,9 +245,9 @@ IMPORTANT NOTES:
 sudo ./certbot-auto renew --dry-run
 
 ### 1）SSH登陆服务器  
-ssh -i ~/.ssh/xxx-key usr@server_ip_addr
-cd ./certbot  
-sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run  
+`ssh -i ~/.ssh/xxx-key usr@server_ip_addr`  
+`cd ./certbot`    
+`sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run`    
 <pre><b>IMPORTANT NOTES:</b>
 <b> - The dry run was successful.</b></pre>  
 sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub    
@@ -286,7 +286,24 @@ Cleaning up challenges
 
    Donating to ISRG / Let&apos;s Encrypt:   https://letsencrypt.org/donate
    Donating to EFF:                    https://eff.org/donate-le
-</pre>
+</pre>    
+  
+90天以后运行如下指令：  
+`sudo ./certbot-auto renew` 
+
+复制更新的*.pem，  
+sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem ./certbot/  
+修改权限  
+sudo chmod 777 *.pem  
+复制到本地服务器再更新权限  
+sudo scp -i ~/.ssh/xxx-s-key usr@server_ip:~/certbot/*.pem ~/ssl-s/  
+<pre>Enter passphrase for key &apos;/home/xxx-s/.ssh/xxx-s-key&apos;: 
+cert.pem                                                                                                  100% 1915    38.9KB/s   00:00    
+chain.pem                                                                                                 100% 1647    34.8KB/s   00:00    
+fullchain.pem                                                                                             100% 3562    74.9KB/s   00:00    
+privkey.pem                                                                                               100% 1708    34.8KB/s   00:00</pre>
+   
+sudo chmod 400 *.pem   
 
 
   
