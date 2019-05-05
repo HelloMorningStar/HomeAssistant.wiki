@@ -251,7 +251,7 @@ sudo ./certbot-auto renew --dry-run
 `sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run`    
 <pre><b>IMPORTANT NOTES:</b>
 - The dry run was successful.</b></pre>  
-sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub    
+`sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub `     
   
 <pre>./certbot-auto has insecure permissions!
 To learn how to fix them, visit https://community.letsencrypt.org/t/certbot-auto-deployment-best-practices/91979/
@@ -293,10 +293,10 @@ Cleaning up challenges
 `sudo ./certbot-auto renew` 
 
 复制更新的*.pem，  
-sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem ./certbot/  
+`sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem ./certbot/`    
 修改权限  
-sudo chmod 777 *.pem  
-复制到本地服务器再更新权限  
+`sudo chmod 777 *.pem`    
+### 2）复制到本地服务器再更改权限  
 `sudo scp -i ~/.ssh/xxx-s-key usr@server_ip:~/certbot/*.pem ~/ssl-s/`  
 <pre>Enter passphrase for key &apos;/home/xxx-s/.ssh/xxx-s-key&apos;: 
 cert.pem                                                                                                  100% 1915    38.9KB/s   00:00    
@@ -304,7 +304,14 @@ chain.pem                                                                       
 fullchain.pem                                                                                             100% 3562    74.9KB/s   00:00    
 privkey.pem                                                                                               100% 1708    34.8KB/s   00:00</pre>
    
-sudo chmod 400 *.pem   
+`sudo chmod 400 *.pem`   
+手动更新完成！  
+### 3）查询证书期限  
+`sudo ssl-cert-check -b -c /home/homeassistant/.homeassistant/ssl/cert.pem | awk '{ print $NF }'`    
+90  
+如果没有ssl-cert-check需要安装  
+`$ sudo apt-get update`  
+`$ sudo apt-get install ssl-cert-check`
 
 
   
