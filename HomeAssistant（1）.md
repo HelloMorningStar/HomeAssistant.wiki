@@ -232,5 +232,27 @@ sudo iptables-save
 `certbot certonly --webroot -w /opt/mattermost/ -d`      
 ./certbot-auto certonly --dry-run   
 
-./certbot-auto --server https://acme-v02.api.letsencrypt.org/directory -d "*.xxx.com" --manual --preferred-challenges dns-01 certonly
+./certbot-auto --server https://acme-v02.api.letsencrypt.org/directory -d "*.xxx.com" --manual --preferred-challenges dns-01 certonly  
+
+更新证书： 
+sudo ./certbot-auto renew --standalone --preferred-challenges http-01 --email hello.goodyear@gmail.com -d www.stemcell.pub --dry-run     
+生成证书：  
+sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email hello.goodyear@gmail.com -d www.stemcell.pub --dry-run  
+  
+./certbot-auto has insecure permissions!   
+To learn how to fix them, visit https://community.letsencrypt.org/t/certbot-auto-deployment-best-practices/91979/
+Saving debug log to /var/log/letsencrypt/letsencrypt.log   
+Plugins selected: Authenticator standalone, Installer None
+Cert not due for renewal, but simulating renewal for dry run
+Renewing an existing certificate   
+   
+IMPORTANT NOTES:   
+ - The dry run was successful.   
+
+
+
+
+
+  
+
 
