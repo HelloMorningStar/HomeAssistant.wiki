@@ -247,9 +247,10 @@ sudo ./certbot-auto renew --dry-run
 ### 1）SSH登陆服务器  
 `ssh -i ~/.ssh/xxx-key usr@server_ip_addr`  
 `cd ./certbot`    
+关闭占用80端口的frp  
 `sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run`    
 <pre><b>IMPORTANT NOTES:</b>
-<b> - The dry run was successful.</b></pre>  
+- The dry run was successful.</b></pre>  
 sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub    
   
 <pre>./certbot-auto has insecure permissions!
@@ -296,7 +297,7 @@ sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem ./certbot/
 修改权限  
 sudo chmod 777 *.pem  
 复制到本地服务器再更新权限  
-sudo scp -i ~/.ssh/xxx-s-key usr@server_ip:~/certbot/*.pem ~/ssl-s/  
+`sudo scp -i ~/.ssh/xxx-s-key usr@server_ip:~/certbot/*.pem ~/ssl-s/`  
 <pre>Enter passphrase for key &apos;/home/xxx-s/.ssh/xxx-s-key&apos;: 
 cert.pem                                                                                                  100% 1915    38.9KB/s   00:00    
 chain.pem                                                                                                 100% 1647    34.8KB/s   00:00    
