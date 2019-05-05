@@ -227,16 +227,8 @@ sudo iptables -I INPUT -p tcp --dport 443 -j ACCEPT
 sudo iptables-save
    
   
-`sudo mkdir -p  /opt/mattermost/.well-known/acme-challenge/`    
-`echo -n "Testing acme-challenge" >  /opt/mattermost/.well-known/acme-challenge/test   `  
-`certbot certonly --webroot -w /opt/mattermost/ -d`      
-./certbot-auto certonly --dry-run   
-
-./certbot-auto --server https://acme-v02.api.letsencrypt.org/directory -d "*.xxx.com" --manual --preferred-challenges dns-01 certonly  
-
-更新证书： 
-sudo ./certbot-auto renew --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run     
-生成证书：  
+## 重新生成和更新证书： 
+生成证书（加上--dry-run测试）：  
 sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run  
   
 ./certbot-auto has insecure permissions!   
@@ -248,9 +240,53 @@ Renewing an existing certificate
    
 IMPORTANT NOTES:   
  - The dry run was successful.   
+  
+更新证书：  
+sudo ./certbot-auto renew --dry-run
 
+### 1）SSH登陆服务器  
+ssh -i ~/.ssh/xxx-key usr@server_ip_addr
+cd ./certbot  
+sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run  
+<pre><b>IMPORTANT NOTES:</b>
+<b> - The dry run was successful.</b></pre>  
+sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub    
+  
+<pre>./certbot-auto has insecure permissions!
+To learn how to fix them, visit https://community.letsencrypt.org/t/certbot-auto-deployment-best-practices/91979/
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+Plugins selected: Authenticator standalone, Installer None
+Cert not yet due for renewal
 
+You have an existing certificate that has exactly the same domains or certificate name you requested and isn&apos;t close to expiry.
+(ref: /etc/letsencrypt/renewal/www.xxx.pub.conf)
 
+What would you like to do?
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1: Keep the existing certificate for now
+2: Renew &amp; replace the cert (limit ~5 per 7 days)
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Select the appropriate number [1-2] then [enter] (press &apos;c&apos; to cancel): 2
+Renewing an existing certificate
+Performing the following challenges:
+http-01 challenge for www.xxx.pub
+Waiting for verification...
+Cleaning up challenges
+
+<b>IMPORTANT NOTES:</b>
+ - Congratulations! Your certificate and chain have been saved at:
+   /etc/letsencrypt/live/www.xxx.pub/fullchain.pem
+   Your key file has been saved at:
+   /etc/letsencrypt/live/www.xxx.pub/privkey.pem
+   Your cert will expire on 2019-08-03. To obtain a new or tweaked
+   version of this certificate in the future, simply run certbot-auto
+   again. To non-interactively renew *all* of your certificates, run
+   &quot;certbot-auto renew&quot;
+ - If you like Certbot, please consider supporting our work by:
+
+   Donating to ISRG / Let&apos;s Encrypt:   https://letsencrypt.org/donate
+   Donating to EFF:                    https://eff.org/donate-le
+</pre>
 
 
   
