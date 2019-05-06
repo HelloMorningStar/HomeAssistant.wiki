@@ -18,11 +18,12 @@ May 06 14:40:03 cat_cat systemd[1]: Started LSB: mosquitto MQTT v3.1 message bro
   
 测试：  
 发送消息：  
-mosquitto_pub -h 127.0.0.1 -t home-assistant/switch/1/on -m "Switch is ON" 
+`mosquitto_pub -h 127.0.0.1 -t home-assistant/switch/1/on -m "Switch is ON"`   
 或者在GUI发送消息：  
 
-接收消息：   
-<pre>mosquitto_sub -h 127.0.0.1 -v -t &quot;home-assistant/#&quot;home-assistant/switch/1/on Switch is ON
+接收消息：  
+`mosquitto_sub -h 127.0.0.1 -v -t &quot;home-assistant/#&quot;home-assistant/switch/1/on`   
+<pre> Switch is ON
 home-assistant/switch/1/on test
 home-assistant/switch/1/on gui test
 home-assistant/switch/1/on hello mosquitto
