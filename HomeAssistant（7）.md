@@ -29,5 +29,11 @@ May 06 14:40:03 cat_cat systemd[1]: Started LSB: mosquitto MQTT v3.1 message bro
 home-assistant/switch/1/on test
 home-assistant/switch/1/on gui test
 home-assistant/switch/1/on hello mosquitto
-</pre>
+</pre>   
+
+启用自动发现，参考[MQTT自动发现](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Assistant) 
+On each Tasmota device which should be automatically discovered by Hass, enter the following commands in the web console:
+`SetOption19 1` - Enables MQTT discovery\  
+进入设备控制台输入以上命令： http://192.168.2.173/cs?
+
 ## 2,IFTTT
