@@ -34,6 +34,7 @@ home-assistant/switch/1/on hello mosquitto
 启用自动发现，参考[MQTT自动发现](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Assistant) 
 On each Tasmota device which should be automatically discovered by Hass, enter the following commands in the web console:
 `SetOption19 1` - Enables MQTT discovery\  
-进入设备控制台输入以上命令： http://192.168.2.173/cs?
+进入设备控制台输入以上命令： http://192.168.2.173/cs?  
+更多命令参考：https://github.com/arendst/Sonoff-Tasmota/wiki/Commands
 
 ## 2,IFTTT
