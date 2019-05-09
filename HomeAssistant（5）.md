@@ -53,8 +53,13 @@ HomeAssistant的http组件会将配置目录中www目录中的文件映射为前
 制作3D图
 去sweet home 3d官方网站[下载](http://www.sweethome3d.com/download.jsp)
 [安装sweet home 3d](https://howto-ubuntunew.blogspot.com/2017/10/how-to-install-sweet-home-3d-552.html)    
-最终在homeassistant使用效果  
+最终在homeassistant使用效果   
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/%E6%8D%95%E8%8E%B7.PNG)
+  
+### 以上再次总结：  
+1，SWEET HOME 3D制作 房型3D图，导出SVG格式  
+2，INK SPACE 制作2D图，导出兼容格式（由于iPad是ios10.3.3，高版本无需兼容格式）  
+3，别忘记了！！！floorplan.yaml文件把图上的entities添加上（时间久了容易忘记）    
 
 ## 2, 吸尘器充电检测以及定时关闭电源保护电池  
 Whirlpool WVC-L1496Y说明书要求充电4小时拔下充电器，我考虑利用智能插座根据功率的变化自动定时切断电源。  
