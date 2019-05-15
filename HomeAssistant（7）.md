@@ -40,7 +40,7 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
   
 ### 总结：
 1) 刷tasmota firmware；  
-2) 配置wifi，配置MQTT host ip；  
+2) 配置wifi，配置MQTT host ip，开关的名字别忘记取；  
 3) 控制台启用自动发现`SetOption19 1`，物理开关状态设置 `PowerOnState 1`  
   
 ## 2,IFTTT
