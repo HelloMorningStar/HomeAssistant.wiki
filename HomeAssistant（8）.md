@@ -72,7 +72,12 @@ xiaomi_air_conditioner_power_off:
         entity_id: input_boolean.airconditioner1
 
 </pre>   
-
+5) 在group中作一张卡片  
+<pre>  master_bedroom_climates:
+    name: 主卧Climates
+    entities:
+      - input_boolean.airconditioner1 #主卧空调开关
+</pre>  
     
 ### 2，研究MQTT HAV  
   
