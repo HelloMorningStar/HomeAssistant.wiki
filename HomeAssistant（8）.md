@@ -4,7 +4,7 @@
 提到米家互联网空调，吐槽：homeassistant居然没有控制组件，小米红外外能遥控也没有该设备的库，只好用学习功能，郁闷！  
 空调采用[MQTT HAV](https://www.home-assistant.io/components/climate.mqtt/)和小米[IR remote](https://www.home-assistant.io/components/remote.xiaomi_miio/)进行控制:  
 ### 1，研究小米ir remote  
-1）用input_boolean制作一个布尔开关  
+1) 用input_boolean制作一个布尔开关  
 <pre>input_boolean:
   airconditioner1:
     name: AC1
@@ -29,8 +29,23 @@
 
 
 </pre>  
-
-3) 在自动化中实现开关控制功能  
+3) 在script.yaml中添加描述， 在自动化的action中需要调用script service 
+<pre>xiaomi_air_conditioner_power_on:
+  sequence:
+    - service: remote.send_command
+      entity_id: &apos;remote.zhu_wo_yao_kong_qi&apos;
+      data:
+        command:
+          - &apos;activate_power_on_dehumidification&apos;
+xiaomi_air_conditioner_power_off:
+  sequence:
+    - service: remote.send_command
+      entity_id: &apos;remote.zhu_wo_yao_kong_qi&apos;
+      data:
+        command:
+          - &apos;activate_power_off_dehumidification&apos;
+</pre>  
+4) 在自动化中实现开关控制功能  
 <pre>  - alias: turn on the AC1
     hide_entity: true
     trigger:
@@ -57,22 +72,7 @@
         entity_id: input_boolean.airconditioner1
 
 </pre>   
-4） 在script.yaml中添加描述  
-<pre>xiaomi_air_conditioner_power_on:
-  sequence:
-    - service: remote.send_command
-      entity_id: &apos;remote.zhu_wo_yao_kong_qi&apos;
-      data:
-        command:
-          - &apos;activate_power_on_dehumidification&apos;
-xiaomi_air_conditioner_power_off:
-  sequence:
-    - service: remote.send_command
-      entity_id: &apos;remote.zhu_wo_yao_kong_qi&apos;
-      data:
-        command:
-          - &apos;activate_power_off_dehumidification&apos;
-</pre>
+
     
 ### 2，研究MQTT HAV  
   
