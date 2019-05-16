@@ -30,6 +30,49 @@
 
 </pre>  
 
+3) 在自动化中实现开关控制功能  
+<pre>  - alias: turn on the AC1
+    hide_entity: true
+    trigger:
+      platform: state
+      entity_id: input_boolean.airconditioner1
+      from: &apos;off&apos;
+      to: &apos;on&apos;
+    action:
+<font color="#06989A">#      - service: ifttt.trigger</font>
+<font color="#06989A">#        data: {&quot;event&quot;: &quot;input_boolean.light1&quot;} </font>
+      - service: script.xiaomi_air_conditioner_power_on
+        entity_id: input_boolean.airconditioner1
+  - alias: turn off the AC1
+    hide_entity: true
+    trigger:
+      platform: state
+      entity_id: input_boolean.airconditioner1
+      from: &apos;on&apos;
+      to: &apos;off&apos;
+    action:
+<font color="#06989A">#      - service: ifttt.trigger</font>
+<font color="#06989A">#        data: {&quot;event&quot;: &quot;input_boolean.light1&quot;} </font>
+      - service: script.xiaomi_air_conditioner_power_off
+        entity_id: input_boolean.airconditioner1
+
+</pre>   
+4） 在script.yaml中添加描述  
+<pre>xiaomi_air_conditioner_power_on:
+  sequence:
+    - service: remote.send_command
+      entity_id: &apos;remote.zhu_wo_yao_kong_qi&apos;
+      data:
+        command:
+          - &apos;activate_power_on_dehumidification&apos;
+xiaomi_air_conditioner_power_off:
+  sequence:
+    - service: remote.send_command
+      entity_id: &apos;remote.zhu_wo_yao_kong_qi&apos;
+      data:
+        command:
+          - &apos;activate_power_off_dehumidification&apos;
+</pre>
     
 ### 2，研究MQTT HAV  
   
