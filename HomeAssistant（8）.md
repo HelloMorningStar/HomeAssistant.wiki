@@ -79,6 +79,8 @@ xiaomi_air_conditioner_power_off:
       - input_boolean.airconditioner1 #主卧空调开关
 </pre>  
     
-### 2，研究MQTT HAV  
+### 2，研究MQTT HVAV  
+HVAC (Heating, Ventilation and Air Conditioning)  
+  
   
 
