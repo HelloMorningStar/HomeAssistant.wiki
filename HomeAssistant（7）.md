@@ -41,6 +41,11 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
 ### 总结：
 1) 刷tasmota firmware；  
 2) 配置wifi，配置MQTT host ip，开关的名字Topic别忘记取；  
-3) 控制台启用自动发现`SetOption19 1`，物理开关状态设置 `PowerOnState 1`  
+3) 控制台启用自动发现`SetOption19 1`，物理开关状态设置 `PowerOnState 1`   
+
+### 添加温度和湿度传感器  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/854FF26D-0097-4378-8582-C2F80DAD4214.png)   
+
   
-## 2,IFTTT
+## 2,IFTTT  
+Sonoff用IFTTT不好玩，反应比较慢。
