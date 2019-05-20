@@ -44,7 +44,7 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
 3) 控制台启用自动发现`SetOption19 1`，物理开关状态设置 `PowerOnState 1`   
 
 ### 添加温度和湿度传感器  
-![](https://github.com/HelloMorningStar/add_pic/blob/master/854FF26D-0097-4378-8582-C2F80DAD4214.png)   
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-20%2019-06-53.png)     
 
   
 ## 2,IFTTT  
