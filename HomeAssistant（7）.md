@@ -36,7 +36,8 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
 `SetOption19 1` - Enables MQTT discovery\  
 进入设备控制台输入以上命令： http://192.168.2.173/cs?  
 更多命令参考：https://github.com/arendst/Sonoff-Tasmota/wiki/Commands  
-开关上电状态可以设置为`PowerOnState 1`这样就可以与物理开关状态一致（但是，物理开关关闭后sonoff在homeassistant就显示为不可用了），否则需要考虑增加射频开关（怎样增加射频开关？）
+开关上电状态可以设置为`PowerOnState 1`这样就可以与物理开关状态一致（但是，物理开关关闭后sonoff在homeassistant就显示为不可用了），否则需要考虑增加射频开关（怎样增加射频开关？） 
+也可以参考[Sonoff按钮总结](https://bbs.hassbian.com/thread-1358-1-1.html)
   
 ### 总结：
 1) 刷tasmota firmware；  
