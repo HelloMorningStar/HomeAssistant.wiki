@@ -51,7 +51,67 @@ Tasmota配置如下图
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-20%2019-17-58.png)  
   
 ### 添加人体传感器  
+硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)  
+Sonoff配置
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-22%2023-31-09.png)  
+出现两个开关，其中一个作为开关正常使用，另外一个作为人体传感器ON/OFF状态显示
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-22%2023-31-41.png)  
+configurational.yaml配置如下：  
+<pre>binary_sensor:
+  - platform: mqtt
+    name: &quot;PIR&quot;
+    qos: 1
+    state_topic: &quot;sonoff_MasterRoom_Lamp2/stat/POWER2&quot;
+    payload_on: &quot;ON&quot;
+    payload_off: &quot;OFF&quot;
+    device_class: motion
+</pre>  
+<pre>  - alias: turn on the lamp when human body sensor detect somebody in kitchen #
+    initial_state: true
+    hide_entity: true
+    trigger:
+      - platform: state
+        entity_id: binary_sensor.pir
+        to: &apos;on&apos;
+<font color="#06989A">#    condition:</font>
+<font color="#06989A">#      condition: or</font>
+<font color="#06989A">#      conditions:</font>
+<font color="#06989A">#      - condition: state</font>
+<font color="#06989A">#        entity_id: script.timer_off1</font>
+<font color="#06989A">#        state: &apos;on&apos;</font>
+    action:
+      - service: homeassistant.turn_on
+        entity_id: script.timed_switch1
+</pre>
+scripts.yaml配置如下：  
+<pre><font color="#06989A">#PIR </font>
+timed_switch1:
+  sequence:
+<font color="#06989A">    # Cancel ev. old timers</font>
+    - service: script.turn_off
+      entity_id: script.timer_off1
+<font color="#06989A">    # Set new timer</font>
+    - service: script.turn_on
+      entity_id: script.timer_off1
+<font color="#06989A">#    - condition: state</font>
+<font color="#06989A">#      entity_id: switch.wall_switch_left_158d0002234aaf</font>
+<font color="#06989A">#      state: &apos;off&apos;</font>
+    - service: homeassistant.turn_on
+      entity_id:
+        - switch.wall_switch_left_158d0002234aaf
+        - switch.chou_you_yan_ji #油烟机
 
+timer_off1:
+  sequence:
+    - delay: &apos;00:00:55&apos;
+    - service: homeassistant.turn_off
+      entity_id:
+        - switch.wall_switch_left_158d0002234aaf
+        - switch.chou_you_yan_ji #油烟机
+
+</pre>  
+以上设置可以保证在人体传感器能够检测到人的情况下，不会因反复触发而开关电气，这里设置55秒内只要检测有人就会保持工作台灯和抽油烟机开启，人离开以后55秒内会关闭灯以及抽油烟机。
   
 ## 2,IFTTT  
 Sonoff用IFTTT不好玩，反应比较慢。
