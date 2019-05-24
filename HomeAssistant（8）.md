@@ -81,6 +81,10 @@ xiaomi_air_conditioner_power_off:
     
 ### 2，研究MQTT HVAV  
 HVAC (Heating, Ventilation and Air Conditioning)  
-  
+参考[https://mou.science/2018/08/04/homeassistant-6/](此文)  以及[另外一篇文章](https://bbs.hassbian.com/thread-1817-1-1.html)，大概分为以下几个步骤：  
+1）配置一个MQTT客户端，安装MQTT库，运行客户端；  
+2）配置configuration.yaml;  
+3）测试；  
+4）将MQTT客户端作为服务运行
   
 
