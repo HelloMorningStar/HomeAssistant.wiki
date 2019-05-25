@@ -53,7 +53,8 @@ Tasmota配置如下图
   
 ### 添加人体传感器  
 硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
-![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)    
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-25%2023-58-04.png)
 Sonoff配置
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-22%2023-31-09.png)  
 出现两个开关，其中一个作为开关正常使用，另外一个作为人体传感器ON/OFF状态显示
