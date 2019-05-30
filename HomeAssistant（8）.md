@@ -87,6 +87,10 @@ HVAC (Heating, Ventilation and Air Conditioning)
 1）安装MQTT[客户端](https://www.npmjs.com/package/mqtt#install)，安装MQTT库，运行客户端；  
 2）配置configuration.yaml;  
 3）测试；  
-4）将MQTT客户端作为服务运行
+4）将MQTT客户端作为服务运行   
+以上理论可行，不过我目前用的是小米ir,不能用MQTT,好在有一个[componets](https://github.com/Anonym-tsk/home-assistant-components)  
+  
+### 3，研究Climate  
+
   
 
