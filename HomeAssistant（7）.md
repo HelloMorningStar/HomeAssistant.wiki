@@ -43,6 +43,7 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
 1) 刷tasmota firmware；  
 2) 配置wifi，配置MQTT host ip，开关的名字Topic别忘记取；  
 3) 控制台启用自动发现`SetOption19 1`，物理开关状态设置 `PowerOnState 1`   
+4）(Use `Backlog LedPower 0; SetOption31 1` to disable LED even when Wi-Fi or MQTT is not connected)
 
 ### 添加温度和湿度传感器  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-20%2019-06-53.png)     
