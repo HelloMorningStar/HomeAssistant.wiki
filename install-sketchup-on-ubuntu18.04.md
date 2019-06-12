@@ -2,22 +2,23 @@ https://medium.com/@kewshka/sketchup-pro-2018-on-ubuntu-18-04-bionic-9b33a798685
   
 install [winehq](https://forum.winehq.org/viewtopic.php?f=8&t=31605)  
 
-sudo dpkg --add-architecture i386 
-sudo apt clean
-sudo apt update -m
-sudo dpkg --configure -a
-sudo apt install -f
-sudo apt dist-upgrade
-....answer y and Y
-
-sudo wget -nc https://dl.winehq.org/wine-builds/winehq.key
-sudo apt-key add winehq.key
-
-sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main' 
-
-sudo add-apt-repository universe
-
-sudo apt update
-sudo apt install wine-stable
-....answer y
-sudo apt update
+sudo dpkg --add-architecture i386   
+sudo apt clean  
+sudo apt update -m  
+sudo dpkg --configure -a  
+sudo apt install -f  
+sudo apt dist-upgrade  
+....answer y and Y  
+  
+sudo wget -nc https://dl.winehq.org/wine-builds/winehq.key  
+sudo apt-key add winehq.key  
+  
+sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main'   
+  
+sudo add-apt-repository universe  
+  
+sudo apt update  
+sudo apt install wine-stable  
+....answer y  
+sudo apt update  
+  
