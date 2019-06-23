@@ -46,7 +46,7 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
 4) Use `Backlog LedPower 0; SetOption31 1` to disable LED even when Wi-Fi or MQTT is not connected  
 
 
-### 添加温度和湿度传感器  
+### 添加温度和湿度传感器  (*确认配置和硬件连接正常情况下，遇到温湿度没有读数时，用墙壁开关断开再闭合)  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-20%2019-06-53.png)     
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/68747470733a2f2f63646e2e696e73747275637461626c65732e636f6d2f4638512f305538392f4a315745514b374a2f463851305538394a315745514b374a2e4d454449554d2e6a7067.jpeg)  
 AM2301 + out -分别对应连接Sonoff 3.3V GPIO14 GND  
