@@ -74,4 +74,11 @@ root@ubuntu:~# vi  /etc/default/grub
 找到GRUB_DEFAULT=0     #更改数字设置默认启动项，想要改为第N项默认就把0改成N-1看到启动界面是第几项N就是几，将数字减去1  
 GRUB_TIMEOUT=10 选项是设定菜单等待时间，默认为10秒，设置为-1取消倒计时，这个选项也可以一起更改。  
 2）重新生成GRUB的启动菜单配置文件(/boot/grub/grub.cfg),如果上面的一起配置，执行一次就可以。  
-root@ubuntu:~# update-grub  
+root@ubuntu:~# update-grub    
+  
+11，使用百度网盘，比windows下好用  
+sudo /home/your_usr_name/baidu/BaiduPCS-G  
+BaiduPCS-Go > login    我已经配置好了，自动登陆  
+退出命令logout  
+登陆后，输入下载命令 download -p 1000 your_filename_or_folder  
+我的下载路径也自动配置好了，会下载到非系统HDD的Download文件夹中
