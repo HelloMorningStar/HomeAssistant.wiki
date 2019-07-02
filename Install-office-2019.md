@@ -15,3 +15,7 @@ cd /d "%ProgramFiles%\Microsoft Office\Office16" #进入office的安装目录，
 cscript ospp.vbs /sethst:kms.address.org #设置KMS服务器  
 cscript ospp.vbs /act #立即激活   
 cscript ospp.vbs /dstatus #查看激活状态  
+5. 如果要更改安装路径  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/20180622142211751.png)  
+安装完成后重新启动，并将注册表修改回默认值 
+注意：应用程序图标的属性 - 快捷方式 需要修改为实际安装的路径
