@@ -8,9 +8,9 @@ SetchUp建立实心模型需要填充内部，用101插件修复大量未闭合�
 2，RST悬空   
 3，EN悬空或者0 （|某些主板EN下拉可以悬空，要download需要处于0）    
 4，TX接FT232RL RX  
-5, RX接FT232RL TX  
-6, GPIO 0接FT232RL GND  
-7, GPIO 2接FT232RL TTL3.3V （设置为1）我下载时唯一手持接触的引线    
+5，RX接FT232RL TX  
+6，GPIO 0接FT232RL GND  
+7，GPIO 2接FT232RL TTL3.3V （设置为1）我下载时唯一手持接触的引线    
 8，GND接FT232RL GND     
   
 ESP01引脚定义图   
