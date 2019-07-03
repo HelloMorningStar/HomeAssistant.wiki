@@ -4,8 +4,18 @@
 SetchUp建立实心模型需要填充内部，用101插件修复大量未闭合曲面，还在尝试中。生成的stl文件还需要用软件验证，验证通过后才可以发出去3D打印。  
   
 ESP01引脚定义图  
+需要用到的引脚： 
+1，3V3接FT232 RX TTL3.3V 
+2，RST悬空 
+3，EN悬空或者0 （|某些主板EN下拉可以悬空，要download需要处于0）  
+4，TX接FT232RL RX
+5, RX接FT232RL TX
+6, GPIO 0接FT232RL GND
+7, GPIO 2接FT232RL TTL3.3V （设置为1）我下载时唯一手持接触的引线  
+8，GND接FT232RL GND  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/v2-0e7ebba571078796e942ec4fe7b70ba6_hd.jpg)  
 成功写入（千万不要使用面包板，杜邦线要尽量短）  
 FT232RL usb ttl转换器电压输入3.3v  
 flash download tools v3.6.6（[驱动下载](http://www.ftdichip.com/Drivers/VCP.htm)）设置如下：  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/flash_download_tool_setup.PNG)  
+如果界面处于等待，可以用RST接地然后分开
