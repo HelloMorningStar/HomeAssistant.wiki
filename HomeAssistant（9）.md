@@ -20,3 +20,6 @@ FT232RL usb ttl转换器电压输入3.3v
 flash download tools v3.6.6（[驱动下载](http://www.ftdichip.com/Drivers/VCP.htm)）设置如下：  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/flash_download_tool_setup.PNG)  
 如果界面处于等待，可以用RST接地然后分开  
+  
+Relay设置，这个产品有些问题，需要自己飞线(VCC和EN短接)和删除一个电阻R2  （如果不修改直接上ESP8266 01S模块无法启动）
+![](https://github.com/HelloMorningStar/add_pic/blob/master/s-l1600.jpg)  
