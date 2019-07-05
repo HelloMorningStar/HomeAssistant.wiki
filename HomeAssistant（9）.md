@@ -13,7 +13,7 @@ SetchUp建立实心模型需要填充内部，用101插件修复大量未闭合�
 7，GPIO 2接FT232RL TTL3.3V （设置为1）我下载时唯一手持接触的引线    
 8，GND接FT232RL GND     
   
-ESP01引脚定义图   
+安信可ESP01s引脚定义图   
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/v2-0e7ebba571078796e942ec4fe7b70ba6_hd.jpg)    
 成功写入（千万不要使用面包板，杜邦线要尽量短）  
 FT232RL usb ttl转换器电压输入3.3v   
