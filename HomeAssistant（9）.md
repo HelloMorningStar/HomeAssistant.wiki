@@ -24,4 +24,7 @@ flash download tools v3.6.6（[驱动下载](http://www.ftdichip.com/Drivers/VCP
 Relay设置，这个产品有些问题，需要自己飞线(VCC和EN短接)和删除一个电阻R2  （如果不修改直接上ESP8266 01S模块无法启动）
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/s-l1600.jpg)  
 Relay用到ESP8266 01S GPIO 0输出电平控制（当然可以定义其它端口控制，只是插座正好是GPIO 0端口对上），设置GPIO 0为Relay即可
-![](https://github.com/HelloMorningStar/add_pic/blob/master/esp01.PNG)
+![](https://github.com/HelloMorningStar/add_pic/blob/master/esp01.PNG)  
+  
+## ESP01烧firmware  
+参考这篇[文档](https://www.allaboutcircuits.com/projects/update-the-firmware-in-your-esp8266-wi-fi-module/)
