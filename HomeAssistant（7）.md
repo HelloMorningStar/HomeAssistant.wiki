@@ -56,6 +56,8 @@ Tasmota配置如下图
   
 ### 添加人体传感器  
 硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
+执行“SwitchMode2 1”  
+
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-25%2023-58-04.png)  
 1.感应模块通电后有一分钟左右的初始化时间，在此期间模块会间隔地输出0-3 次，一分钟后进入待机状态。  
