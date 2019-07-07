@@ -57,7 +57,10 @@ Tasmota配置如下图
 ### 添加人体传感器  
 硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)    
-![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-25%2023-58-04.png)
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-25%2023-58-04.png)  
+1.感应模块通电后有一分钟左右的初始化时间，在此期间模块会间隔地输出0-3 次，一分钟后进入待机状态。  
+2.应尽量避免灯光等干扰源近距离直射模块表面的透镜，以免引进干扰信号产生误动作；使用环境尽量避免流动的风，风也会对感应器造成干扰。  
+3.感应模块采用双元探头，探头的窗口为长方形，双元（A元B元）位于较长方向的两端，当人体从左到右或从右到左走过时,红外光谱到达双元的时间、距离有差值，差值越大，感应越灵敏，当人体从正面走向探头或从上到下或从下到上方向走过时，双元检测不到红外光谱距离的变化，无差值，因此感应不灵敏或不工作；所以安装感应器时应使探头双元的方向与人体活动最多的方向尽量相平行，保证人体经过时先后被探头双元所感应。为了增加感应角度范围，本模块采用圆形透镜，也使得探头四面都感应，但左右两侧仍然比上下两个方向感应范围大、灵敏度强，安装时仍须尽量按以上要求。  
 Sonoff配置
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-22%2023-31-09.png)  
 出现两个开关，其中一个作为开关正常使用，另外一个作为人体传感器ON/OFF状态显示
