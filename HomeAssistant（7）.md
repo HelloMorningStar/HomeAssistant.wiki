@@ -57,6 +57,7 @@ Tasmota配置如下图
 ### 添加人体传感器  
 硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
 执行“SwitchMode2 1”  
+# 注：我遇到的问题是放置在厨房窗台上，窗户打开，可能有对流气流，导致感应器反复触发
 
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-25%2023-58-04.png)  
