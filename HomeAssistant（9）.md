@@ -29,9 +29,9 @@ Relay用到ESP8266 01S GPIO 0输出电平控制（当然可以定义其它端口
 ## ESP01烧firmware  
 参考这篇[文档](https://www.allaboutcircuits.com/projects/update-the-firmware-in-your-esp8266-wi-fi-module/)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/ESP-01_Connection_Diagram_Rev.A2.png)
-以上注意，
+以上注意，电源拉高部分全部用专用电源，串口转化器直接RX/TX两根线对ESP01比较稳定  
 On your ESP programming setup,   
-1）**press and hold** the Reset button,   
+1）**press and hold** the Reset button(then turn on the power supply for esp01 ),   
 2）and then **press and hold** the Flash button.   
 3）**Release** the Reset button,   
 4）and then **release** the Flash button.   
