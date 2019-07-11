@@ -29,10 +29,12 @@ Relay用到ESP8266 01S GPIO 0输出电平控制（当然可以定义其它端口
 ## ESP01烧firmware  
 参考这篇[文档](https://www.allaboutcircuits.com/projects/update-the-firmware-in-your-esp8266-wi-fi-module/)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/ESP-01_Connection_Diagram_Rev.A2.png)
+以上注意，
 On your ESP programming setup,   
 1）**press and hold** the Reset button,   
 2）and then **press and hold** the Flash button.   
 3）**Release** the Reset button,   
 4）and then **release** the Flash button.   
 5）Click the START button in the Flash Download Tool GUI window.   
-The download should begin, and its progress should be shown in the Flash Download Tool GUI window and the log window.
+The download should begin, and its progress should be shown in the Flash Download Tool GUI window and the log window.  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/ESP01burning-sonoff.PNG)
