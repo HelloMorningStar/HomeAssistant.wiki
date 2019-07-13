@@ -8,4 +8,4 @@
 2) upgrade to minimal version  
 3) download sonoff version which are you needed  
 4) then upgrade to this version by OTA   
-all above, you'ld like to download firmware by your computer.  
+### All above, you'ld like to download firmware by your computer.  
