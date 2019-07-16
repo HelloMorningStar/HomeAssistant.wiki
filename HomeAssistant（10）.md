@@ -45,8 +45,11 @@ AO输出：0.1-0.3V（相对无污染），最高浓度电压4V左右
 1）无污染气体时MQ135内部断开 DO输出高电平DO电压3.12V，ESP01 RX电压3.12V；  
 2）有污染气体时MQ135内部导通，DO输出电压0V    
   
+## 调试
+顺时针方向调高了灵敏度，目前时AO输出电压0.080V时触发DO低电平；正常情况下AO输出电平为0.041V
+  
 
-## ESP01配置： 
+## ESP01配置(控制继电器时，继电器设置为低电平触发)： 
 ![](https://github.com/HelloMorningStar/private/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190716113402.png)  
 ![](https://github.com/HelloMorningStar/private/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_201907161134021.png)
 
