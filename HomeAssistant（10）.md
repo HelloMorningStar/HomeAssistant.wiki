@@ -30,8 +30,10 @@ AO输出：0.1-0.3V（相对无污染），最高浓度电压4V左右
 1、VCC:接电源正极(5V)  
 2、GND:接电源负极  
 3、DO:TTL开关信号输出  
-4、AO:模拟信号输出   
- 
+4、AO:模拟信号输出     
+  
+# 参考浓度可通过蓝色电位器调节,顺时针旋转参考浓度降低，逆时针旋转，参考浓度升高   
+   
 ![](https://github.com/HelloMorningStar/private/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190716105739.jpg)
 上图为对酒精的测试,AD值达到2.5V以上MQ135红灯亮,DO输出低电平0V
 ![](https://github.com/HelloMorningStar/private/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_201907161113592.jpg)  
