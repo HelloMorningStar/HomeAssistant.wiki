@@ -30,7 +30,9 @@ AO输出：0.1-0.3V（相对无污染），最高浓度电压4V左右
 1、VCC:接电源正极(5V)  
 2、GND:接电源负极  
 3、DO:TTL开关信号输出  
-4、AO:模拟信号输出  
+4、AO:模拟信号输出   
+ 
+![](https://github.com/HelloMorningStar/private/blob/master/1.mp4)
   
 # tasmota upgrade firmware by OTA  
 1) download sonoff-minimal.bin  
