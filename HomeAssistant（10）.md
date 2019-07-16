@@ -32,7 +32,10 @@ AO输出：0.1-0.3V（相对无污染），最高浓度电压4V左右
 3、DO:TTL开关信号输出  
 4、AO:模拟信号输出   
  
-[对酒精测试](https://github.com/HelloMorningStar/private/blob/master/1.mp4)
+![](https://github.com/HelloMorningStar/private/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190716105739.jpg)
+上图为对酒精的测试  
+![](https://github.com/HelloMorningStar/private/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_201907161113592.jpg)  
+上图为ESP01接线图，电阻为1KΩ
   
 # tasmota upgrade firmware by OTA  
 1) download sonoff-minimal.bin  
