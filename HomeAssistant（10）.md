@@ -1,6 +1,6 @@
 # MQ135
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/MQ135.jpg)  
-接线图  
+接线图（按此图我失败了，后续我修改了连接方式可以用tasmota显示MQ135 DO输出的状态）  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/esp8266_gas_sensor.png?raw=true)    
   
 ### MQ-135传感器简介：  
