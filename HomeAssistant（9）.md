@@ -43,5 +43,9 @@ The download should begin, and its progress should be shown in the Flash Downloa
 # 终结以上烧录方式，参考这张图即可  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/O1CN01h0DFIZ1LS4B7j5QIS_!!2922621297.jpg)    
 注意共地很重要！！！  
-[参考安信可文档](https://wiki.ai-thinker.com/esp_download)  
+[参考安信可文档](https://wiki.ai-thinker.com/esp_download)    
+
+### 不忍目视的焊接水平  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190719151607.jpg)  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190719151621.jpg)
  
