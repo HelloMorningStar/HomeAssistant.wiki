@@ -31,11 +31,6 @@ Relay用到ESP8266 01S GPIO 0输出电平控制（当然可以定义其它端口
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/ESP-01_Connection_Diagram_Rev.A2.png)
 以上注意，电源拉高部分全部用专用电源，串口转化器直接RX/TX两根线对ESP01比较稳定    
   
-# 终结以上烧录方式，参考这张图即可  
-![](https://github.com/HelloMorningStar/add_pic/blob/master/O1CN01h0DFIZ1LS4B7j5QIS_!!2922621297.jpg)  
-  
-
-
 On your ESP programming setup,   
 1）**press and hold** the Reset button(then turn on the power supply for esp01 ),   
 2）and then **press and hold** the Flash button.   
@@ -43,4 +38,8 @@ On your ESP programming setup,
 4）and then **release** the Flash button.   
 5）Click the START button in the Flash Download Tool GUI window.   
 The download should begin, and its progress should be shown in the Flash Download Tool GUI window and the log window.  
-![](https://github.com/HelloMorningStar/add_pic/blob/master/ESP01burning-sonoff.PNG)
+![](https://github.com/HelloMorningStar/add_pic/blob/master/ESP01burning-sonoff.PNG)   
+  
+# 终结以上烧录方式，参考这张图即可  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/O1CN01h0DFIZ1LS4B7j5QIS_!!2922621297.jpg)    
+注意共地很重要！！！
