@@ -45,7 +45,8 @@ The download should begin, and its progress should be shown in the Flash Downloa
 注意共地很重要！！！  
 [参考安信可文档](https://wiki.ai-thinker.com/esp_download)    
 
-### 不忍目视的焊接水平  
-![](https://github.com/HelloMorningStar/add_pic/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190719151607.jpg)  
+### 不忍目视的焊接水平（还好可以正常工作）  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190719151607.jpg)   
+这个奇葩的焊接水平，把三极管这么大的焊盘的铜皮给焊没了:(
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190719151621.jpg)
  
