@@ -25,3 +25,5 @@ sudo apt update
 以上安装后会提示wine不存在，[参考](https://askubuntu.com/questions/910536/wine-command-not-found)输入以下命令    
 sudo apt install wine-stable winetricks  
 测试可行 
+ 
+Don't do that
