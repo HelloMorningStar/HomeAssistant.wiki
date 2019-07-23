@@ -1,7 +1,7 @@
-1, reference [RTL8821CU](https://github.com/whitebatman2/rtl8821CU)  
-2, it's working!  
-3, i've done these  
-0) turn off BIOS security boot
+* reference [RTL8821CU](https://github.com/whitebatman2/rtl8821CU)  
+* it's working!  
+* i've done these  
+1) turn off BIOS security boot  
 1) sudo git clone https://github.com/whitebatman2/rtl8821CU.git  
 2) apt-get install dkms  
 3) cd /rtl8821CU   
