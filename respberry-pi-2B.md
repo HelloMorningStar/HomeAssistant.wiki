@@ -11,4 +11,7 @@ installation
    2- 5V power supply and good mini usb cable(not use cheap power supply or cable)  
    3- download [sd card writing tool(balenaEtcher)](https://www.balena.io/etcher/)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/flash%20repberry%20pi%202b.PNG)
-   4-   
+3) first boot  
+   the first boot needs a working Ethernet connection.  
+   the login username and password is "ubuntu"  
+4) 
