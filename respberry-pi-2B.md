@@ -14,4 +14,6 @@ installation
 3) first boot  
    the first boot needs a working Ethernet connection.  
    the login username and password is "ubuntu"  
-4) 
+4) optional PPAs  
+   sudo add-apt-repository ppa:ubuntu-raspi2/ppa   
+   sudo apt-get update    
