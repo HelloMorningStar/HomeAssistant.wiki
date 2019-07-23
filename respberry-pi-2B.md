@@ -10,4 +10,5 @@ installation
    1- prepare for sd card  
    2- 5V power supply and good cable(not cheap cable)  
    3- download [sd card writing tool(balenaEtcher)](https://www.balena.io/etcher/)    
+![](https://github.com/HelloMorningStar/add_pic/blob/master/flash%20repberry%20pi%202b.PNG)
    4-   
