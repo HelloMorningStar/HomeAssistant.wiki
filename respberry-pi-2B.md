@@ -6,8 +6,8 @@ reference: [Install ubuntu18 on pi2b and pi3b/b+](https://wiki.ubuntu.com/ARM/Ra
 pi2 download: [download](http://cdimage.ubuntu.com/ubuntu/releases/18.04/release/ubuntu-18.04.2-preinstalled-server-armhf+raspi2.img.xz)   
 installation  
 1) download above ubuntu image, then unzip downloads to get the image file
-2) writing a image to the SD card  
-   1- prepare for sd card
-   2- 5V power supply and good cable(not cheap cable)
-   3- download [sd card writing tool(balenaEtcher)](https://www.balena.io/etcher/)  
-   4- 
+2) writing a image to the SD card    
+   1- prepare for sd card  
+   2- 5V power supply and good cable(not cheap cable)  
+   3- download [sd card writing tool(balenaEtcher)](https://www.balena.io/etcher/)    
+   4-   
