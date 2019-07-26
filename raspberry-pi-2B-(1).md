@@ -49,6 +49,14 @@ booting error
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-07-26%2017-22-02.png)   
 you just edit  
 sudo nano /lib/modules-load.d/open-iscsi.conf   
-and remark ib_iser
+and remark ib_iser. 
+### Error found when loading /root/.profile
+mesg: ttyname failed: Inappropriate ioctl for device
+As result the session will not be configured correctly.
+You should fix the problem as soon as feasible.    
+nano /root/.profile  
+
+tty -s && mesg n || true   
+
 ## good luck for u!
    
