@@ -45,7 +45,7 @@ sudo systemctl set-default graphical.target
 ctrl+alt+F7 #shift into command  
 ctrl+alt+F2 #shift into windows    
 ## 9) trouble shorting      
-booting error   
+### booting error   
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-07-26%2017-22-02.png)   
 you just edit  
 sudo nano /lib/modules-load.d/open-iscsi.conf   
