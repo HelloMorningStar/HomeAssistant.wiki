@@ -18,3 +18,16 @@ installation
 4) optional PPAs  
    sudo add-apt-repository ppa:ubuntu-raspi2/ppa   
    sudo apt-get update    
+       
+   Further/updated Raspberry Pi packages can be found in the Ubuntu Pi Flavour Maker PPA. Many of these packages rely on the user being a member of groups:      
+   sudo groupadd -f --system gpio   
+   sudo groupadd -f --system i2c   
+   sudo groupadd -f --system input   
+   sudo groupadd -f --system spi     
+5) choose an desktop
+   This is a small ubuntu-server image. If you want a full desktop, go ahead and do so:    
+   $ sudo apt-get install xubuntu-desktop  # or  
+   $ sudo apt-get install lubuntu-desktop  # or   
+   $ sudo apt-get install kubuntu-desktop  # etc   
+   if u have any confuses, please reference this link it's about [those desktops differents.](https://blog.csdn.net/github_35160620/article/details/52374492)  i have choosen xubuntu that is a Xfce desktop for older or lowercpu like raspberry pi 2B, because i'd like never to use it. 
+   
