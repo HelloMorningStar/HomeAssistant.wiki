@@ -5,7 +5,8 @@
 if you can't building it, try these:     
 sudo apt-get install libffi-dev    
 sudo apt-get install portaudio19-dev   
-sudo apt-get install libzbar-dev libzbar0   
+sudo apt-get install libzbar-dev libzbar0     
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev   
 
 ## 3) setup raspberry as a router(as AP)  
 I want to test esp01 connect "raspberry router" by WiFi(raspberry router use lan to connect to internet), if i success i can save one wireless router for demo system.    
