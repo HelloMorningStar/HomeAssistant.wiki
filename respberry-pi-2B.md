@@ -24,7 +24,8 @@ installation
    sudo groupadd -f --system i2c   
    sudo groupadd -f --system input   
    sudo groupadd -f --system spi     
-5) choose an desktop
+5) choose an desktop   
+   if u want to use "ssh -X usr@ip" and "sudo gedit xxx", u should install an desktop or u will get an error like these "mkdir: cannot create directory '/run/user/0': Permission denied X11 connection rejected because of wrong authentication. Unable to init server: Could not connect: Connection refused"
    This is a small ubuntu-server image. If you want a full desktop, go ahead and do so:    
    $ sudo apt-get install xubuntu-desktop  # or  
    $ sudo apt-get install lubuntu-desktop  # or   
