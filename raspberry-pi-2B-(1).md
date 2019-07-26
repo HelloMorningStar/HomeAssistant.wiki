@@ -36,7 +36,7 @@ installation
 ## 7) Create a swap partition  
 The Raspberry Pi 2 has 1Gb of RAM; to tackle the massive Ubuntu, installing a swap partition is a good thing. Type in  
 sudo apt-get install dphys-swapfile    
-
+[more](http://www.knight-of-pi.org/installation-of-ubuntu-on-a-raspberry-pi/)
   
 ## good luck for u!
    
