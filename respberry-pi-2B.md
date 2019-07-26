@@ -30,5 +30,9 @@ installation
    $ sudo apt-get install lubuntu-desktop  # or   
    $ sudo apt-get install kubuntu-desktop  # etc   
    if u have any confuses, please reference this link it's about [those desktops differents.](https://blog.csdn.net/github_35160620/article/details/52374492)  i have choosen xubuntu that is a Xfce desktop for older or lowercpu like raspberry pi 2B, because i'd like never to use it.     
-   if u want to use "ssh -X usr@ip" and "sudo gedit xxx", u should chose and install an desktop or u will get an error like these "mkdir: cannot create directory '/run/user/0': Permission denied X11 connection rejected because of wrong authentication. Unable to init server: Could not connect: Connection refused"
+   if u want to use "ssh -X usr@ip" and "sudo gedit xxx", u should chose and install an desktop or u will get an error like these "mkdir: cannot create directory '/run/user/0': Permission denied X11 connection rejected because of wrong authentication. Unable to init server: Could not connect: Connection refused"  
+6) Accelerated X driver and VideoCore  
+   i haven't install those codecs, i think i don't need them in this project.    
+  
+## good luck for u!
    
