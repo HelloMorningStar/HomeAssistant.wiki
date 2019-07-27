@@ -83,7 +83,7 @@ BaiduPCS-Go > login    我已经配置好了，自动登陆
 登陆后，输入下载命令 download -p 1000 your_filename_or_folder  
 我的下载路径也自动配置好了，会下载到非系统HDD的Download文件夹中     
    
-11，modify timezone   
+12，modify timezone   
 sudo tzselect   
 sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime   
 
