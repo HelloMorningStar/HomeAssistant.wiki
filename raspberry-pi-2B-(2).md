@@ -7,8 +7,10 @@ sudo apt-get install libffi-dev
 sudo apt-get install portaudio19-dev   
 sudo apt-get install libzbar-dev libzbar0     
 sudo apt-get install build-essential libssl-dev libffi-dev python-dev   
+### above commands can sovle my problems, perhaps only use the forth command is ok for you. 
 
 ## 3) setup raspberry as a router(as AP)  
-I want to test esp01 connect "raspberry router" by WiFi(raspberry router use lan to connect to internet), if i success i can save one wireless router for demo system.    
+I want to test esp01 connect "raspberry router" by WiFi(raspberry router use the lan to connect to internet), if i have got success i can save one wireless router for demo system.    
 i can tell u how to setup that, if i have finished those tests.   
-please wating......  
+please wating......    
+i have tried and tested to setup wireless AP in xubuntu, it's so simple that you just click on the net icon(the right of status cloum), then try do it.    
