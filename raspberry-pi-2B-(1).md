@@ -57,6 +57,14 @@ You should fix the problem as soon as feasible.
 nano /root/.profile  
 
 tty -s && mesg n || true   
+  
+### the problem of "sudo gedit configuration.yaml"   
+You need to connect this snap to the gnome platform snap.   
+
+You can do this with those commands:   
+snap install gnome-3-28-1804   
+snap connect gedit:gnome-3-28-1804 gnome-3-28-1804   
+?
 
 ## good luck for u!
    
