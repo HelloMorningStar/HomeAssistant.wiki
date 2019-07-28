@@ -61,13 +61,15 @@ tty -s && mesg n || true
 ### the problem of "sudo gedit configuration.yaml"   
 You need to connect this snap to the gnome platform snap.     
   
-### test t-flash speed  
-dd bs=1M count=128 if=/dev/zero of=test conv=fdatasync    
+
 
 You can do this with those commands:   
 snap install gnome-3-28-1804   
 snap connect gedit:gnome-3-28-1804 gnome-3-28-1804   
-?
+?   
+  
+### test t-flash speed  
+dd bs=1M count=128 if=/dev/zero of=test conv=fdatasync
 
 ## good luck for u!
    
