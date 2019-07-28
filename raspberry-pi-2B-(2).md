@@ -12,6 +12,4 @@ i can tell u how to setup that, if i have finished those tests.
 please wating......    
 i have tried and tested to setup wireless AP in xubuntu, it's so simple that you just click on the net icon(the right of status cloum), then try do it.      
 
-2019-07-27 19:44:44 ERROR (SyncWorker_0) [homeassistant.util.yaml.loader] YAML file /home/homeassistant/.homeassistant/configuration.yaml contains duplicate key "group". Check lines 266 and 400.
-2019-07-27 19:44:44 ERROR (SyncWorker_0) [homeassistant.util.yaml.loader] YAML file /home/homeassistant/.homeassistant/configuration.yaml contains duplicate key "automation". Check lines 267 and 488.
 
