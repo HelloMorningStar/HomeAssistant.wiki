@@ -7,7 +7,7 @@ pi2 download: [download](http://cdimage.ubuntu.com/ubuntu/releases/18.04/release
 installation  
 ## 1) download above ubuntu image, then unzip downloads to get the image file
 ## 2) writing a image to the microSD card    
-   1- prepare for sd card  [How to chose a microSD card?](http://www.pidramble.com/wiki/benchmarks/microsd-cards)   
+   1- prepare for sd card  [How to chose a microSD card?](http://www.pidramble.com/wiki/benchmarks/microsd-cards) try samsung evo+ or evo plus, evo + is more suitable for raspberry.   
    2- 5V power supply and good mini usb cable(not use cheap power supply or cable)  
    3- download [sd card writing tool(balenaEtcher)](https://www.balena.io/etcher/)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/flash%20repberry%20pi%202b.PNG)   
