@@ -89,5 +89,6 @@ sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
   
 13, install ssh   
 service ssh status   
+sudo apt install ssh   
 
 
