@@ -88,7 +88,8 @@ HVAC (Heating, Ventilation and Air Conditioning)
 2）配置configuration.yaml;  
 3）测试；  
 4）将MQTT客户端作为服务运行   
-以上理论可行，不过我目前用的是小米ir,不能用MQTT,好在有一个[componets](https://github.com/Anonym-tsk/home-assistant-components)  
+以上理论可行，不过我目前用的是小米ir,不能用MQTT,好在有一个[componets](https://github.com/Anonym-tsk/home-assistant-components)   
+5) 关于使用customer components时，去github将components克隆到本地，然后将相应的componets复制到/.homeassistant/customer_components/目录下，在yaml文件中按照例子进行配置即可使用
   
 ### 3，研究Climate  
 
