@@ -85,6 +85,9 @@ BaiduPCS-Go > login    我已经配置好了，自动登陆
    
 12，modify timezone   
 sudo tzselect   
-sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime   
+sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime     
+  
+13, install ssh   
+service ssh status   
 
 
