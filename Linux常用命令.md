@@ -90,5 +90,6 @@ sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 13, install ssh   
 service ssh status   
 sudo apt install ssh   
+[See more](https://linuxconfig.org/enable-ssh-on-ubuntu-18-04-bionic-beaver-linux)
 
 
