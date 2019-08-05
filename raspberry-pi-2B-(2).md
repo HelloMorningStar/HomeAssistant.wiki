@@ -17,4 +17,10 @@ it can supports the floorplan on homeassistant 0.96.5!!! it's a good news!!!
 but it's very strange, it can't work again afteri've rebooted iOS.   
   
 ### 5) install dolphin on iOS10.3.3   
-floorplan working again even after i have reboot the iPad(iOS10.3.3)
+floorplan working again even after i have reboot the iPad(iOS10.3.3)  
+test:  
+1, reboot iPad; not restart homeassistant0.96.5 ------ working fine  
+2, not reboot iPad; restart homeassistant0.96.5 ------ working fine   
+3, reboot iPad again; ------ working fine    then restart homeassistant0.96.5 ------ working pretty good!!!   
+on full screen mode of dolphin, the ui is the best compare with other web browser.    
+ 
