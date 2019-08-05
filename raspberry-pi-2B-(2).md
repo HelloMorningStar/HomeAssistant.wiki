@@ -14,7 +14,7 @@ i have tried and tested to setup wireless AP in xubuntu, it's so simple that you
 
 ## 4）install microsoft Edge on iOS10.3.3  
 it can supports the floorplan on homeassistant 0.96.5!!! it's a good news!!!  
-but it's very strange, it can't work again afteri've rebooted iOS.   
+but it's very strange, it can't work again after i've rebooted iPad.   
   
 ## 5) install dolphin on iOS10.3.3   
 floorplan working again even after i have reboot the iPad(iOS10.3.3)  
