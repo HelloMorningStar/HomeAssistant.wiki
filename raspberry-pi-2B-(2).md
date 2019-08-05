@@ -23,4 +23,4 @@ test:
 2, not reboot iPad; restart homeassistant0.96.5 ------ working fine   
 3, reboot iPad again; ------ working fine    then restart homeassistant0.96.5 ------ working pretty good!!!   
 on full screen mode of dolphin, the ui is the best compare with other web browser.    
- 
+![](https://github.com/HelloMorningStar/add_pic/blob/master/IMG_0528.PNG)
