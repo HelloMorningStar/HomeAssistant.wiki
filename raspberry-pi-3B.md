@@ -3,5 +3,5 @@ https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 you need pay attation to the power supply have been upgraded to  2.5 A, and i'm interesting to 64bit cpu and 64bit ubuntu run on it.  
 ## 1) Download 64bit ubuntu   
 https://wiki.ubuntu.com/ARM/RaspberryPi  
-2) reference raspberry pi 2B [(i have wrote the text before)](https://github.com/HelloMorningStar/HomeAssistant/wiki/raspberry-pi-2B-(1))   
+## 2) reference raspberry pi 2B [(i have wrote the text before)](https://github.com/HelloMorningStar/HomeAssistant/wiki/raspberry-pi-2B-(1))   
 then, i'll try it and write any differents or problems compare with raspberry 2B. 
