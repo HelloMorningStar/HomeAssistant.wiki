@@ -128,4 +128,23 @@ timer_off1:
 ### 我的焊接水平 —— 超级烂！！！ GPIO14被我焊没了，改用GPIO3还是可以用的，不过只能用3.3V供电了，上220V SONOFF就不能正常工作。汲取的教训，后续Sonoff的焊接还可以，没有出现以上故障。
   
 ## 2,IFTTT  
-Sonoff用IFTTT不好玩，反应比较慢。
+Sonoff用IFTTT不好玩，反应比较慢。    
+    
+## 修改IP     
+root@ubuntu:~# vim /etc/netplan/50-cloud-init.yaml   
+   
+network:   
+    ethernets:   
+        eth0:   
+            addresses:   
+            - 192.168.15.72/20  
+            gateway4: 192.168.12.2   
+            nameservers:   
+                addresses:   
+                - 223.5.5.5   
+                search: []   
+            optional: true   
+    version: 2   
+执行命令 使配置生效   
+
+root@ubuntu:~# netplan apply   
