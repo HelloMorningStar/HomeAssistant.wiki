@@ -58,9 +58,5 @@ nano /root/.profile
 
 tty -s && mesg n || true   
 
-  
-### test t-flash speed  
-dd bs=1M count=128 if=/dev/zero of=test conv=fdatasync
-
 ## good luck for u!
    
