@@ -12,13 +12,8 @@ and flsh ubuntu18.04.3 arm64 on TF card (https://ubuntu.com/download/iot/install
 "sudo apt-get install xubuntu-desktop" install error, cause do not forbid ipv6. try do these:  
 cd /etc/netplan    
 sudo nano 50-cloud-init.yaml   
-# This file is generated from information provided by    
-# the datasource.  Changes to it will not persist across an instance.   
-# To disable cloud-init's network configuration capabilities, write a file   
-# /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg with the following:   
-# network: {config: disabled}   
 network:   
-    version: 2  
+    version: 2   
     ethernets:   
         eth0:   
             dhcp4: no   
@@ -26,7 +21,8 @@ network:
             gateway4: 192.168.2.1   
             match:   
                 macaddress: xx:xx:xx:xx:xx:xx   
-            set-name: eth0   
+            set-name: eth0  
             nameservers:   
-              addresses: [8.8.8.8,114.114.114.114]     
+              addresses: [8.8.8.8,114.114.114.114]   
+    
  
