@@ -91,5 +91,7 @@ sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 service ssh status   
 sudo apt install ssh   
 [See more](https://linuxconfig.org/enable-ssh-on-ubuntu-18-04-bionic-beaver-linux)
-
+   
+14, modify the whole directory rights  
+chmod 777 * -R
 
