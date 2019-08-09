@@ -76,5 +76,7 @@ The following NEW packages will be installed:
 0 upgraded, 3 newly installed, 0 to remove and 0 not upgraded.
 Need to get 2,092 kB of archives.
 After this operation, 12.6 MB of additional disk space will be used.
-Do you want to continue? [Y/n] y</pre>
+Do you want to continue? [Y/n] y</pre>   
+### Can't install xserver-xorg-video-fbturbo       
+https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation
 
