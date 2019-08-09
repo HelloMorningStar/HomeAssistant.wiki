@@ -4,4 +4,5 @@ you need pay attation to the power supply have been upgraded to  2.5 A, and i'm 
 ## 1) Download 64bit ubuntu   
 https://wiki.ubuntu.com/ARM/RaspberryPi  
 ## 2) reference raspberry pi 2B [(i have wrote down the text before)](https://github.com/HelloMorningStar/HomeAssistant/wiki/raspberry-pi-2B-(1))   
-then, i'll try it and write any differents or problems compare with raspberry 2B. 
+then, i'll try it and write any differents or problems compare with raspberry 2B.   
+https://www.raspberrypi.org/forums/viewtopic.php?t=220079
