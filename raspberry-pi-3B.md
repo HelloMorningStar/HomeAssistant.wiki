@@ -58,4 +58,5 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 </pre>
 ### install xubuntu-desktop error   
 low power alarm  
-i think that the second raspberry pi3B power cable is not good, it is able to continue with installing after i have changeed my power cable.
+i think that the second raspberry pi3B power cable is not good, it is able to continue with installing after i have changeed my power cable.  
+i have checked the xiaomi socket with 3USB, it's only output 2A. i have used ipad charger to take the place of xiaomi socket. 
