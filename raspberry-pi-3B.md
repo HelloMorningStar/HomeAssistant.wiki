@@ -78,5 +78,7 @@ Need to get 2,092 kB of archives.
 After this operation, 12.6 MB of additional disk space will be used.
 Do you want to continue? [Y/n] y</pre>   
 ### Can't install xserver-xorg-video-fbturbo       
-https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation
+https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation   
+### above all failed   
+try this link https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/
 
