@@ -35,7 +35,7 @@ add
 net.ipv6.conf.all.disable_ipv6 =1   
 net.ipv6.conf.default.disable_ipv6 =1   
 net.ipv6.conf.lo.disable_ipv6 =1   
-<pre/>
+</pre>
   
 `sudo sysctl -p`     
 `ifconfig`   
@@ -55,7 +55,7 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         RX errors 0  dropped 0  overruns 0  frame 0
         TX packets 208  bytes 15984 (15.9 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
-</pre>    
+</pre>      
 
 ### install xubuntu-desktop error   
 low power alarm  
