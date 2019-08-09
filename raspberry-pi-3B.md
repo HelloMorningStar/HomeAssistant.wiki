@@ -10,8 +10,9 @@ please see this link: https://ubuntu.com/download/iot/raspberry-pi-2-3
 and flsh ubuntu18.04.3 arm64 on TF card (https://ubuntu.com/download/iot/installation-media) flashing work needs about fourty-five minutes   
 ## 3) trouble shooting  
 "sudo apt-get install xubuntu-desktop" install error, cause do not forbid ipv6. try do these:  
-cd /etc/netplan    
-sudo nano 50-cloud-init.yaml   
+`cd /etc/netplan`    
+`sudo nano 50-cloud-init.yaml ` 
+<pre> 
 network:   
     version: 2   
     ethernets:   
@@ -24,5 +25,35 @@ network:
             set-name: eth0  
             nameservers:   
               addresses: [8.8.8.8,114.114.114.114]   
-    
- 
+</pre>    
+`sudo netplan apply `     
+`ip a`  #check the new ip    
+sudo nano /etc/sysctl.conf   
+add   
+<pre>
+# IPv6 disabled   
+net.ipv6.conf.all.disable_ipv6 =1   
+net.ipv6.conf.default.disable_ipv6 =1   
+net.ipv6.conf.lo.disable_ipv6 =1   
+<pre/>
+  
+`sudo sysctl -p`     
+`ifconfig`   
+<pre>
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.2.50  netmask 255.255.255.0  broadcast 192.168.2.255
+        ether xx:xx:eb:xx:xx:67  txqueuelen 1000  (Ethernet)
+        RX packets 484798  bytes 637332757 (637.3 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 245039  bytes 18253124 (18.2 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 208  bytes 15984 (15.9 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 208  bytes 15984 (15.9 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+</pre>
+
