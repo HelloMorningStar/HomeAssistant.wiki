@@ -9,7 +9,7 @@ we don't need reference this link: https://www.raspberrypi.org/forums/viewtopic.
 please see this link: https://ubuntu.com/download/iot/raspberry-pi-2-3  
 and flsh ubuntu18.04.3 arm64 on TF card (https://ubuntu.com/download/iot/installation-media) flashing work needs about fourty-five minutes   
 ## 3) trouble shooting  
-"sudo apt-get install xubuntu-desktop" install error, cause do not forbid ipv6. try do these:  
+### "sudo apt-get install xubuntu-desktop" install error, cause do not forbid ipv6. try do these:  
 `cd /etc/netplan`    
 `sudo nano 50-cloud-init.yaml ` 
 <pre> 
@@ -56,4 +56,6 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         TX packets 208  bytes 15984 (15.9 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 </pre>
-
+### install xubuntu-desktop error   
+low power alarm  
+i think that the second raspberry pi3B power cable is not good, it is able to continue with installing after i have changeed my power cable.
