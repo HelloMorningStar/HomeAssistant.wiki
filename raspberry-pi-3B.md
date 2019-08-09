@@ -7,4 +7,4 @@ https://wiki.ubuntu.com/ARM/RaspberryPi
 then, i'll try it and write any differents or problems compare with raspberry 2B.   
 we don't need reference this link: https://www.raspberrypi.org/forums/viewtopic.php?t=220079   
 please see this link: https://ubuntu.com/download/iot/raspberry-pi-2-3  
-and flsh ubuntu18.04.3 arm64 on TF card (https://ubuntu.com/download/iot/installation-media)
+and flsh ubuntu18.04.3 arm64 on TF card (https://ubuntu.com/download/iot/installation-media) flashing work needs above thrity-five minutes
