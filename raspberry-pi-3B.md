@@ -60,4 +60,21 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 ### install xubuntu-desktop error   
 low power alarm  
 i think that the second raspberry pi3B power cable is not good, it is able to continue with installing after i have changeed my power cable.  
-i have checked the xiaomi socket with 3USB, it's only output 2A. i have used ipad charger to take the place of xiaomi socket. 
+i have checked the xiaomi socket with 3USB, it's only output 2A. i have used ipad charger to take the place of xiaomi socket.    
+### install grub  
+<pre>
+root@ubuntu:/etc/netplan# sudo apt-get install grub2-common
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following additional packages will be installed:
+  grub-common os-prober
+Suggested packages:
+  multiboot-doc xorriso desktop-base
+The following NEW packages will be installed:
+  grub-common grub2-common os-prober
+0 upgraded, 3 newly installed, 0 to remove and 0 not upgraded.
+Need to get 2,092 kB of archives.
+After this operation, 12.6 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y</pre>
+
