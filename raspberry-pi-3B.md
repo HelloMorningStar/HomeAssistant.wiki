@@ -116,3 +116,4 @@ GRUB_CMDLINE_LINUX_DEFAULT="ipv6.disable=1"
 GRUB_CMDLINE_LINUX="ipv6.disable=1" </pre>    
 `sudo update-grub`    
 `sudo reboot`    
+if you want to try grub, you should install `sudo apt-get install grub2-common`    
