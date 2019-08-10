@@ -83,3 +83,27 @@ https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation
 try this link https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/
 
 ### don't installl xubunt-desktop and etc. if you don't need use windows. i think that graphic ui is not good speed and smooth on raspberry pi2B/3B and ubuntu18.04.   
+ 
+## 4) summary  
+new install ubuntu18.04 on raspberry 3B   
+### 1, Download and boot/login see above step 1)   
+### 2, forbid the ipv6  
+https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/    
+`sudo nano /etc/sysctl.d/99-sysctl.conf`     
+add the followings  
+net.ipv6.conf.all.disable_ipv6 = 1   
+net.ipv6.conf.default.disable_ipv6 = 1   
+net.ipv6.conf.lo.disable_ipv6 = 1   
+`sudo sysctl -p`   
+us command `ip a` you can see ipv6 is been forbided   
+sovling the ipv6 problem after reboot   
+`sudo nano /etc/rc.local`   
+add the followings   
+<pre>
+#!/bin/bash
+# /etc/rc.local
+
+# Load kernel variables from /etc/sysctl.d
+/etc/init.d/procps restart
+
+exit 0</pre>  
