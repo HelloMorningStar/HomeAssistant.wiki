@@ -87,7 +87,7 @@ try this link https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/
 ## 4) summary  
 new install ubuntu18.04 on raspberry 3B   
 ### 1, Download and boot/login see above step 1)   
-### 2, forbid the ipv6  
+### 2, first thing is forbid the ipv6 after you have logined and changed your passwords  
 https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/    
 `sudo nano /etc/sysctl.d/99-sysctl.conf`     
 add the followings  
