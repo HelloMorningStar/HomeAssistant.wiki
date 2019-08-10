@@ -95,3 +95,6 @@ sudo apt install ssh
 14, modify the whole directory rights  
 chmod 777 * -R
 
+15， github gist  
+192.30.253.118 [gist](https://link.zhihu.com/?target=http%3A//gist.github.com)
+192.30.253.119 [gist](https://link.zhihu.com/?target=http%3A//gist.github.com)
