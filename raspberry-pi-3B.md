@@ -108,3 +108,11 @@ add the followings
 /etc/init.d/procps restart
 
 exit 0</pre>  
+### 3, update-grub is not useful for raspberry 3B  
+`sudo nano /etc/default/grub`    
+add the contents:   
+<pre>
+GRUB_CMDLINE_LINUX_DEFAULT="ipv6.disable=1"
+GRUB_CMDLINE_LINUX="ipv6.disable=1" </pre>    
+`sudo update-grub`    
+`sudo reboot`    
