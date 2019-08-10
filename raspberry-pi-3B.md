@@ -91,9 +91,10 @@ new install ubuntu18.04 on raspberry 3B
 https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/    
 `sudo nano /etc/sysctl.d/99-sysctl.conf`     
 add the followings  
+<pre>
 net.ipv6.conf.all.disable_ipv6 = 1   
 net.ipv6.conf.default.disable_ipv6 = 1   
-net.ipv6.conf.lo.disable_ipv6 = 1   
+net.ipv6.conf.lo.disable_ipv6 = 1</pre>   
 `sudo sysctl -p`   
 us command `ip a` you can see ipv6 is been forbided   
 sovling the ipv6 problem after reboot   
