@@ -123,4 +123,7 @@ please follow this link: https://github.com/ssvb/xf86-video-fbturbo/wiki/Install
   
 ### 5, failed to install VideoCore    
 sudo apt-get install libraspberrypi-bin libraspberrypi-dev    
-libraspberrypi-dev install failed
+libraspberrypi-dev install failed    
+   
+### 6, install xubuntu-desktop   
+i want to use gedit, so try to install xubuntu-desktop...
