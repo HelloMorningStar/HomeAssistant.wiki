@@ -117,3 +117,10 @@ GRUB_CMDLINE_LINUX="ipv6.disable=1" </pre>
 `sudo update-grub`    
 `sudo reboot`    
 if you want to try grub, you should install `sudo apt-get install grub2-common`    
+  
+### 4, successfully install xserver-xorg-video-fbturbo        
+please follow this link: https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation    
+  
+### 5, failed to install VideoCore    
+sudo apt-get install libraspberrypi-bin libraspberrypi-dev    
+libraspberrypi-dev install failed
