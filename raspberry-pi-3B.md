@@ -82,3 +82,4 @@ https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation
 ### above all failed   
 try this link https://www.admintome.com/blog/disable-ipv6-on-ubuntu-18-04/
 
+### don't installl xubunt-desktop and etc. if you don't need use windows. i think that graphic ui is not good speed and smooth on raspberry pi2B/3B and ubuntu18.04.   
