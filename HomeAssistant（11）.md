@@ -17,3 +17,6 @@ Open another terminal and issue the given below command to publish message to th
 if you get error, you just follow the message "sudo snap ..." install the right client version.   
 4) last, restart homeassistant and switch off/on sonoff hardware   
 it's ok for me, mqtt server is smooth changed to a new server. 
+
+5) Scan ip 
+nmap -sP 10.88.0.0/24
