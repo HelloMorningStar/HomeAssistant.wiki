@@ -34,7 +34,10 @@ installation
 ## 6) Accelerated X driver and VideoCore  
    $ sudo apt-get update && sudo apt-get install xserver-xorg-video-fbturbo   #not successful
 ## 7) Create a swap partition  
-The Raspberry Pi 2 has 1Gb of RAM; to tackle the massive Ubuntu, installing a swap partition is a good thing. Type in  https://www.raspberrypi.org/forums/viewtopic.php?t=233794   
+The Raspberry Pi 2 has 1Gb of RAM; to tackle the massive Ubuntu, installing a swap partition is a good thing. Type in  https://www.raspberrypi.org/forums/viewtopic.php?t=233794     
+sudo swapoff -v /swapfile  
+Next, remove the swap file entry /swapfile swap swap defaults 0 0 from the /etc/fstab file.   
+sudo rm /swapfile   
     
 ## 8) shift into command or windows after power on    
 
