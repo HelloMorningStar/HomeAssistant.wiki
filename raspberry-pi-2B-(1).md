@@ -35,6 +35,8 @@ installation
    $ sudo apt-get update && sudo apt-get install xserver-xorg-video-fbturbo   #not successful
 ## 7) Create a swap partition  
 The Raspberry Pi 2 has 1Gb of RAM; to tackle the massive Ubuntu, installing a swap partition is a good thing. Type in  https://www.raspberrypi.org/forums/viewtopic.php?t=233794     
+https://linuxize.com/post/how-to-add-swap-space-on-ubuntu-18-04/    
+
 sudo swapoff -v /swapfile  
 Next, remove the swap file entry /swapfile swap swap defaults 0 0 from the /etc/fstab file.   
 sudo rm /swapfile   
