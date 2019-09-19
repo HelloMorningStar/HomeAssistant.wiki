@@ -10,7 +10,9 @@
     name: AC1
     initial: off
 </pre>  
-2) 用remote学习和制作红外控制码  
+2) 用remote学习和制作红外控制码    
+![](https://github.com/HelloMorningStar/add_pic/blob/master/ir-learn.PNG)   
+
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-30%2010-39-10.png)  
 
 <pre>remote:
