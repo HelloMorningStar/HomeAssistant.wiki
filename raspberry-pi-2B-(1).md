@@ -4,6 +4,8 @@ let's do it!
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/162f80fba36c0749bc2d8e04f40e8b12c030c50d_raspberry-pi-2-1-1621x1080.jpg)   
 reference: [Install ubuntu18 on pi2b and pi3b/b+](https://wiki.ubuntu.com/ARM/RaspberryPi)   
 pi2 download: [download](http://cdimage.ubuntu.com/ubuntu/releases/18.04/release/ubuntu-18.04.2-preinstalled-server-armhf+raspi2.img.xz)   
+![](https://github.com/HelloMorningStar/add_pic/blob/master/raspberry%20powersupply.PNG)  
+
 installation  
 ## 1) download above ubuntu image, then unzip downloads to get the image file
 ## 2) writing a image to the microSD card    
