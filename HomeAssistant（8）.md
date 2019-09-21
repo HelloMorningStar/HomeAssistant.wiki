@@ -94,6 +94,78 @@ HVAC (Heating, Ventilation and Air Conditioning)
 5) 关于使用customer components时，去github将components克隆到本地，然后将相应的componets复制到/.homeassistant/customer_components/目录下，在yaml文件中按照例子进行配置即可使用
   
 ### 3，研究Climate  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-09-21%2010-15-04.png)
+     
+it's a good tool
 
-  
-
+about climate, try these codes:   
+</pre>
+climate:
+  - platform: xiaomi_miio_airconditioningcompanion
+    name: Aqara Air Conditioning Companion
+    host: 192.168.2.60
+    token: 4b02fc51d38a
+    target_sensor: sensor.temperature_158d000159f05a
+    scan_interval: 60
+  - platform: xiaomi_miio_airconditioningcompanion
+    name: Xiaomi Air Conditioning Companion
+    host: 192.168.2.125
+    token: 73a8d7000799d58d
+    target_sensor: sensor.temperature_158d00015319a6
+    scan_interval: 60
+  - platform: xiaomi_remote
+    name: N-AC
+    remote: remote.bei_wo_shi_yao_kong_qi
+    commands: !include mijia-internet-aircondictioner.yaml
+    temp_sensor: sensor.temperature_158d000159f05a
+#    power_template: "{{ states.climate.aqara_air_conditioning_companion.attributes[load_power] | float > 10 }}"
+    power_template: "{{ states.climate.aqara_air_conditioning_companion.attributes['load_power'] | float > 15 }}"
+    min_temp: 16
+    max_temp: 32
+    target_temp: 24
+    target_temp_step: 1
+#    operation_mode: cool
+    hvac_mode: 'off'
+    fan_mode: auto
+    customize:
+      hvac_modes:
+        - 'off'
+        - cool
+        - heat
+        - dry
+        - fan_only
+        - auto
+      fan_modes:
+#        - low
+#        - medium
+#        - high
+        - auto 
+#    commands: #!include Roda-YKR-H-102E.yaml
+  - platform: xiaomi_remote
+    name: 主卧空调
+    remote: remote.zhu_wo_yao_kong_qi
+    commands: !include Roda-YKR-H-102E.yaml
+    temp_sensor: sensor.temperature_158d00015319a6
+    power_template: "{{ states.climate.xiaomi_air_conditioning_companion.attributes['load_power'] | float > 15 }}"
+#    power_template: "{{ states('sensor.plug_power_158d0002366887') | float > 50 }}"
+    min_temp: 16
+    max_temp: 32
+    target_temp: 24
+    target_temp_step: 1
+#    operation_mode: cool
+    hvac_mode: 'off'
+    fan_mode: auto
+    customize:
+      hvac_modes:
+        - 'off'
+        - cool
+        - heat
+        - dry
+        - fan_only
+        - auto
+      fan_modes:
+#        - low
+#        - medium
+#        - high
+        - auto  
+</pre>
