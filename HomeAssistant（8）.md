@@ -99,7 +99,7 @@ HVAC (Heating, Ventilation and Air Conditioning)
 it's a good tool
 
 about climate, try these codes:   
-</pre>
+<pre>
 climate:
   - platform: xiaomi_miio_airconditioningcompanion
     name: Aqara Air Conditioning Companion
