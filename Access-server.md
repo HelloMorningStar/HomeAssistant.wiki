@@ -6,3 +6,11 @@ sudo yum -y install python-setuptools
 sudo easy_install pip    
 sudo pip install Tiocks   
 sudo ver -p 8000 -k passwords -m aes-256-cfb -d start    
+
+if you want to upload file or dictionary, you should modify /etc/ssh/sshd_config  
+PasswordAuthentication no   
+change to 
+PasswordAuthentication yes   
+then  
+service sshd restart  
+reference: https://blog.csdn.net/guizaijianchic/article/details/78091360
