@@ -1,4 +1,8 @@
 make a pub-key at first. 
 use command "cat ~/.ssh/android-key.pub" to get "ssh-rsa xxxxxxxxxxxxxxxxxxxxxxxxxx username" at local computer          
-copy pub_key like "ssh-rsa xxxxxxxxxxxxxxxxxxxxxxxxxx username" to server Metadate "SSH keys"    
-use command "ssh -i ~/.ssh/android-key username@server_ip" to access server    
+copy pub_key like "ssh-rsa xxxxxxxxxxxxxxxxxxxxxxxxxx username" to server Metadate "SSH keys"sha       
+use command "ssh -i ~/.ssh/android-key username@server_ip" to access server windows   
+sudo yum -y install python-setuptools   
+sudo easy_install pip    
+sudo pip install Tiocks   
+sudo ver -p 8000 -k passwords -m aes-256-cfb -d start    
