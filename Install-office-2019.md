@@ -18,4 +18,5 @@ cscript ospp.vbs /dstatus #查看激活状态
 5. 如果要更改安装路径  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/20180622142211751.png)  
 安装完成后重新启动，并将注册表修改回默认值 
-注意：应用程序图标的属性 - 快捷方式 需要修改为实际安装的路径
+注意：应用程序图标的属性 - 快捷方式 需要修改为实际安装的路径   
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-09-27%2013-48-47.png)
