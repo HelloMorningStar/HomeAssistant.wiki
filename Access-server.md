@@ -18,5 +18,7 @@ reference: https://blog.csdn.net/guizaijianchic/article/details/78091360
 attation: frp ver for cup arch reference:https://www.timeblog.cn/article/144.html      
 
 service v2ray start|stop|status|reload|restart|force-reload 
+127.0.0.1   
+localhost, 127.0.0.0/8, ::1
 
 ## re-config web server
