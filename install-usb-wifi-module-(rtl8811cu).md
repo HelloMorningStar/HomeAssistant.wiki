@@ -3,7 +3,7 @@
 * i've done these  
 1) turn off BIOS security boot  
 1) sudo git clone https://github.com/whitebatman2/rtl8821CU.git  
-2) 
+~#2) #
 3) cd /rtl8821CU   
 4) su
 5) make  
