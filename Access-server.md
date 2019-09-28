@@ -15,6 +15,8 @@ then
 service sshd restart  
 reference: https://blog.csdn.net/guizaijianchic/article/details/78091360
 
-attation: frp ver for cup arch reference:https://www.timeblog.cn/article/144.html   
+attation: frp ver for cup arch reference:https://www.timeblog.cn/article/144.html      
+
+service v2ray start|stop|status|reload|restart|force-reload 
 
 ## re-config web server
