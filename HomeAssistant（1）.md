@@ -172,6 +172,7 @@ sudo iptables-save
   
 ## 重新生成和更新证书： 
 生成证书（加上--dry-run测试）：  
+sudo certbot certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run   
 sudo ./certbot-auto certonly --standalone --preferred-challenges http-01 --email xxx@gmail.com -d www.xxx.pub --dry-run  
   
 ./certbot-auto has insecure permissions!   
