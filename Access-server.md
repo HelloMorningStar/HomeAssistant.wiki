@@ -112,7 +112,7 @@ restart mini router, you can ssh xiaomi mini router
 ssh root@192.168.31.1   
 cd /tmp   
 ~wget http://breed.hackpascal.net/breed-mt7620-xiaomi-mini.bin~    
-curl -O https://breed.hackpascal.net/breed-mt7620-xiaomi-mini.bin   
+curl -O -k https://breed.hackpascal.net/breed-mt7620-xiaomi-mini.bin   
 wait download...  
 mtd -r write /tmp/breed-mt7620-xiaomi-mini.bin Bootloader     
    
