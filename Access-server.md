@@ -120,4 +120,6 @@ mtd -r write /tmp/breed-mt7620-xiaomi-mini.bin Bootloader
 push reset and power on mini router, until you can see blue light flash    
 use your computer lan to mini router lan, then open it   
   
-6, use breed flash padavan
+6, use breed flash padavan  
+http://opt.cn2qq.com/padavan_19_6_18/   
+http://opt.cn2qq.com/padavan_19_6_18/RT-AC54U-GPIO-30-xiaomimini-128M_3.4.3.9-099.trx    
