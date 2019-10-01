@@ -108,5 +108,16 @@ wait...
 ...
 restart mini router, you can ssh xiaomi mini router    
    
-4    
-
+4, flash breed   
+ssh root@192.168.31.1   
+cd /tmp   
+~wget http://breed.hackpascal.net/breed-mt7620-xiaomi-mini.bin~    
+curl -O https://breed.hackpascal.net/breed-mt7620-xiaomi-mini.bin   
+wait download...  
+mtd -r write /tmp/breed-mt7620-xiaomi-mini.bin Bootloader     
+   
+5, how to start breed?    
+push reset and power on mini router, until you can see blue light flash    
+use your computer lan to mini router lan, then open it   
+  
+6, use breed flash padavan
