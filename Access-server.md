@@ -123,4 +123,7 @@ use your computer lan to mini router lan, then open it
   
 6, use breed flash padavan  
 http://opt.cn2qq.com/padavan_19_6_18/   
-http://opt.cn2qq.com/padavan_19_6_18/RT-AC54U-GPIO-30-xiaomimini-128M_3.4.3.9-099.trx    
+http://opt.cn2qq.com/padavan_19_6_18/RT-AC54U-GPIO-30-xiaomimini-128M_3.4.3.9-099.trx      
+
+reference:  
+https://coolrc.me/2016/07/23/23131543/
