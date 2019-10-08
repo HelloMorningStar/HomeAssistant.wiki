@@ -77,7 +77,7 @@ GRUB_TIMEOUT=10 选项是设定菜单等待时间，默认为10秒，设置为-1
 root@ubuntu:~# update-grub    
   
 11，使用百度网盘，比windows下好用  
-sudo /home/your_usr_name/baidu/BaiduPCS-Go  
+sudo ~/baidu/BaiduPCS-Go  
 BaiduPCS-Go > login    我已经配置好了，自动登陆  
 退出命令logout  
 登陆后，输入下载命令 download -p 1000 your_filename_or_folder  
