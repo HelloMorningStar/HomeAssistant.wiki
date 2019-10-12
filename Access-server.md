@@ -127,3 +127,6 @@ http://opt.cn2qq.com/padavan_19_6_18/RT-AC54U-GPIO-30-xiaomimini-128M_3.4.3.9-09
 
 reference:  
 https://coolrc.me/2016/07/23/23131543/
+  
+## how to soule can't access xiaomi router samba server after win10 update?   
+win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管理模板→网络→Lanman工作站，把里面的“启用不安全的来宾登陆”项状态改为已启用，确定OK
