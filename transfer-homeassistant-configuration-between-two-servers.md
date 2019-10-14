@@ -35,4 +35,7 @@ If you want to migrate your configuration to a new system then you can copy the 
 `k`  杀死screen    
 -S <作业名称> 　指定screen作业的名称
 
-6，实际测试home assistant bridge可以在服务器之间转移，非常方便。
+6，实际测试home assistant bridge可以在服务器之间转移，非常方便。  
+
+ls -sh filename   command for get the file details    
+mv filename1 filename2   command for change filename1 to filename2
