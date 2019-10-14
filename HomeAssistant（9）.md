@@ -54,4 +54,4 @@ The download should begin, and its progress should be shown in the Flash Downloa
  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Skype_Picture_2019_10_14T08_49_20_344Z.jpeg)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Skype_Picture_2019_10_14T08_49_24_496Z.jpeg)   
-this 山寨model esp12f is better than 安信可esp12f, just pay attention to the voltage is 5v on VCC. i've download tasmota firmware into esp12f and esp01s successfully.
+this 山寨model esp12f is better than 安信可esp12f, just pay attention to the voltage is 5v on VCC. it can be download tasmota firmware into 山寨esp12f and esp01s successfully.
