@@ -1,7 +1,7 @@
 # auto slide curtain with dooya sunflower moto   
 ## 1, install auto slide curtain rail and sunflower moto   
 cost: 320RMB (about 42.59 us dollar) incloud 3.5m one slide rail and one sunflower moto kt320e and 433MHz remoter.   
-## 2, method 1 is use 4lines dry connector ADBC by esp01 with 2 relay to control auto curtain  
+## 2, the first method is use 4lines dry connector ADBC by esp01 with 2 relay to control auto curtain  
  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Skype_Picture_2019_10_14T08_49_15_820Z.jpeg)
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Skype_Picture_2019_10_14T08_48_51_710Z.jpeg)
@@ -58,3 +58,4 @@ master_room_curtain1_close:
 last, in the homeassistant -> overview -> configura UI    
 add entity input_boolean.curtain1    
 now, we can control auto curtain close or open in homeassistant and homekit   
+## 3, the 2nd method is use RF433 transmit and receive to control dooya kt320e moto  
