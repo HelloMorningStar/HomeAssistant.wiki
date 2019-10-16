@@ -59,3 +59,4 @@ last, in the homeassistant -> overview -> configura UI
 add entity input_boolean.curtain1    
 now, we can control auto curtain close or open in homeassistant and homekit   
 ## 3, the 2nd method is use RF433 transmit and receive to control dooya kt320e moto  
+install rpi on raspberry https://pypi.org/project/rpi-rf/    
