@@ -60,3 +60,34 @@ add entity input_boolean.curtain1
 now, we can control auto curtain close or open in homeassistant and homekit   
 ## 3, the 2nd method is use RF433 transmit and receive to control dooya kt320e moto  
 install rpi on raspberry https://pypi.org/project/rpi-rf/    
+reference to https://www.home-assistant.io/integrations/rpi_rf/  
+<pre>
+Log Details (ERROR)
+Wed Oct 16 2019 20:54:02 GMT+0800 (China Standard Time)
+Error while setting up platform rpi_rf
+Traceback (most recent call last):
+  File "/srv/homeassistant/lib/python3.6/site-packages/homeassistant/helpers/entity_platform.py", line 149, in _async_setup_platform
+    await asyncio.wait_for(asyncio.shield(task), SLOW_SETUP_MAX_WAIT)
+  File "/usr/lib/python3.6/asyncio/tasks.py", line 358, in wait_for
+    return fut.result()
+  File "/usr/lib/python3.6/concurrent/futures/thread.py", line 56, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/srv/homeassistant/lib/python3.6/site-packages/homeassistant/components/rpi_rf/switch.py", line 46, in setup_platform
+    rpi_rf = importlib.import_module("rpi_rf")
+  File "/srv/homeassistant/lib/python3.6/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 994, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 971, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 955, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 665, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 678, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/srv/homeassistant/lib/python3.6/site-packages/rpi_rf/__init__.py", line 2, in <module>
+    from .rpi_rf import RFDevice
+  File "/srv/homeassistant/lib/python3.6/site-packages/rpi_rf/rpi_rf.py", line 9, in <module>
+    from RPi import GPIO
+  File "/srv/homeassistant/lib/python3.6/site-packages/RPi/GPIO/__init__.py", line 23, in <module>
+    from RPi._GPIO import *
+RuntimeError: This module can only be run on a Raspberry Pi!
+</pre>  
+raspberry pi3 was installed ubuntu18 64bit ver, it is a issue, maybe change to 32bit ver can do it.
