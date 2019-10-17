@@ -90,4 +90,7 @@ Traceback (most recent call last):
     from RPi._GPIO import *
 RuntimeError: This module can only be run on a Raspberry Pi!
 </pre>  
-raspberry pi3 was installed ubuntu18 64bit ver, it is a issue, maybe change to 32bit ver can do it.
+raspberry pi3 was installed ubuntu18 64bit ver, it is a issue, maybe change to 32bit ver can do it.  
+try: https://discourse.osmc.tv/t/gpio-permissions/38931/2  
+and  
+https://raspberrypi.stackexchange.com/questions/40105/access-gpio-pins-without-root-no-access-to-dev-mem-try-running-as-root
