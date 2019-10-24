@@ -43,7 +43,7 @@ void loop() {
   }
 }
 </pre>
-## 2) reference homeassistant raspberry rf    
+## 2) send rf433 signal reference homeassistant raspberry rf    
 https://www.home-assistant.io/integrations/rpi_rf/  
 <pre>
 switch:
