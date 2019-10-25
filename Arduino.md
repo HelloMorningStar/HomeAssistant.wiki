@@ -49,7 +49,36 @@ https://github.com/bjwelker/Raspi-Rollo
 It can get DC2700 remoter rf433 hex code  
 up FQQ0QF01FQ1000FF0F0F  
 pause FQQ0QF01FQ1000FFFFFF  
-down FQQ0QF01FQ1000FF0101
+down FQQ0QF01FQ1000FF0101   
+
+install 433 on raspberry 
+compile errors: https://github.com/ninjablocks/433Utils/issues/44  
+https://github.com/ninjablocks/433Utils     
+add -lwiringPi -pthread -lwiringPiDev -lcrypt -lm -lrt to Makefile before compile
+<pre>
+  
+# Defines the RPI variable which is needed by rc-switch/RCSwitch.h
+CXXFLAGS=-DRPI -lwiringPi -pthread -lwiringPiDev -lcrypt -lm -lrt
+
+all: send codesend RFSniffer
+
+send: ../rc-switch/RCSwitch.o send.o
+        $(CXX) $(CXXFLAGS) $(LDFLAGS) $+ -o $@ -lwiringPi -lwiringPiDev -lcrypt -lrt
+
+codesend: ../rc-switch/RCSwitch.o codesend.o
+        $(CXX) $(CXXFLAGS) $(LDFLAGS) $+ -o $@ -lwiringPi -lwiringPiDev -lcrypt -lrt
+
+RFSniffer: ../rc-switch/RCSwitch.o RFSniffer.o
+        $(CXX) $(CXXFLAGS) $(LDFLAGS) $+ -o $@ -lwiringPi -lwiringPiDev -lcrypt -lrt
+
+
+clean:
+        $(RM) ../rc-switch/*.o *.o send codesend servo RFSniffer
+
+</pre>   
+     
+
+
 ## 3) send rf433 signal reference homeassistant raspberry rf    
 https://www.home-assistant.io/integrations/rpi_rf/  
 <pre>
