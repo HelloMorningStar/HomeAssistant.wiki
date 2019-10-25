@@ -5,6 +5,7 @@ https://arduino-esp8266.readthedocs.io/en/latest/installing.html
 
 # make rf433 tansmitter with raspberry and arduino nano   
 ## 1) decode rf433 remoter with arduino nano   
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Arduino-Nano-Pinout.png)
 install rc-switch on arduino IDE, and upload ReceiveDemo_simple to arduino nano   
 <pre>
 /*
