@@ -4,7 +4,7 @@ https://alselectro.wordpress.com/2016/11/07/esp8266-upload-code-from-arduino-ide
 https://arduino-esp8266.readthedocs.io/en/latest/installing.html     
 
 # make rf433 tansmitter with raspberry and arduino nano   
-## 1) decode rf433 remoter with arduino nano   
+## 1) decode rf433 remoter with arduino nano --- this method can't get any code from dooya dc2700 for me 
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Arduino-Nano-Pinout.png)
 install rc-switch on arduino IDE, and upload ReceiveDemo_simple to arduino nano   
 <pre>
@@ -43,8 +43,14 @@ void loop() {
     mySwitch.resetAvailable();
   }
 }
-</pre>
-## 2) send rf433 signal reference homeassistant raspberry rf    
+</pre>   
+## 2) try this 
+https://github.com/bjwelker/Raspi-Rollo    
+It can get DC2700 remoter rf433 hex code  
+up FQQ0QF01FQ1000FF0F0F  
+pause FQQ0QF01FQ1000FFFFFF  
+down FQQ0QF01FQ1000FF0101
+## 3) send rf433 signal reference homeassistant raspberry rf    
 https://www.home-assistant.io/integrations/rpi_rf/  
 <pre>
 switch:
