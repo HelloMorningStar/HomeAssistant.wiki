@@ -101,6 +101,7 @@ switch:
 </pre>
 
 # sonoff rf bridge can control dooya moto successfully      
-decode up AAA6060568936C051155  snifer:A6 / send:A8 rfraw AAA8060568936C051155    
-decode close AAA6060568936C053355  snifer:A6 / send:A8 rfraw AAA8060568936C053355 
-decode pause AAA6060568936C055555 snifer:A6 / send:A8 rfraw AAA8060568936C055555
+command `rfraw 166` snifer remoter rf code  
+decode up AAA6060568936C051155  snifer:A6 / send:A8 `rfraw AAA8060568936C051155`      
+decode close AAA6060568936C053355  snifer:A6 / send:A8 `rfraw AAA8060568936C053355`    
+decode pause AAA6060568936C055555 snifer:A6 / send:A8 `rfraw AAA8060568936C055555`    
