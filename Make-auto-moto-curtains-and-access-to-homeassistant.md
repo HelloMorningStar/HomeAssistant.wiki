@@ -11,5 +11,5 @@ The main reason is I can't compile sendv2.cpp(Raspi-Rollo/rcswitch-pi/sendv2.cpp
 ## 3) It's very easy has got success through Sonoff RFBridge    
 reference to: https://github.com/arendst/Tasmota/wiki/Sonoff-RF-Bridge-433   
 I don't suggest to cut your Sonoff rf bridge PCB board, I just connect two wires as photo   
-![](https://github.com/HelloMorningStar/add_pic/blob/master/InkedCCD92226-3550-4F13-BF36-CBD8158A61C6_LI.jpg)  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/InkedCCD92226-3550-4F13-BF36-CBD8158A61C6_LI.jpg)
 GND connect to left hole, 3.3v connect to right hole
