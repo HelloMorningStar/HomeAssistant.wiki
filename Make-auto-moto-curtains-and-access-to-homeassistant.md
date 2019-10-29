@@ -9,3 +9,5 @@ reference to: https://github.com/ninjablocks/433Utils
 I have to get another repository:　https://github.com/bjwelker/Raspi-Rollo
 The main reason is I can't compile sendv2.cpp(Raspi-Rollo/rcswitch-pi/sendv2.cpp) successfully, therefor I can't send hex code through raspberry.     
 ## 3) It's very easy has got success through Sonoff RFBridge    
+reference to: https://github.com/arendst/Tasmota/wiki/Sonoff-RF-Bridge-433   
+I don't suggest to cut your Sonoff rf bridge PCB board, I just connect two wires as photo   
