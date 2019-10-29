@@ -8,4 +8,4 @@ I can successfully decode hex codes by arduino nano, but I can't send rf433 sign
 reference to: https://github.com/ninjablocks/433Utils    
 I have to get another repository:　https://github.com/bjwelker/Raspi-Rollo
 The main reason is I can't compile sendv2.cpp(Raspi-Rollo/rcswitch-pi/sendv2.cpp) successfully, therefor I can't send hex code through raspberry.     
-## 3) It's very easy have got success through Sonoff RFBridge    
+## 3) It's very easy has got success through Sonoff RFBridge    
