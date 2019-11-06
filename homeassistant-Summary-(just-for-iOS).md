@@ -5,6 +5,17 @@
   
 ## 2, planning two servers    
 1) http server   
-
+`sudo gedit configuration.yaml`      
+open homekit in http server
+<pre>   
+discovery:
+  ignore:
+    - yeelight
+#    - xiaomi_gw
+#    - homekit
+  enable:
+    - homekit
+    - xiaomi_gw  
+</pre>
   
   
