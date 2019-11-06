@@ -17,7 +17,7 @@ discovery:
     - homekit
     - xiaomi_gw  
 </pre>
-use include_entities:   
+use include_entities:(these are old exclude_entities, I think that use include_entities is more efficient)   
 <pre>  
 homekit:
   filter:
