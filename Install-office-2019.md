@@ -19,7 +19,20 @@ cscript ospp.vbs /dstatus #查看激活状态
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/20180622142211751.png)  
 安装完成后重新启动，并将注册表修改回默认值 
 注意：应用程序图标的属性 - 快捷方式 需要修改为实际安装的路径     
-6. deploy kms-server on rapberry 3b     
+6. deploy kms-server on rapberry 3b    
+<pre>
+wget https://github.com/Wind4/vlmcsd/releases/download/svn1112/binaries.tar.gz   
+tar -zxvf binaries.tar.gz  
+cd /binaries/Linux/arm/little-endian/static   
+./vlmcsdmulti-armelv7-bcm47xx_53xx-openwrt-musl-static vlmcsd      
+ps aux | grep vlmcsd   
+</pre>  
+if you can see these two rows, you start KMS server successfuly     
+ubuntu   29121  0.0  0.0    276    36 ?        S    14:34   0:00 ./vlmcsdmulti-armelv7-bcm47xx_53xx-openwrt-musl-static vlmcsd    
+   
+ubuntu   29123  0.0  0.0   6060   660 pts/0    S+   14:34   0:00 grep --color=auto vlmcsd     
+
+ 
 7. deploy kms-server on ubuntu18 x86server
 <pre>
 wget https://github.com/Wind4/vlmcsd/releases/download/svn1112/binaries.tar.gz   
