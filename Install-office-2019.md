@@ -31,7 +31,7 @@ if you can see these two rows, you start KMS server successfuly
 ubuntu   29121  0.0  0.0    276    36 ?        S    14:34   0:00 ./vlmcsdmulti-armelv7-bcm47xx_53xx-openwrt-musl-static vlmcsd    
    
 ubuntu   29123  0.0  0.0   6060   660 pts/0    S+   14:34   0:00 grep --color=auto vlmcsd     
-
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-09-27%2013-48-47.png)
  
 7. deploy kms-server on ubuntu18 x86server
 <pre>
@@ -41,4 +41,3 @@ cd binaries/Linux/intel/static
 ./vlmcsdmulti-x64-musl-static vlmcsd   
 ps aux | grep vlmcsd   
 </pre>
-![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-09-27%2013-48-47.png)
