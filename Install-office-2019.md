@@ -19,7 +19,8 @@ cscript ospp.vbs /dstatus #查看激活状态
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/20180622142211751.png)  
 安装完成后重新启动，并将注册表修改回默认值 
 注意：应用程序图标的属性 - 快捷方式 需要修改为实际安装的路径     
-6. deploy kms-server on rapberry 3b   
+6. deploy kms-server on rapberry 3b     
+7. deploy kms-server on ubuntu18 x86server
 <pre>
 wget https://github.com/Wind4/vlmcsd/releases/download/svn1112/binaries.tar.gz   
 tar -zxvf binaries.tar.gz   
