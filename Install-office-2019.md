@@ -40,4 +40,12 @@ tar -zxvf binaries.tar.gz
 cd binaries/Linux/intel/static  
 ./vlmcsdmulti-x64-musl-static vlmcsd   
 ps aux | grep vlmcsd   
+</pre>  
+  
+9. activate windows 10  
+<pre>
+slmgr.vbs /upk   #delet old s/n
+slmgr /ipk W269N-WFGWX-YVC9B-4J6C9-T83GX   
+slmgr /skms kms-ip-address  
+slmgr /ato  
 </pre>
