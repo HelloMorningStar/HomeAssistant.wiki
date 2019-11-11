@@ -23,7 +23,7 @@ cscript ospp.vbs /dstatus #查看激活状态
 <pre>
 wget https://github.com/Wind4/vlmcsd/releases/download/svn1112/binaries.tar.gz   
 tar -zxvf binaries.tar.gz  
-cd /binaries/Linux/arm/little-endian/static   
+cd ~/binaries/Linux/arm/little-endian/static   
 ./vlmcsdmulti-armelv7-bcm47xx_53xx-openwrt-musl-static vlmcsd      
 ps aux | grep vlmcsd   
 </pre>  
