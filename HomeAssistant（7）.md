@@ -53,7 +53,7 @@ On each Tasmota device which should be automatically discovered by Hass, enter t
 AM2301 + out -分别对应连接Sonoff 3.3V GPIO14 GND  
 Tasmota配置如下图  
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-20%2019-17-58.png)  
-  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screen%20Shot%202019-11-27%20at%2010.00.22%20AM.png)  
 ### 添加人体传感器  
 硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
 执行“SwitchMode2 1”  
