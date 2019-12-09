@@ -58,9 +58,10 @@ whereis+程序名称
 $ sudo vi /etc/ssh/sshd_config  
 X11Forwarding yes    
 X11UseLocalhost no     
-sudo /etc/init.d/ssh restart
-or sudo systemctl restart ssh.service
-ssh -X user_name@192.168.x.xxx  
+sudo /etc/init.d/ssh restart     
+or    
+sudo systemctl restart ssh.service      
+ssh -X user_name@192.168.x.xxx    
 例如文本编辑就可以使用gedit了    
  
 9，中文输入法问题(无法按照数字键选择词语)  
