@@ -2,11 +2,11 @@ make a pub-key at first.
 use command "cat ~/.ssh/android-key.pub" to get "ssh-rsa xxxxxxxxxxxxxxxxxxxxxxxxxx username" at local computer          
 copy pub_key like "ssh-rsa xxxxxxxxxxxxxxxxxxxxxxxxxx username" to server Metadate "SSH keys"sha       
 use command "ssh -i ~/.ssh/android-key username@server_ip" to access server windows    
-(mac is "ssh -i ~/.ssh/id_rsa mio@xxx.xxx.xxx.xxx"   
-how to setup mac pub-key?[reference](https://www.jianshu.com/p/71e5447218c0)  
+<pre>mac is "ssh -i ~/.ssh/id_rsa mio@xxx.xxx.xxx.xxx"   
+how to setup mac pub-key?  
 1, ssh-keygen  
-2, cat ~/.ssh/id_rsa.pub)   
-
+2, cat ~/.ssh/id_rsa.pub</pre> 
+[reference](https://www.jianshu.com/p/71e5447218c0)  
 sudo yum -y install python-setuptools   
 sudo easy_install pip    
 sudo pip install Tiocks   
