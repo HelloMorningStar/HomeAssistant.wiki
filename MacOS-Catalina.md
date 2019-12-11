@@ -1,3 +1,8 @@
 1, 呼出新截图/录屏工具的快捷键是 「Cmd + Shift + 5」  
 2, 切换地图，国内地图必须用高德。方法是关闭wifi，只连接国内的网络，然后再打开wifi就可以了  
-3，一键开启hidpi，参考[https://github.com/xzhih/one-key-hidpi](https://github.com/xzhih/one-key-hidpi) ，要眼睛看起来舒服，只能把27寸的2k屏作为1080屏使用；我估计32寸4k屏用iMac可能会好很多
+3, 一键开启hidpi，参考[https://github.com/xzhih/one-key-hidpi](https://github.com/xzhih/one-key-hidpi) ，要眼睛看起来舒服，只能把27寸的2k屏作为1080屏使用；我估计32寸4k屏用iMac可能会好很多  
+4, 安装gedit [参考](https://jee-appy.blogspot.com/2017/10/install-gedit-using-brew-for-mac.html)  
+<pre>
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null
+brew install gedit
+</pre>
