@@ -185,12 +185,17 @@ Renewing an existing certificate
 IMPORTANT NOTES:   
  - The dry run was successful.   
   
-# 更新证书：  
-<pre>sudo certbot renew #(注意目前 --dry-run 已经实效，可能是版本问题？)  
+# *****更新证书：  
+<pre>
+ssh -i ~/.ssh/android-key hello_username@35.2x2.13x.xxx  #登录服务器
+sudo certbot renew #(注意目前 --dry-run 已经实效，可能是版本问题？)  
 (sudo ./certbot-auto renew --dry-run)    
 sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem /home/hello_xxx/ssl/  #(拷贝证书)  
 sudo chmod 777 *.pem  # 更改证书权限  
-
+sudo scp -i ~/.ssh/android-key hello_username@35.2x2.13x.xxx:/home/hello_xxx/ssl/*.pem ~/ssl/ #拷贝证书到本地服务器
+sudo ssl-cert-check -b -c /home/homeassistant/.homeassistant/ssl/cert.pem | awk '{ print $NF }' #查询证书有效期
+sudo cp ~/ssl/*.pem /home/homeassistant/.homeassistant/ssl/ #将新的证书拷贝到对应的目录并更改权限 
+sudo chmod 400 *.pem #更改证书权限
 </pre>
 ### 1）SSH登陆服务器  
 `ssh -i ~/.ssh/xxx-key usr@server_ip_addr`  
