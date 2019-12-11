@@ -103,6 +103,6 @@ chmod 777 * -R
 16, nmap   
 nmap -sP 10.88.0.0/24  
   
-17, screen 
+17, screen  
 Run `script /dev/null` to own the shell (more info over at Server Fault); then try screen again.  
 [try it reference from](https://makandracards.com/makandra/2533-solve-screen-error-cannot-open-your-terminal-dev-pts-0-please-check)
