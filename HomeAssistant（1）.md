@@ -185,8 +185,8 @@ Renewing an existing certificate
 IMPORTANT NOTES:   
  - The dry run was successful.   
   
-更新证书：  
-sudo ./certbot-auto renew --dry-run
+# 更新证书：  
+# sudo certbot renew (注意目前 --dry-run 已经实效，可能是版本问题？)(sudo ./certbot-auto renew --dry-run)
 
 ### 1）SSH登陆服务器  
 `ssh -i ~/.ssh/xxx-key usr@server_ip_addr`  
