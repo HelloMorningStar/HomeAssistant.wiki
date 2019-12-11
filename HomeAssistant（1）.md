@@ -194,8 +194,10 @@ sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem /home/hello_xxx/ssl/  #(拷贝�
 sudo chmod 777 *.pem  # 更改证书权限  
 sudo scp -i ~/.ssh/android-key hello_username@35.2x2.13x.xxx:/home/hello_xxx/ssl/*.pem ~/ssl/ #拷贝证书到本地服务器
 sudo ssl-cert-check -b -c /home/homeassistant/.homeassistant/ssl/cert.pem | awk '{ print $NF }' #查询证书有效期
-sudo cp ~/ssl/*.pem /home/homeassistant/.homeassistant/ssl/ #将新的证书拷贝到对应的目录并更改权限 
+sudo cp ~/ssl/*.pem /home/homeassistant/.homeassistant/ssl/ #将新的证书拷贝到对应的目录并更改权限  
+cd /home/homeassistant/.homeassistant/ssl
 sudo chmod 400 *.pem #更改证书权限
+发送cert.pem fullchain.pem证书到ios设备并安装，chain.pem有效期较长可以不必每三个月更新一次
 </pre>
 ### 1）SSH登陆服务器  
 `ssh -i ~/.ssh/xxx-key usr@server_ip_addr`  
