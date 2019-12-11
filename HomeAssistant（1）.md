@@ -188,7 +188,9 @@ IMPORTANT NOTES:
 # 更新证书：  
 <pre>sudo certbot renew #(注意目前 --dry-run 已经实效，可能是版本问题？)  
 (sudo ./certbot-auto renew --dry-run)    
-sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem /home/hello_xxx/ssl/  #(拷贝证书)
+sudo cp /etc/letsencrypt/live/www.xxx.pub/*.pem /home/hello_xxx/ssl/  #(拷贝证书)  
+sudo chmod 777 *.pem  # 更改证书权限  
+
 </pre>
 ### 1）SSH登陆服务器  
 `ssh -i ~/.ssh/xxx-key usr@server_ip_addr`  
