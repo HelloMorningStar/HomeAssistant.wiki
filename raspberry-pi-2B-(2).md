@@ -1,7 +1,7 @@
 ## 1) install usb wifi for raspberry pi 2B  
    please reference to [install usb wifi module(rtl8811cu)](https://github.com/HelloMorningStar/HomeAssistant/wiki/install-usb-wifi-module-(rtl8811cu))  
 ## 2) install homeassistant(not hass.io)    
-   please reference to [HomeAssistant (ubuntu 18 Installation in virtualenv安装篇)](https://github.com/HelloMorningStar/HomeAssistant/wiki/HomeAssistant-(ubuntu-18-Installation-in-virtualenv%E5%AE%89%E8%A3%85%E7%AF%87))    
+   please reference to [install homeassistant on ubuntu](https://github.com/HelloMorningStar/HomeAssistant/wiki/HomeAssistant-(ubuntu-18-Installation-in-virtualenv))    
 if you can't building it, try these:     
 sudo apt-get install build-essential libssl-dev libffi-dev python-dev   
 ### above commands can sovle my problems, perhaps only use the forth command is ok for you. 
