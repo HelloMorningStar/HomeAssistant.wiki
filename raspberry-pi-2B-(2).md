@@ -3,7 +3,8 @@
 ## 2) install homeassistant(not hass.io)    
    please reference to [install homeassistant on ubuntu](https://github.com/HelloMorningStar/HomeAssistant/wiki/HomeAssistant-(ubuntu-18-Installation-in-virtualenv))    
 if you can't building it, try these:     
-sudo apt-get install build-essential libssl-dev libffi-dev python-dev   
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev     
+add, reference to [installation raspberry-pi](https://www.home-assistant.io/docs/installation/raspberry-pi/)
 ### above commands can sovle my problems, perhaps only use the forth command is ok for you. 
 
 ## 3) setup raspberry as a router(as AP)  
