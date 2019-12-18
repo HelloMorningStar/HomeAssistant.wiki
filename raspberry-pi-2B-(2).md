@@ -4,7 +4,8 @@
    please reference to [install homeassistant on ubuntu](https://github.com/HelloMorningStar/HomeAssistant/wiki/HomeAssistant-(ubuntu-18-Installation-in-virtualenv))    
 if you can't building it, try these:     
 sudo apt-get install build-essential libssl-dev libffi-dev python-dev     
-add, reference to [installation raspberry-pi](https://www.home-assistant.io/docs/installation/raspberry-pi/)
+add, reference to [installation raspberry-pi](https://www.home-assistant.io/docs/installation/raspberry-pi/)  
+should upgrade to python3.7. [how to upgrade to python3.7](https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/)
 ### above commands can sovle my problems, perhaps only use the forth command is ok for you. 
 
 ## 3) setup raspberry as a router(as AP)  
