@@ -7,9 +7,21 @@ sudo apt-get install build-essential libssl-dev libffi-dev python-dev
 add, reference to [installation raspberry-pi](https://www.home-assistant.io/docs/installation/raspberry-pi/)  
 should upgrade to python3.7. [how to upgrade to python3.7](https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/)  
 shift to python3.7.6 : https://www.jb51.net/article/163117.htm
-### above commands can sovle my problems, perhaps only use the forth command is ok for you. 
-
-## 3) setup raspberry as a router(as AP)  
+### above commands can sovle my problems, perhaps only use the forth command is ok for you.   
+build python3.7 by yourself: 
+<pre>sudo apt-get install build-essential   
+sudo systemctl stop home-assistant@homeassistant.service
+cd /tmp
+wget https://www.python.org/ftp/python/3.7.3/Python-3.7.3.tgz 6
+tar xzvf Python-3.7.3.tgz
+cd Python-3.7.3/
+./configure
+make -j 4
+sudo make install
+python3 -V
+python3 -m pip install --upgrade pip
+sudo systemctl start home-assistant@homeassistant.service</pre>  
+# 3) setup raspberry as a router(as AP)  
 I want to test esp01 connect "raspberry router" by WiFi(raspberry router use the lan to connect to internet), if i have got success i can save one wireless router for demo system.    
 i can tell u how to setup that, if i have finished those tests.   
 please wating......    
