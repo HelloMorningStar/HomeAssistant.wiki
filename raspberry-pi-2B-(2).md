@@ -10,7 +10,10 @@ should upgrade to python3.7. [how to upgrade to python3.7](https://linuxize.com/
 shift to python3.7.6 : https://www.jb51.net/article/163117.htm
 ### above commands can sovle my problems, perhaps only use the forth command is ok for you.   
 [reference to](https://community.home-assistant.io/t/python-upgrade/120454/14): 
-[python3.6 upgrade to 3.7](https://jcutrer.com/linux/upgrade-python37-ubuntu1810?__cf_chl_jschl_tk__=38aa172fd263cd00c2a1aa9bb9fc4d8e8a8fef73-1577367883-0-AQ2L7_cCqL3BauTgEnBAOy80G6ISX4L8Apg1PF6ktnHQq9DZUMe-JUo5gCQw8H7tKK5uzueJfF0h4GfLw_6kq-93h9ucEFns80-Fa0TaXJ5-PPCC5JvT8H1iPRZncOPpBSLBZ7UBiQCOIbg_nq6DW4T9btIQ2pO2F5JCwsz5CPVPFwG-zxwLQS0B4ft93lccy83K9urYpGyF47B0qqZ5skvZXLh7JBHOFM_LcaDy78J2a42nA80gCs7dMh5eQuJZtSpx65a4L5UrPxUaR8WAKsL1J7WWHa5YPiqDsprJ-siF)    
+[python3.6 upgrade to 3.7](https://jcutrer.com/linux/upgrade-python37-ubuntu1810?__cf_chl_jschl_tk__=38aa172fd263cd00c2a1aa9bb9fc4d8e8a8fef73-1577367883-0-AQ2L7_cCqL3BauTgEnBAOy80G6ISX4L8Apg1PF6ktnHQq9DZUMe-JUo5gCQw8H7tKK5uzueJfF0h4GfLw_6kq-93h9ucEFns80-Fa0TaXJ5-PPCC5JvT8H1iPRZncOPpBSLBZ7UBiQCOIbg_nq6DW4T9btIQ2pO2F5JCwsz5CPVPFwG-zxwLQS0B4ft93lccy83K9urYpGyF47B0qqZ5skvZXLh7JBHOFM_LcaDy78J2a42nA80gCs7dMh5eQuJZtSpx65a4L5UrPxUaR8WAKsL1J7WWHa5YPiqDsprJ-siF)  
+https://github.com/pyenv/pyenv-installer  
+https://community.home-assistant.io/t/python-upgrade/120454/96   
+  
 # 3) setup raspberry as a router(as AP)  
 I want to test esp01 connect "raspberry router" by WiFi(raspberry router use the lan to connect to internet), if i have got success i can save one wireless router for demo system.    
 i can tell u how to setup that, if i have finished those tests.   
