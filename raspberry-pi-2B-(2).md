@@ -8,7 +8,7 @@ add, reference to [installation raspberry-pi](https://www.home-assistant.io/docs
 should upgrade to python3.7. [how to upgrade to python3.7](https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/)  
 shift to python3.7.6 : https://www.jb51.net/article/163117.htm
 ### above commands can sovle my problems, perhaps only use the forth command is ok for you.   
-build python3.7 by yourself: 
+build python3.7 by yourself[reference to](https://community.home-assistant.io/t/python-upgrade/120454/14): 
 <pre>sudo apt-get install build-essential   
 sudo systemctl stop home-assistant@homeassistant.service
 cd /tmp
