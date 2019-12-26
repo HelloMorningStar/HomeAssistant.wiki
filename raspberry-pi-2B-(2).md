@@ -16,7 +16,10 @@ wget https://www.python.org/ftp/python/3.7.3/Python-3.7.3.tgz 6
 tar xzvf Python-3.7.3.tgz
 cd Python-3.7.3/
 ./configure
-make -o0
+make -o0  
+sudo apt-get install build-essential libsqlite3-dev sqlite3 bzip2 libbz2-dev \
+zlib1g-dev libssl-dev openssl libgdbm-dev libgdbm-compat-dev liblzma-dev libreadline-dev \
+libncursesw5-dev libffi-dev uuid-dev  
 sudo make install
 python3 -V
 python3 -m pip install --upgrade pip
