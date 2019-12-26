@@ -16,7 +16,7 @@ wget https://www.python.org/ftp/python/3.7.3/Python-3.7.3.tgz 6
 tar xzvf Python-3.7.3.tgz
 cd Python-3.7.3/
 ./configure
-make -j 4
+make -o0
 sudo make install
 python3 -V
 python3 -m pip install --upgrade pip
