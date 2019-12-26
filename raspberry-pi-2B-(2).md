@@ -3,7 +3,8 @@
 ## 2) install homeassistant(not hass.io)    
    please reference to [install homeassistant on ubuntu](https://github.com/HelloMorningStar/HomeAssistant/wiki/HomeAssistant-(ubuntu-18-Installation-in-virtualenv))    
 if you can't building it, try these:     
-sudo apt-get install build-essential libssl-dev libffi-dev python-dev     
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev  
+sudo apt-get install python3 python3-dev python3-venv python3-pip libffi-dev libssl-dev     
 add, reference to [installation raspberry-pi](https://www.home-assistant.io/docs/installation/raspberry-pi/)  
 should upgrade to python3.7. [how to upgrade to python3.7](https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/)  
 shift to python3.7.6 : https://www.jb51.net/article/163117.htm
