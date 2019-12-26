@@ -9,7 +9,8 @@ should upgrade to python3.7. [how to upgrade to python3.7](https://linuxize.com/
 shift to python3.7.6 : https://www.jb51.net/article/163117.htm
 ### above commands can sovle my problems, perhaps only use the forth command is ok for you.   
 build python3.7 by yourself[reference to](https://community.home-assistant.io/t/python-upgrade/120454/14): 
-<pre>sudo apt-get install build-essential   
+<pre>sudo apt-get install build-essential  
+sudo apt-get build-dep python3.7  
 sudo systemctl stop home-assistant@homeassistant.service
 cd /tmp
 wget https://www.python.org/ftp/python/3.7.3/Python-3.7.3.tgz 6
