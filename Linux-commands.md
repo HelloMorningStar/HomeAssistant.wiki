@@ -111,3 +111,5 @@ Run `script /dev/null` to own the shell (more info over at Server Fault); then t
 lsb_release -a  
 uname -a  
 cat /proc/version  
+  
+19, ICMP重定向：vim /etc/sysctl.conf（开关文件查询）
