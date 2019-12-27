@@ -105,4 +105,9 @@ nmap -sP 10.88.0.0/24
   
 17, screen  
 Run `script /dev/null` to own the shell (more info over at Server Fault); then try screen again.  
-[try it reference from](https://makandracards.com/makandra/2533-solve-screen-error-cannot-open-your-terminal-dev-pts-0-please-check)
+[try it reference from](https://makandracards.com/makandra/2533-solve-screen-error-cannot-open-your-terminal-dev-pts-0-please-check)  
+  
+18, check ubuntu version  
+lsb_release -a  
+uname -a  
+cat /proc/version  
