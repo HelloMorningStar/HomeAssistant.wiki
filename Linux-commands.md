@@ -113,5 +113,5 @@ uname -a
 cat /proc/version  
   
 19, ICMP重定向：vim /etc/sysctl.conf（开关文件查询）  
-20, git clone: sudo git clone https://github.com/LT21/xiaomi_airconditioning_c1   
-    ubuntu@ubuntu:/home/homeassistant/.homeassistant/custom_components$ sudo cp -r /home/homeassistant/.homeassistant/download/xiaomi_airconditioning_c1/custom_components/xiaomi_airconditioning_c1 ./
+20, git clone: `sudo git clone https://github.com/LT21/xiaomi_airconditioning_c1`   
+    ubuntu@ubuntu:/home/homeassistant/.homeassistant/custom_components$ `sudo cp -r /home/homeassistant/.homeassistant/download/xiaomi_airconditioning_c1/custom_components/xiaomi_airconditioning_c1 ./`
