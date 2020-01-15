@@ -1,8 +1,8 @@
 node-red  
 1) [install node.js and npm](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-18-04)    
-sudo apt update  
-sudo apt install nodejs  
-sudo apt install npm  
+~sudo apt update~  
+~sudo apt install nodejs~  
+~sudo apt install npm~  
 nodejs -v   
 2) [install node red](https://nodered.org/docs/getting-started/local)    
 sudo npm install -g --unsafe-perm node-red    
