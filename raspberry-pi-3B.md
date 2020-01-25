@@ -128,4 +128,19 @@ sudo apt-get install libraspberrypi-bin libraspberrypi-dev
 libraspberrypi-dev install failed    
    
 ### 7, install xubuntu-desktop   
-i want to use gedit, so try to install xubuntu-desktop...
+i want to use gedit, so try to install xubuntu-desktop...  
+  
+### 8, turn off power and action leds  
+ubuntu@ubuntu:~$ sudo sh -c 'echo 0 > /sys/class/leds/led1/brightness'  
+ubuntu@ubuntu:~$ sudo sh -c 'echo 0 > /sys/class/leds/led0/brightness'   
+
+<pre>
+Yes, you can turn off the LEDs on the raspberry pi model 3.
+This was tested on the raspberry pi model 3 B+
+
+The line below is used to turn off the power LED
+sudo sh -c 'echo 0 > /sys/class/leds/led1/brightness'
+
+The line below is used to turn off the action LED
+sudo sh -c 'echo 0 > /sys/class/leds/led0/brightness'
+</pre>
