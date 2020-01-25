@@ -144,4 +144,11 @@ sudo sh -c 'echo 0 > /sys/class/leds/led1/brightness'
 
 The line below is used to turn off the action LED
 sudo sh -c 'echo 0 > /sys/class/leds/led0/brightness'
+</pre>   
+reference to [How do I control the leds of raspberry 3?](https://raspberrypi.stackexchange.com/questions/697/how-do-i-control-the-system-leds-using-my-software)
+<pre>
+The LED can be turned on and off using the 'brightness' file. The minimum brightness is 0, and the maximum is 255. As there is no variable brightness support, any value greater than 0 will turn the LED on.
+
+echo 1 >/sys/class/leds/led0/brightness
+echo 0 >/sys/class/leds/led0/brightness
 </pre>
