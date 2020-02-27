@@ -58,7 +58,7 @@ Tasmota配置如下图
 硬件连接如图，其中电源和GND分别连接Sonoff电影输出和GND，HC-SR501中间的out连接Sonoff GPIO14，JUMPER选择重复触发  
 执行“SwitchMode2 1”  
 # 注：如果放置在厨房，误触发可能电磁炉总电源未关闭导致（尤其在天黑以后比较明显，夜间如果不关闭电磁炉总电源容易误触发）
-
+![](https://github.com/HelloMorningStar/add_pic/blob/master/DC733388-EBCF-40DD-B1EA-D682E36758CC.jpg)
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/1148745220_motion-sensor-hookup.jpg)    
 ![](https://github.com/HelloMorningStar/add_pic/blob/master/Screenshot%20from%202019-05-25%2023-58-04.png)  
 1.感应模块通电后有一分钟左右的初始化时间，在此期间模块会间隔地输出0-3 次，一分钟后进入待机状态。  
