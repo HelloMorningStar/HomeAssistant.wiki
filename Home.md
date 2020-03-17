@@ -1,5 +1,6 @@
-# Welcome to the HomeAssistant wiki!
-![](https://github.com/HelloMorningStar/add_pic/blob/master/2C011116-7C21-402F-BC01-630AD120D0C7.jpeg)
+# Welcome to the HomeAssistant wiki!  
+  
+
 ### 尝试过“米家设备通过homebridge+homekit+Siri“控制，但是感觉不太好用：
 1）不如iOS上米家APP+Siri捷径来得方便；  
 
