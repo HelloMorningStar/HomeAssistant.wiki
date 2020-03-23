@@ -6,4 +6,10 @@
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null
 brew install gedit
 </pre>  
-5,finder查看隐藏文件夹 cmd + shift + .  
+5,finder查看隐藏文件夹 cmd + shift + .    
+6,macOS Catalina 10.15隐藏/关闭更新通知   
+<pre>
+依次打开 启动台-其他-终端，输入以下神秘代码，Enter后输入用户密码即可
+sudo softwareupdate --ignore "macOS Catalina"
+将来要是想开了，又想更新了，再次输入以下神秘代码即可
+sudo softwareupdate --reset-ignored</pre>
