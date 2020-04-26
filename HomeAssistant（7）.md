@@ -1,4 +1,4 @@
-# SONOFF 
+# SONOFF(反复开关墙壁火线开关4次，可以复位Sonoff Tasmota)  
 ## 1,MQTT  
 在Linux上安装MQTT broker [参考](https://www.wingsquare.com/blog/setting-up-mqtt-mosquitto-broker-in-ubuntu-linux/)  
 <pre>sudo service mosquitto status
