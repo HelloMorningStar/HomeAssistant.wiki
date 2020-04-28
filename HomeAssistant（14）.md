@@ -31,4 +31,5 @@ added 15 packages from 7 contributors in 8.987s
 a. 双击“米家空调” 节点，然后点 device 那行最右的编辑按钮，将 IP 和 Token 换成你自己空调的  
 b. 双击“基本设置”节点，设置你自己的mqtt topic 名称（如果不冲突不改也可以）  
 c. 双击所有的 MQTT in/out 节点，设置你自己的 MQTT broker  
-完成以上步骤后点“部署”   
+完成以上步骤后点“部署”     
+目前局域网中部署了两台homeassistant/mqtt服务器，这个node-red只要放在mqtt-35服务器上就可以了，因为所有mqtt配置都是指向35服务器。
