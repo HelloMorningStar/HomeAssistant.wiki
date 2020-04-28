@@ -24,5 +24,10 @@ sudo npm install -g --unsafe-perm node-red
 <pre>
 ubuntu@ubuntu:/home/homeassistant/.homeassistant$ sudo npm i -g node-red-contrib-mi-miio
 + node-red-contrib-mi-miio@0.0.4
-added 15 packages from 7 contributors in 8.987s
-</pre>
+added 15 packages from 7 contributors in 8.987s  
+a. 双击“米家空调” 节点，然后点 device 那行最右的编辑按钮，将 IP 和 Token 换成你自己空调的
+b. 双击“基本设置”节点，设置你自己的mqtt topic 名称（如果不冲突不改也可以）
+c. 双击所有的 MQTT in/out 节点，设置你自己的 MQTT broker
+完成以上步骤后点“部署”
+</pre> 
+ 
