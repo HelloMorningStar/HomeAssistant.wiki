@@ -38,4 +38,5 @@ c. 双击所有的 MQTT in/out 节点，设置你自己的 MQTT broker
 安装roborock  
 <pre>sudo npm i -g node-red-contrib-miio-roborock
 + node-red-contrib-miio-roborock@1.1.5
-added 121 packages from 63 contributors in 77.784s</pre>
+added 121 packages from 63 contributors in 77.784s</pre>   
+![](https://github.com/HelloMorningStar/add_pic/blob/master/%E6%89%B9%E6%B3%A8%202020-04-29%20215145.png)
