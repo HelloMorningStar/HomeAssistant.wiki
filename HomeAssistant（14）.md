@@ -34,3 +34,8 @@ c. 双击所有的 MQTT in/out 节点，设置你自己的 MQTT broker
 完成以上步骤后点“部署”     
 目前局域网中部署了两台homeassistant/mqtt服务器，这个node-red只要放在mqtt-35服务器上就可以了，因为所有mqtt配置都是指向35服务器。  
 [下载导入node-red米家空调配置文件并按以上说明修改](https://github.com/HelloMorningStar/HomeAssistant/releases/tag/v0.1)
+  
+安装roborock  
+<pre>sudo npm i -g node-red-contrib-miio-roborock
++ node-red-contrib-miio-roborock@1.1.5
+added 121 packages from 63 contributors in 77.784s</pre>
