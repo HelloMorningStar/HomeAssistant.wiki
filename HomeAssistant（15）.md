@@ -3,4 +3,17 @@
   - platform: xiaomi_miio
     host: 192.168.1.2
     token: YOUR_TOKEN</pre>  
-## How to select the special room?
+## How to select the special room?  
+<pre>
+
+vacuum_kitchen:
+  alias: "Clean the kitchen"
+  sequence:
+    - service: vacuum.send_command
+      data:
+        entity_id: vacuum.xiaomi_vacuum_cleaner
+        command: app_segment_clean
+        params: [18]
+
+</pre>  
+[Reference to vacuum_xiaomi_miio](https://www.home-assistant.io/integrations/vacuum.xiaomi_miio/)
