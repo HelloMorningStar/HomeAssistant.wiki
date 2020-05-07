@@ -15,3 +15,6 @@ brew install gedit
 sudo softwareupdate --ignore "macOS Catalina"
 将来要是想开了，又想更新了，再次输入以下神秘代码即可
 sudo softwareupdate --reset-ignored</pre>
+  
+7,参考向系统文件夹写入 https://imacos.top/2019/10/09/1139-2/   
+sudo mount -uw /
