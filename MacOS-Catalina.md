@@ -19,4 +19,12 @@ sudo softwareupdate --reset-ignored</pre>
 7,参考向系统文件夹写入 https://imacos.top/2019/10/09/1139-2/   
 sudo mount -uw /  
 sudo cp /Users/mio/Desktop/Icons.plist /System/Library/Displays/Contents/Resources/Overrides/  
-sudo cp -r /Users/mio/Desktop/DisplayVendorID-5a63 /System/Library/Displays/Contents/Resources/Overrides/
+sudo cp -r /Users/mio/Desktop/DisplayVendorID-5a63 /System/Library/Displays/Contents/Resources/Overrides/ 
+8,强制使用核显： sudo pmset -a GPUSwitch 0 
+<pre>
+0 - 强制使用核显
+1 - 强制使用独显（相当于在偏好设置-效能 里去掉自动切换显卡这个选项）
+2 - 自动切换显卡</pre>   
+9,使用Rx560显卡CLOVER配置  
+boot nv_disable=1  
+graphics 勾选radeondeinit
