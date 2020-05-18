@@ -139,6 +139,7 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 ## Google Cloud  
 1, 申请Google帐号（美区，绑定信用卡），注意⚠️不要激活免费试用金    
 2, 进入Google Cloud Console配置  
-1）Compute Engine配置虚拟机：[参考配置虚拟机](https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B)  
+1）Compute Engine配置虚拟机（注意防火墙的配置，要开启tcp端口）：[参考配置虚拟机](https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B)  
 2）参考文章第一部分中mac上生成密钥，并且将密钥复制粘贴到Compute Engine - 元数据 - SSH密钥  
-3）打开mac终端，
+3）打开mac终端，ssh -i ~/.ssh/id_rsa mio@xxx.xxx.xxx.xxx 即可链接服务器 
+4）
