@@ -143,3 +143,4 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 2）参考文章第一部分中mac上生成密钥，并且将密钥复制粘贴到Compute Engine - 元数据 - SSH密钥  
 3）打开mac终端，ssh -i ~/.ssh/id_rsa mio@xxx.xxx.xxx.xxx 即可链接服务器 
 4）在本地openwrt服务器配置v2ray，选择vmess导入即可
+5）在服务器修改alterid “v2ray ai”
