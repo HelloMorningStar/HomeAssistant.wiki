@@ -141,10 +141,12 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 2, 进入Google Cloud Console配置  
 1）Compute Engine配置虚拟机（注意防火墙的配置，要开启tcp端口）：[参考配置虚拟机](https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B)  
 2）参考文章第一部分中mac上生成密钥，并且将密钥复制粘贴到Compute Engine - 元数据 - SSH密钥  
-3）打开mac终端，ssh -i ~/.ssh/id_rsa mio@xxx.xxx.xxx.xxx 即可链接服务器 
-4）在本地openwrt服务器配置v2ray，选择vmess导入即可
-5）在服务器修改alterid “v2ray ai”  
-6）若外部服务器经常断网，修改协议或采用动态端口“tcp_http+动态端口”  
+3）打开mac终端，ssh -i ~/.ssh/id_rsa mio@xxx.xxx.xxx.xxx 即可链接服务器  
+4）在本地openwrt服务器配置v2ray，选择vmess导入即可  
+5）在服务器修改alterid “v2ray ai”   
+6）若外部服务器经常断网，修改协议或采用动态端口“tcp_http+动态端口”    
   
 ## Google Cloud - vpn
-参考[搭建自己的vpn](https://elephantnose.github.io/2018/09/24/10%E5%88%86%E9%92%9F%E6%95%99%E4%BD%A0%E7%94%A8%20Google%20Cloud%20Platform%20%E6%90%AD%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84VPN/)
+参考[搭建自己的vpn](https://elephantnose.github.io/2018/09/24/10%E5%88%86%E9%92%9F%E6%95%99%E4%BD%A0%E7%94%A8%20Google%20Cloud%20Platform%20%E6%90%AD%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84VPN/)  
+  
+## 转移域名/部署FRP/letsencript 证书
