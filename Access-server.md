@@ -134,4 +134,11 @@ reference:
 https://coolrc.me/2016/07/23/23131543/
   
 ## how to resolve can't access xiaomi router samba server after win10 update?   
-win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管理模板→网络→Lanman工作站，把里面的“启用不安全的来宾登陆”项状态改为已启用，确定OK
+win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管理模板→网络→Lanman工作站，把里面的“启用不安全的来宾登陆”项状态改为已启用，确定OK  
+  
+## Google Cloud  
+1, 申请Google帐号（美区，绑定信用卡），注意⚠️不要激活免费试用金    
+2, 进入Google Cloud Console配置  
+1）Compute Engine配置虚拟机：[参考配置虚拟机](https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B)  
+2）参考文章第一部分中mac上生成密钥，并且将密钥复制粘贴到Compute Engine - 元数据 - SSH密钥  
+3）打开mac终端，
