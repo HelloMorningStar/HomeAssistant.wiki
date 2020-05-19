@@ -149,4 +149,5 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 ## Google Cloud - vpn
 参考[搭建自己的vpn](https://elephantnose.github.io/2018/09/24/10%E5%88%86%E9%92%9F%E6%95%99%E4%BD%A0%E7%94%A8%20Google%20Cloud%20Platform%20%E6%90%AD%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84VPN/)  
   
-## 转移域名/部署FRP/letsencript 证书
+## 转移域名/部署FRP/letsencript 证书  
+1，下载FRP sudo scp -r -i ~/.ssh/id_rsa mio@server_ip:/home/hello_goodxxx/frps ~/Downloads
