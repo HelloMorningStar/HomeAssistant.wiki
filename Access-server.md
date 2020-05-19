@@ -152,4 +152,5 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 ## 转移域名/部署FRP/letsencript 证书  
 1，下载FRP sudo scp -r -i ~/.ssh/id_rsa mio@server_ip:/home/hello_goodxxx/frps ~/Downloads  
    上传FRP sudo scp -r -i ~/.ssh/id_rsa ~/Downloads/frps mio@server_ip:/home/mio/  
-2，登陆服务器后，就在当前账号下 sudo certbot renew --dry-run是可以的！
+2，登陆服务器后，就在当前账号下 sudo certbot renew --dry-run是可以的！  
+发送cert.pem fullchain.pem证书到ios设备并安装，chain.pem有效期较长可以不必每三个月更新一次
