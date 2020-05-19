@@ -152,4 +152,4 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 ## 转移域名/部署FRP/letsencript 证书  
 1，下载FRP sudo scp -r -i ~/.ssh/id_rsa mio@server_ip:/home/hello_goodxxx/frps ~/Downloads  
    上传FRP sudo scp -r -i ~/.ssh/id_rsa ~/Downloads/frps mio@server_ip:/home/mio/  
-2，
+2，登陆服务器后，就在当前账号下 sudo certbot renew --dry-run是可以的！
