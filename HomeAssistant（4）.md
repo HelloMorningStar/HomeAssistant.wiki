@@ -81,7 +81,7 @@ automation:
       - group.master_bedroom
 </pre>  
    
-### 3，homekite加入未自动显示的entities   
+### 3，homekite加入未自动显示的entities(注意⚠️homekit有时不工作是因为两台服务器用了相同的homekit bridge name)   
 这里以小米空气净化器为例子（homekit里面只有风扇开关，其它比如模式，温度等均无法显示）：  
 先说说homeassistant控制界面里，通过 xiaomi_miio加入的空气净化器只有开关，其它参数的显示非常不方便，当然这些参数同样也不能够自动显示在homekit里。这里需要用到几个途径来实现：   
 1）sensor  (利用template,自定义sensors并从entity获取值)
