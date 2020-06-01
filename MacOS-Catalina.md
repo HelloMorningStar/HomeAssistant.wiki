@@ -27,7 +27,7 @@ sudo cp -r /Users/mio/Desktop/DisplayVendorID-5a63 /System/Library/Displays/Cont
 2 - 自动切换显卡</pre>   
 9,使用Rx560显卡CLOVER配置  
 boot nv_disable=1  
-graphics 勾选radeondeinit
+graphics 勾选radeondeinit  
 10,clover启动界面调出隐藏的其它项目按F3  
 修改clover启动界面  
 1）在tools选择Generate Config生成列表查询启动项目名称  
