@@ -16,4 +16,8 @@ vacuum_kitchen:
         params: [18]
 
 </pre>  
+  
+Where params specify room numbers, for multiple rooms, params can be specified like [17,18].  
+  
+
 [Reference to vacuum_xiaomi_miio](https://www.home-assistant.io/integrations/vacuum.xiaomi_miio/)
