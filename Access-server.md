@@ -153,4 +153,39 @@ win+R输入gpedit.msc打开组策略编辑器，展开到计算机配置→管�
 1，下载FRP sudo scp -r -i ~/.ssh/id_rsa mio@server_ip:/home/hello_goodxxx/frps ~/Downloads  
    上传FRP sudo scp -r -i ~/.ssh/id_rsa ~/Downloads/frps mio@server_ip:/home/mio/  
 2，登陆服务器后，就在当前账号下 sudo certbot renew --dry-run是可以的！  
-发送cert.pem fullchain.pem证书到ios设备并安装，chain.pem有效期较长可以不必每三个月更新一次
+发送cert.pem fullchain.pem证书到ios设备并安装，chain.pem有效期较长可以不必每三个月更新一次  
+  
+# 配置opwnwrt samba共享  
+https://koolshare.cn/thread-180449-1-1.html
+<pre>
+给用户设置密码
+samba服务提供了smbpasswd用户工具管理：
+smbpasswd -a root 就能给root用户添加密码
+smbpasswd -x root 可以删除root用户(不是系统用户)
+
+
+添加共享用户
+安装shadow-utils包可以给系统添加用户管理功能，比如常见的useradd，groupadd之类的
+在终端里面：
+opkg install shadow-utils#安装用户工具
+groupadd smbshare  #添加一个用户组
+useradd -m username  #添加一个用户，并生成家目录
+usermod -aG smbshare  username  #把用户添加到上面的共享组
+smbpasswd -a username  #添加一个和系统用户同名的samba用户
+复制代码
+然后再共享里面 添加用户名或者组名 %smbshare就能访问用户的家目录和smbshare组的共同目录。
+
+开启家目录
+除了公共共享之外，我们还可以给每个用户自动启动家目录，就是私人空间。
+只需要在全局配置文件种开启[homes]共享即可。
+[homes]
+comment = Home Directories
+browseable = no
+writable = yes
+复制代码
+samba配置文件
+samba默认配置文件在/etc/samba/smb.conf
+通过luci-app-samba插件也能够配置这个文件，任何修改包括增删用户都需要重启smbd服务。
+在 openwrt菜单-系统-启动项 可以找到该服务。
+也能通过命令/etc/init.d/smbd restart重启。
+</pre>
