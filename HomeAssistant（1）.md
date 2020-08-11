@@ -276,6 +276,16 @@ privkey.pem                                                                     
 3，二级路由器端口转发8123到ha服务器IP 端口8123（ha可以从外网访问域名后面无需输入8123）    
 4，内部二级路由没有nat loopback，可以编辑host 强制域名指向内部ha ip，如果有旁路由器需要编辑旁路由器/etc/hosts文件（强制域名指向内部ha ip）  
 以上配置完美，内外网对ha服务器访问速度很快
-
+  
+设置证书：  
+1）233服务器dmz到ha ip地址  
+2）在ha服务器运行   
+首次： sudo certbot certonly  
+之后： sudo certbot renew --dry-run（可以用dry-run测试一下，正式更新不需要这个参数）  
+3) 修改权限  
+<pre>sudo chmod 755 /etc/letsencrypt/live/
+sudo chmod 755 /etc/letsencrypt/archive/
+sudo chmod -R 777 /etc/letsencrypt/</pre>
+4）在mac电脑运行 sudo scp ubuntu@ip_addr:/etc/letsencrypt/live/www.xxx.xxx/*.pem ~/downloads/s
 
 
