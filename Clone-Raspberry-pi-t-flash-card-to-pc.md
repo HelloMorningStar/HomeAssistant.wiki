@@ -1,3 +1,5 @@
+# Raspberry install ubuntu19 and homeassistant, I should to clone the t-flash for safe
+
 # 1, CLONE Raspberry pi-homeassistant-server from t-flash card to Mac store in *.pz and Restore it from *.pz to t-flash card.    
 <pre>
 1)check t-flash card： `diskutil list`
