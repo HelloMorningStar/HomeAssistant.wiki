@@ -9,4 +9,8 @@
 </pre>  
 
 # 2, use ubuntu and win10 clone Raspberry  
-1)use 
+1)open ubuntu computer and use GParted tool 'resize/move' to resize you t-flash card 'mininum size' + 500m or 1g space（if your t-flash have two disk partitions，please choose expect boot partition）  
+2)open win10 computer use Win32DiskImager tool to '读取已分配分区' choose location store in *.img  
+3)restore *.img to t-flash you can use Win32DiskImager or balenaEtcher tool, i just only test balenaEtcher is good for me  
+  
+## above all you should wait for few hours, it's a long time process
