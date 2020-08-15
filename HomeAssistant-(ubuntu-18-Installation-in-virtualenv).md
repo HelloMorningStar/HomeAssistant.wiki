@@ -17,7 +17,7 @@ ubuntu18.04 lts server(运行在HDD)
 运行： `hass`      hass后面[参数](https://www.home-assistant.io/docs/tools/hass/)  
 [打印错误](https://community.home-assistant.io/t/autostart-using-systemd/199497) sudo journalctl -f -u home-assistant@YOUR_USER | grep -i 'error'    
 
-
+homeassistant 版本0.144
   
 本篇没有作为home页面，主要是配置外网访问时出现了拒绝连接本地服务器。  
 问题排查（待测试）：   
