@@ -278,7 +278,7 @@ privkey.pem                                                                     
 以上配置完美，内外网对ha服务器访问速度很快
   
 设置证书：  
-1）233服务器dmz到ha ip地址  
+1）233服务器dmz到ha ip地址  (直接小米路由dmz 35到公网)
 2）在ha服务器运行   
 首次： sudo certbot certonly  
 之后： sudo certbot renew --dry-run（可以用dry-run测试一下，正式更新不需要这个参数）  
