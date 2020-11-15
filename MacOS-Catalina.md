@@ -31,4 +31,5 @@ graphics 勾选radeondeinit
 10,clover启动界面调出隐藏的其它项目按F3  
 修改clover启动界面  
 1）在tools选择Generate Config生成列表查询启动项目名称  
-2）在sections选择Gui并在Hide Volume添加需要隐藏项目的名称
+2）在sections选择Gui并在Hide Volume添加需要隐藏项目的名称  
+11,mount efi   "sudo diskutil mount disk0s1"
