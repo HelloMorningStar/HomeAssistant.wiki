@@ -32,4 +32,5 @@ graphics 勾选radeondeinit
 修改clover启动界面  
 1）在tools选择Generate Config生成列表查询启动项目名称  
 2）在sections选择Gui并在Hide Volume添加需要隐藏项目的名称  
-11,mount efi   "sudo diskutil mount disk0s1"
+11,mount efi   "sudo diskutil mount disk0s1"  
+12,休眠后不能唤醒，把鼠标到usb插孔更换一下试一试，或许可以解决这个问题
