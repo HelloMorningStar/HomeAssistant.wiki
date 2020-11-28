@@ -18,6 +18,8 @@ sudo softwareupdate --reset-ignored</pre>
   
 7,参考向系统文件夹写入 https://imacos.top/2019/10/09/1139-2/   
 sudo mount -uw /  
+killall Finder  
+
 sudo cp /Users/mio/Desktop/Icons.plist /System/Library/Displays/Contents/Resources/Overrides/  
 sudo cp -r /Users/mio/Desktop/DisplayVendorID-5a63 /System/Library/Displays/Contents/Resources/Overrides/ 
 8,强制使用核显： sudo pmset -a GPUSwitch 0 
