@@ -20,6 +20,10 @@ sudo softwareupdate --reset-ignored</pre>
 sudo mount -uw /  
 killall Finder  
 
+修复wifi  
+https://kozyatnikov.com/mac-os-x-catalina-wifi-not-working-fix  
+
+
 sudo cp /Users/mio/Desktop/Icons.plist /System/Library/Displays/Contents/Resources/Overrides/  
 sudo cp -r /Users/mio/Desktop/DisplayVendorID-5a63 /System/Library/Displays/Contents/Resources/Overrides/ 
 8,强制使用核显： sudo pmset -a GPUSwitch 0 
