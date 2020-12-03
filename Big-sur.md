@@ -1,7 +1,6 @@
-1.16g  
-</pre> # md5 macOS\ Big\ Sur\ 11.0.1\ 20B50\ Installer\ for\ CLOVER\ 5126\ and\ OpenCore\ 0.6.3\ and\ PE.dmg  
-MD5 (macOS Big Sur 11.0.1 20B50 Installer for CLOVER 5126 and OpenCore 0.6.3 and PE.dmg) = 3009805f0f421b7d7c403bdf2b9268bd<pre/>  
-2.32g  
-</pre># md5 macOS\ Big\ Sur\ 11.0.1\ 20B50\ Installer\ for\ CLOVER\ 5126\ and\ OpenCore\ 0.6.3\ and\ PE\ 32G.dmg  
-MD5 (macOS Big Sur 11.0.1 20B50 Installer for CLOVER 5126 and OpenCore 0.6.3 and PE 32G.dmg) = 5cc8b1e4efdd6b2fc7d2141f7fc6ba7b<pre/>  
-
+1. Big Sur安装成功，上图：  
+![](https://github.com/HelloMorningStar/add_pic/blob/master/Screen%20Shot%202020-12-03%20at%208.14.40%20PM.png)
+  
+配置比较低端：  
+CPU: Intel HASSWELL i3  
+GPU: RX 560  
