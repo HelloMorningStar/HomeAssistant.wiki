@@ -8,7 +8,7 @@
 将上文的xml文件存放在与setup.exe相同的目录  
 下载：管理员权限命令行执行 setup /download configuration.xml  
 安装：管理员权限命令行执行 setup /configure configuration.xml  
-4. 激活  （Office Professional Plus 2019：NMMKJ-6RK4F-KMJVX-8D9MJ-6MWKP）  
+4. 激活  （Office Professional Plus 2019：NMMKJ-6RK4F-KMJVX-8D9MJ-6MWKP   office visio2019: 9BGNQ-K37YR-RQHF2-38RQ3-7VCBB）  
 利用微软官方提供的GVLK，参考[微软官网](https://docs.microsoft.com/zh-cn/deployoffice/vlactivation/gvlks)
 命令行激活：    
 cd /d "%ProgramFiles%\Microsoft Office\Office16" #进入office的安装目录，目录可通过开始菜单或桌面的快捷方式，右键，“打开文件所在位置”，找到。  
