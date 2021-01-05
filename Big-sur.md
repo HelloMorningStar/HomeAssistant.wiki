@@ -12,4 +12,6 @@ GPU: RX 560
 
 
 关闭chrome硬件加速
-/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --disable-gpu
+/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --disable-gpu  
+制作usb安装盘：    
+sudo /Applications/Install\ macOS\ Big\ Sur.app/Contents/Resources/createinstallmedia --volume /Volumes/USB --nointeraction  
