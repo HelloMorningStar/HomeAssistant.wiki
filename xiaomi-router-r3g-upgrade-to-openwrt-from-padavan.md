@@ -24,7 +24,7 @@ breed刷机后重启设置不能保存的，请在openwrt里面升级那个sysup
 openwrt刷好后ip地址是192.168.1.1，用户名是root，密码是password   
 以上刷过padavan，不能按照openwrt的介绍步骤刷比较纯净版的openwrt。  
 3，[openwrt刷机步骤](https://openwrt.org/docs/guide-quick-start/sshadministration#:~:text=Host%20name%3A%20OpenWrt%20device%20IP,after%20your%20first%20SSH%20access)   
-小米路由器开发版ssh后，直接按openwrt官网介绍刷即可，很简单。     
+小米路由器开发版ssh后，直接按openwrt官网介绍https://openwrt.org/toh/xiaomi/mir3g刷即可，很简单。     
 
 以上步骤2刷入的openwrt把xray集成更换为v2ray方法：    
 先从网页删除xray有关的软件包，然后安装以下两个文件，第三个文件可选。 
