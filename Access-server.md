@@ -188,4 +188,6 @@ samba默认配置文件在/etc/samba/smb.conf
 通过luci-app-samba插件也能够配置这个文件，任何修改包括增删用户都需要重启smbd服务。
 在 openwrt菜单-系统-启动项 可以找到该服务。
 也能通过命令/etc/init.d/smbd restart重启。
-</pre>
+</pre>  
+安装
+[s s r](https://www.solarck.com/install-ssr-plus.html) 
