@@ -190,8 +190,8 @@ samba默认配置文件在/etc/samba/smb.conf
 也能通过命令/etc/init.d/smbd restart重启。
 </pre>  
 安装
-[s s r](https://www.solarck.com/install-ssr-plus.html) 
+[s s r](https://www.solarck.com/install-ssr-plus.html)   
 
-[s s r库](https://github.com/awesome-openwrt/app-ssr-plus)
-[ssr安装方法](https://github.com/maxlicheng/luci-app-ssr-plus)
-[编译lede](https://github.com/coolsnowwolf/lede)
+[s s r库](https://github.com/awesome-openwrt/app-ssr-plus)  
+[ssr安装方法](https://github.com/maxlicheng/luci-app-ssr-plus)  
+[编译lede](https://github.com/coolsnowwolf/lede)  
