@@ -195,3 +195,7 @@ samba默认配置文件在/etc/samba/smb.conf
 [s s r库](https://github.com/awesome-openwrt/app-ssr-plus)  
 [ssr安装方法](https://github.com/maxlicheng/luci-app-ssr-plus)  
 [编译lede](https://github.com/coolsnowwolf/lede)  
+  
+  
+小米路由mini  
+离线安装ssr[离线安装s s r](https://gwokshingcheung.blogspot.com/2018/01/miniopenwrtssr.html)
